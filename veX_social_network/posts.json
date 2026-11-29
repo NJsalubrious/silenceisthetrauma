@@ -1,5 +1,19 @@
 [
   {
+    "id": "eth_35bef39c",
+    "handle": "@ethel_ryker",
+    "display_name": "Ethel Ryker",
+    "avatar": "../assets/images/characters/avatars/ethel-ryker-avatar.jpg",
+    "content": "The polite words they use for walls still make things fall.",
+    "timestamp": "2026-11-29T09:13:00.936940Z",
+    "reply_to": null,
+    "link": "https://www.theguardian.com/us-news/2026/nov/26/brazil-china-react-to-new-trump-tariffs-threat",
+    "image": null,
+    "image_alt": null,
+    "type": "engine",
+    "pinned": false
+  },
+  {
     "id": "isla_edc93d06",
     "handle": "@isla_band",
     "display_name": "Isla",

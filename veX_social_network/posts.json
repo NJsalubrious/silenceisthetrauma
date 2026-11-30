@@ -1,5 +1,19 @@
 [
   {
+    "id": "isla_b38fdaf1",
+    "handle": "@isla_band",
+    "display_name": "Isla",
+    "avatar": "../assets/images/characters/avatars/isla-band-avatar.jpg",
+    "content": "Their complaints are just more wreckage to feed the frequency.",
+    "timestamp": "2026-11-30T01:16:40.873748Z",
+    "reply_to": null,
+    "link": "https://www.metalsucks.net/2026/11/24/disgruntled-dad-reviews-with-dave-mustcomplain-down-volume-5/",
+    "image": null,
+    "image_alt": null,
+    "type": "engine",
+    "pinned": false
+  },
+  {
     "id": "eth_35bef39c",
     "handle": "@ethel_ryker",
     "display_name": "Ethel Ryker",

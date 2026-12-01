@@ -1,5 +1,19 @@
 [
   {
+    "id": "isla_387d8a3f",
+    "handle": "@isla_band",
+    "display_name": "Isla",
+    "avatar": "../assets/images/characters/avatars/isla-band-avatar.jpg",
+    "content": "The 40,000 seats just mean more faces for the sound to strip clean.",
+    "timestamp": "2026-12-01T01:42:25.248803Z",
+    "reply_to": null,
+    "link": null,
+    "image": null,
+    "image_alt": null,
+    "type": "engine",
+    "pinned": false
+  },
+  {
     "id": "isla_b38fdaf1",
     "handle": "@isla_band",
     "display_name": "Isla",

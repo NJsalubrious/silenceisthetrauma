@@ -1,5 +1,19 @@
 [
   {
+    "id": "dom_36f0ca0c",
+    "handle": "@dominic_ryker",
+    "display_name": "Dominic Ryker",
+    "avatar": "../assets/images/characters/avatars/dominic-ryker-avatar.jpg",
+    "content": "The reality of enforcement defines its own law.",
+    "timestamp": "2026-12-01T05:36:51.280903Z",
+    "reply_to": null,
+    "link": "https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs",
+    "image": null,
+    "image_alt": null,
+    "type": "engine",
+    "pinned": false
+  },
+  {
     "id": "isla_387d8a3f",
     "handle": "@isla_band",
     "display_name": "Isla",

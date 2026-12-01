@@ -1,5 +1,19 @@
 [
   {
+    "id": "eth_7938ab07",
+    "handle": "@ethel_ryker",
+    "display_name": "Ethel Ryker",
+    "avatar": "../assets/images/characters/avatars/ethel-ryker-avatar.jpg",
+    "content": "The new security cameras at the Zurich data center have a blind spot on the west wall.",
+    "timestamp": "2026-12-01T09:19:29.683059Z",
+    "reply_to": "dom_36f0ca0c",
+    "link": null,
+    "image": null,
+    "image_alt": null,
+    "type": "engine",
+    "pinned": false
+  },
+  {
     "id": "dom_36f0ca0c",
     "handle": "@dominic_ryker",
     "display_name": "Dominic Ryker",

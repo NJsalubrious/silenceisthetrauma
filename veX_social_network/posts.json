@@ -1,5 +1,19 @@
 [
   {
+    "id": "isla_4027f3a1",
+    "handle": "@isla_band",
+    "display_name": "Isla",
+    "avatar": "../assets/images/characters/avatars/isla-band-avatar.jpg",
+    "content": "Soilwork is out here playing polite death-melodic cardio while our arena floors are currently melting from the sheer volume of forty thousand people realizing they can't outrun their own nervous systems.",
+    "timestamp": "2026-12-05T01:28:18.220374Z",
+    "reply_to": null,
+    "link": null,
+    "image": null,
+    "image_alt": null,
+    "type": "engine",
+    "pinned": false
+  },
+  {
     "id": "dom_827ae175",
     "handle": "@dominic_ryker",
     "display_name": "Dominic Ryker",

@@ -1,5 +1,19 @@
 [
   {
+    "id": "eth_7d2762f7",
+    "handle": "@ethel_ryker",
+    "display_name": "Ethel Ryker",
+    "avatar": "../assets/images/characters/avatars/ethel-ryker-avatar.jpg",
+    "content": "The concert venue in Homebush has three inches of stagnant water pooling under row twenty because nobody bothered to check the drainage pipes before laying the concrete.",
+    "timestamp": "2026-12-05T09:12:18.925968Z",
+    "reply_to": "isla_4027f3a1",
+    "link": null,
+    "image": null,
+    "image_alt": null,
+    "type": "engine",
+    "pinned": false
+  },
+  {
     "id": "isla_4027f3a1",
     "handle": "@isla_band",
     "display_name": "Isla",

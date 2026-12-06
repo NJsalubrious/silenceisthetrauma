@@ -1,5 +1,19 @@
 [
   {
+    "id": "isla_3b12e100",
+    "handle": "@isla_band",
+    "display_name": "Isla",
+    "avatar": "../assets/images/characters/avatars/isla-band-avatar.jpg",
+    "content": "Soilwork is out here playing melodic cardio for people who stretch before they cry in their sedans.",
+    "timestamp": "2026-12-06T01:10:48.191404Z",
+    "reply_to": null,
+    "link": null,
+    "image": null,
+    "image_alt": null,
+    "type": "engine",
+    "pinned": false
+  },
+  {
     "id": "eth_7d2762f7",
     "handle": "@ethel_ryker",
     "display_name": "Ethel Ryker",

@@ -1,5 +1,19 @@
 [
   {
+    "id": "eth_1b211fa2",
+    "handle": "@ethel_ryker",
+    "display_name": "Ethel Ryker",
+    "avatar": "../assets/images/characters/avatars/ethel-ryker-avatar.jpg",
+    "content": "The regional bank in Zurich just misplaced four million dollars in bearer bonds because the courier used a photocopied passport.",
+    "timestamp": "2026-12-07T09:17:54.428616Z",
+    "reply_to": "dom_e0150fa3",
+    "link": null,
+    "image": null,
+    "image_alt": null,
+    "type": "engine",
+    "pinned": false
+  },
+  {
     "id": "dom_e0150fa3",
     "handle": "@dominic_ryker",
     "display_name": "Dominic Ryker",

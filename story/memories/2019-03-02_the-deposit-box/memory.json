@@ -6,44 +6,8 @@
  "kind": "strip",
  "height": 1086,
  "source": "../assets/entry-experiment/FinalsForTest_01/23_Ethel_in_saftey_Dep_Box_Sequence/",
- "note": "Twelve pictures side by side, one seamless strip, walked left to right like the crash sequence: the garage, the ride into the city, the bank, the box, the call, the office. Chased (Ethel_chased_After_Crash, six seamless backgrounds) goes in after the city view: 01 and 05 have two scenes each, 06 two shots blending its lettered layers (06A, 06B, then 06C, 06D, 06E). What Ethel saw (2019-03-02_what-ethel-saw) plays by itself, once per visit, when the visitor goes on from The box (\"sequence\" on that stop; \"rest\" lands every gesture on it first), then it lands on The evidence remains (Ethel_The_Evidence_Remains), after which The call and The office follow as before. Subtle_loop (audio/What_Ethel_Saw) fades in on The bank and loops on the beat through The box; What Ethel saw takes over from it on a bar line, and hands back to it at its end, held on The evidence remains until the visitor swipes on (\"loop\" on those stops; see world.js, a beat loop).",
+ "note": "27 Nov 2026: the old in-betweens (the garage, leaving on the bike, the road out, into the city, along the river, the corner, the city view, Chased 01, Chased 02) are parked: the new chase strips 03-05 (2019-03-02_the-chase, _the-chase-night-road, _the-chase-into-the-city) come before it, and it now starts at Chased 03 (the car park), unchanged (the author checks the join first; strip 05 slot 08 holds a painted version). Everything moved left 19200 px. Their masters: WorkingFiles/_parked_2026-11-27_new_chase in their scene folders. Before: WorkingFiles/_backups/chase_export_2026-11-27. Earlier note: Twelve pictures side by side, one seamless strip, walked left to right like the crash sequence: the garage, the ride into the city, the bank, the box, the call, the office. Chased (Ethel_chased_After_Crash, six seamless backgrounds) goes in after the city view: 01 and 05 have two scenes each, 06 two shots blending its lettered layers (06A, 06B, then 06C, 06D, 06E). What Ethel saw (2019-03-02_what-ethel-saw) plays by itself, once per visit, when the visitor goes on from The box (\"sequence\" on that stop; \"rest\" lands every gesture on it first), then it lands on The evidence remains (Ethel_The_Evidence_Remains), after which The call and The office follow as before. Subtle_loop (audio/What_Ethel_Saw) fades in on The bank and loops on the beat through The box; What Ethel saw takes over from it on a bar line, and hands back to it at its end, held on The evidence remains until the visitor swipes on (\"loop\" on those stops; see world.js, a beat loop). 27 Nov 2026 (author): every stop has \"rest\": one swipe, drag or flick never passes more than one scene (as the crash).",
  "sections": [
-  {
-   "name": "The garage",
-   "width": 1507
-  },
-  {
-   "name": "Leaving on the bike",
-   "width": 1998
-  },
-  {
-   "name": "The road out",
-   "width": 1495
-  },
-  {
-   "name": "Into the city",
-   "width": 1732
-  },
-  {
-   "name": "Along the river",
-   "width": 1533
-  },
-  {
-   "name": "The corner",
-   "width": 1767
-  },
-  {
-   "name": "The city view",
-   "width": 1486
-  },
-  {
-   "name": "Chased 01",
-   "width": 5417
-  },
-  {
-   "name": "Chased 02",
-   "width": 2265
-  },
   {
    "name": "Chased 03",
    "width": 2164
@@ -89,231 +53,6 @@
   {
    "section": 0,
    "role": "background",
-   "image": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_01_Background.webp",
-   "depth": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_01_Background_Depth.webp",
-   "plane": 0.16,
-   "rigid": false,
-   "travel": null
-  },
-  {
-   "section": 0,
-   "role": "mid",
-   "image": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_01_Mid.webp",
-   "depth": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_01_Mid_Depth.webp",
-   "plane": 0.64,
-   "rigid": true,
-   "travel": null
-  },
-  {
-   "section": 0,
-   "role": "top",
-   "image": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_01_Top.webp",
-   "depth": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_01_Top_Depth.webp",
-   "plane": 0.88,
-   "rigid": true,
-   "travel": null
-  },
-  {
-   "section": 1,
-   "role": "background",
-   "image": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_02_Background.webp",
-   "depth": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_02_Background_Depth.webp",
-   "plane": 0.16,
-   "rigid": false,
-   "travel": null
-  },
-  {
-   "section": 1,
-   "role": "mid",
-   "image": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_02_Mid.webp",
-   "depth": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_02_Mid_Depth.webp",
-   "plane": 0.64,
-   "rigid": true,
-   "travel": null
-  },
-  {
-   "section": 1,
-   "role": "top",
-   "image": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_02_Top.webp",
-   "depth": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_02_Top_Depth.webp",
-   "plane": 0.88,
-   "rigid": true,
-   "travel": null
-  },
-  {
-   "section": 2,
-   "role": "background",
-   "image": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_03_Background.webp",
-   "depth": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_03_Background_Depth.webp",
-   "plane": 0.16,
-   "rigid": false,
-   "travel": null
-  },
-  {
-   "section": 2,
-   "role": "mid",
-   "image": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_03_Mid.webp",
-   "depth": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_03_Mid_Depth.webp",
-   "plane": 0.64,
-   "rigid": true,
-   "travel": null
-  },
-  {
-   "section": 3,
-   "role": "background",
-   "image": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_04_Background.webp",
-   "depth": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_04_Background_Depth.webp",
-   "plane": 0.16,
-   "rigid": false,
-   "travel": null
-  },
-  {
-   "section": 3,
-   "role": "mid",
-   "image": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_04_Mid.webp",
-   "depth": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_04_Mid_Depth.webp",
-   "plane": 0.64,
-   "rigid": true,
-   "travel": null
-  },
-  {
-   "section": 3,
-   "role": "top",
-   "image": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_04_Top.webp",
-   "depth": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_04_Top_Depth.webp",
-   "plane": 0.88,
-   "rigid": true,
-   "travel": null
-  },
-  {
-   "section": 4,
-   "role": "background",
-   "image": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_05_Background.webp",
-   "depth": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_05_Background_Depth.webp",
-   "plane": 0.16,
-   "rigid": false,
-   "travel": null
-  },
-  {
-   "section": 4,
-   "role": "mid",
-   "image": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_05_Mid.webp",
-   "depth": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_05_Mid_Depth.webp",
-   "plane": 0.64,
-   "rigid": true,
-   "travel": null
-  },
-  {
-   "section": 4,
-   "role": "top",
-   "image": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_05_Top.webp",
-   "depth": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_05_Top_Depth.webp",
-   "plane": 0.88,
-   "rigid": true,
-   "travel": null
-  },
-  {
-   "section": 5,
-   "role": "background",
-   "image": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_06_Background.webp",
-   "depth": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_06_Background_Depth.webp",
-   "plane": 0.16,
-   "rigid": false,
-   "travel": null
-  },
-  {
-   "section": 5,
-   "role": "mid",
-   "image": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_06_Mid.webp",
-   "depth": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_06_Mid_Depth.webp",
-   "plane": 0.64,
-   "rigid": true,
-   "travel": null
-  },
-  {
-   "section": 5,
-   "role": "top",
-   "image": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_06_Top.webp",
-   "depth": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_06_Top_Depth.webp",
-   "plane": 0.88,
-   "rigid": true,
-   "travel": null
-  },
-  {
-   "section": 6,
-   "role": "background",
-   "image": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_07_Background.webp",
-   "depth": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_07_Background_Depth.webp",
-   "plane": 0.16,
-   "rigid": false,
-   "travel": null
-  },
-  {
-   "section": 6,
-   "role": "mid",
-   "image": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_07_Mid.webp",
-   "depth": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_07_Mid_Depth.webp",
-   "plane": 0.64,
-   "rigid": true,
-   "travel": null
-  },
-  {
-   "section": 6,
-   "role": "top",
-   "image": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_07_Top.webp",
-   "depth": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_07_Top_Depth.webp",
-   "plane": 0.88,
-   "rigid": true,
-   "travel": null
-  },
-  {
-   "section": 7,
-   "role": "background",
-   "image": "2_Later_Story/Ethel_chased_After_Crash/Ethel_chased_After_Crash_01_Background.webp",
-   "depth": "2_Later_Story/Ethel_chased_After_Crash/Ethel_chased_After_Crash_01_Background_Depth.webp",
-   "plane": 0.16,
-   "rigid": false,
-   "travel": null
-  },
-  {
-   "section": 7,
-   "role": "mid",
-   "image": "2_Later_Story/Ethel_chased_After_Crash/Ethel_chased_After_Crash_01_Mid.webp",
-   "depth": "2_Later_Story/Ethel_chased_After_Crash/Ethel_chased_After_Crash_01_Mid_Depth.webp",
-   "plane": 0.64,
-   "rigid": true,
-   "travel": null
-  },
-  {
-   "section": 7,
-   "role": "top",
-   "image": "2_Later_Story/Ethel_chased_After_Crash/Ethel_chased_After_Crash_01_Top.webp",
-   "depth": "2_Later_Story/Ethel_chased_After_Crash/Ethel_chased_After_Crash_01_Top_Depth.webp",
-   "plane": 0.88,
-   "rigid": true,
-   "travel": null
-  },
-  {
-   "section": 8,
-   "role": "background",
-   "image": "2_Later_Story/Ethel_chased_After_Crash/Ethel_chased_After_Crash_02_Background.webp",
-   "depth": "2_Later_Story/Ethel_chased_After_Crash/Ethel_chased_After_Crash_02_Background_Depth.webp",
-   "plane": 0.16,
-   "rigid": false,
-   "travel": null
-  },
-  {
-   "section": 8,
-   "role": "top",
-   "image": "2_Later_Story/Ethel_chased_After_Crash/Ethel_chased_After_Crash_02_Top.webp",
-   "depth": "2_Later_Story/Ethel_chased_After_Crash/Ethel_chased_After_Crash_02_Top_Depth.webp",
-   "plane": 0.88,
-   "rigid": true,
-   "travel": null
-  },
-  {
-   "section": 9,
-   "role": "background",
    "image": "2_Later_Story/Ethel_chased_After_Crash/Ethel_chased_After_Crash_03_Background.webp",
    "depth": "2_Later_Story/Ethel_chased_After_Crash/Ethel_chased_After_Crash_03_Background_Depth.webp",
    "plane": 0.16,
@@ -321,7 +60,7 @@
    "travel": null
   },
   {
-   "section": 9,
+   "section": 0,
    "role": "top",
    "image": "2_Later_Story/Ethel_chased_After_Crash/Ethel_chased_After_Crash_03_Top.webp",
    "depth": "2_Later_Story/Ethel_chased_After_Crash/Ethel_chased_After_Crash_03_Top_Depth.webp",
@@ -330,7 +69,7 @@
    "travel": null
   },
   {
-   "section": 10,
+   "section": 1,
    "role": "background",
    "image": "2_Later_Story/Ethel_chased_After_Crash/Ethel_chased_After_Crash_04_Background.webp",
    "depth": "2_Later_Story/Ethel_chased_After_Crash/Ethel_chased_After_Crash_04_Background_Depth.webp",
@@ -339,7 +78,7 @@
    "travel": null
   },
   {
-   "section": 10,
+   "section": 1,
    "role": "mid",
    "image": "2_Later_Story/Ethel_chased_After_Crash/Ethel_chased_After_Crash_04_Mid.webp",
    "depth": "2_Later_Story/Ethel_chased_After_Crash/Ethel_chased_After_Crash_04_Mid_Depth.webp",
@@ -347,14 +86,14 @@
    "rigid": true,
    "travel": null,
    "rect": [
-    21801,
+    2601,
     0,
     1422,
     1086
    ]
   },
   {
-   "section": 10,
+   "section": 1,
    "role": "top",
    "image": "2_Later_Story/Ethel_chased_After_Crash/Ethel_chased_After_Crash_04_Top.webp",
    "depth": "2_Later_Story/Ethel_chased_After_Crash/Ethel_chased_After_Crash_04_Top_Depth.webp",
@@ -362,14 +101,14 @@
    "rigid": true,
    "travel": null,
    "rect": [
-    21224,
+    2024,
     0,
     2576,
     1086
    ]
   },
   {
-   "section": 11,
+   "section": 2,
    "role": "background",
    "image": "2_Later_Story/Ethel_chased_After_Crash/Ethel_chased_After_Crash_05_Background.webp",
    "depth": "2_Later_Story/Ethel_chased_After_Crash/Ethel_chased_After_Crash_05_Background_Depth.webp",
@@ -378,7 +117,7 @@
    "travel": null
   },
   {
-   "section": 11,
+   "section": 2,
    "role": "top",
    "image": "2_Later_Story/Ethel_chased_After_Crash/Ethel_chased_After_Crash_05_Top.webp",
    "depth": "2_Later_Story/Ethel_chased_After_Crash/Ethel_chased_After_Crash_05_Top_Depth.webp",
@@ -387,7 +126,7 @@
    "travel": null
   },
   {
-   "section": 12,
+   "section": 3,
    "role": "background",
    "image": "2_Later_Story/Ethel_chased_After_Crash/Ethel_chased_After_Crash_06_Background.webp",
    "depth": "2_Later_Story/Ethel_chased_After_Crash/Ethel_chased_After_Crash_06_Background_Depth.webp",
@@ -396,7 +135,7 @@
    "travel": null
   },
   {
-   "section": 12,
+   "section": 3,
    "role": "top",
    "image": "2_Later_Story/Ethel_chased_After_Crash/Ethel_chased_After_Crash_06A_Top.webp",
    "depth": "2_Later_Story/Ethel_chased_After_Crash/Ethel_chased_After_Crash_06A_Top_Depth.webp",
@@ -404,11 +143,11 @@
    "rigid": true,
    "travel": null,
    "stops": [
-    14
+    4
    ]
   },
   {
-   "section": 13,
+   "section": 4,
    "role": "background",
    "image": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_08_Background.webp",
    "depth": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_08_Background_Depth.webp",
@@ -418,7 +157,7 @@
    "note": "Background_08_Depth.png is a copy of 07's map (1486 wide, picture 1919): drawn flat until a matching map is saved."
   },
   {
-   "section": 13,
+   "section": 4,
    "role": "mid",
    "image": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_08_Mid.webp",
    "depth": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_08_Mid_Depth.webp",
@@ -427,7 +166,7 @@
    "travel": null
   },
   {
-   "section": 13,
+   "section": 4,
    "role": "top",
    "image": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_08_Top.webp",
    "depth": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_08_Top_Depth.webp",
@@ -436,7 +175,7 @@
    "travel": null
   },
   {
-   "section": 14,
+   "section": 5,
    "role": "background",
    "image": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_09_Background.webp",
    "depth": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_09_Background_Depth.webp",
@@ -445,7 +184,7 @@
    "travel": null
   },
   {
-   "section": 14,
+   "section": 5,
    "role": "mid",
    "image": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_09_Mid.webp",
    "depth": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_09_Mid_Depth.webp",
@@ -454,7 +193,7 @@
    "travel": null
   },
   {
-   "section": 14,
+   "section": 5,
    "role": "top",
    "image": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_09_Top.webp",
    "depth": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_09_Top_Depth.webp",
@@ -463,7 +202,7 @@
    "travel": null
   },
   {
-   "section": 15,
+   "section": 6,
    "role": "background",
    "image": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_10_Background.webp",
    "depth": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_10_Background_Depth.webp",
@@ -472,7 +211,7 @@
    "travel": null
   },
   {
-   "section": 15,
+   "section": 6,
    "role": "mid",
    "image": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_10_Mid.webp",
    "depth": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_10_Mid_Depth.webp",
@@ -481,7 +220,7 @@
    "travel": null
   },
   {
-   "section": 15,
+   "section": 6,
    "role": "top",
    "image": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_10_Top.webp",
    "depth": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_10_Top_Depth.webp",
@@ -490,7 +229,7 @@
    "travel": null
   },
   {
-   "section": 16,
+   "section": 7,
    "role": "background",
    "image": "2_Later_Story/Ethel_The_Evidence_Remains/Ethel_The_Evidence_Remains_Background.webp",
    "depth": "2_Later_Story/Ethel_The_Evidence_Remains/Ethel_The_Evidence_Remains_Background_Depth.webp",
@@ -499,7 +238,7 @@
    "travel": null
   },
   {
-   "section": 16,
+   "section": 7,
    "role": "top",
    "image": "2_Later_Story/Ethel_The_Evidence_Remains/Ethel_The_Evidence_Remains_Top.webp",
    "depth": "2_Later_Story/Ethel_The_Evidence_Remains/Ethel_The_Evidence_Remains_Top_Depth.webp",
@@ -508,7 +247,7 @@
    "travel": null
   },
   {
-   "section": 17,
+   "section": 8,
    "role": "background",
    "image": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_11_Background.webp",
    "depth": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_11_Background_Depth.webp",
@@ -517,7 +256,7 @@
    "travel": null
   },
   {
-   "section": 17,
+   "section": 8,
    "role": "mid",
    "image": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_11_Mid.webp",
    "depth": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_11_Mid_Depth.webp",
@@ -526,7 +265,7 @@
    "travel": null
   },
   {
-   "section": 17,
+   "section": 8,
    "role": "top",
    "image": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_11_Top.webp",
    "depth": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_11_Top_Depth.webp",
@@ -535,7 +274,7 @@
    "travel": null
   },
   {
-   "section": 18,
+   "section": 9,
    "role": "background",
    "image": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_12_Background.webp",
    "depth": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_12_Background_Depth.webp",
@@ -544,7 +283,7 @@
    "travel": null
   },
   {
-   "section": 18,
+   "section": 9,
    "role": "mid",
    "image": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_12_Mid.webp",
    "depth": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_12_Mid_Depth.webp",
@@ -553,7 +292,7 @@
    "travel": null
   },
   {
-   "section": 18,
+   "section": 9,
    "role": "top",
    "image": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_12_Top.webp",
    "depth": "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_12_Top_Depth.webp",
@@ -565,374 +304,7 @@
  "stops": [
   {
    "frame": [
-    0,
-    0,
-    1843,
-    900
-   ],
-   "name": "The garage",
-   "voice": {
-    "parts": [
-     {
-      "audio": "audio/SoundFX/Narration/Ethel/Crash_To_Bank/Grans_Deposit_Box_Key.mp3",
-      "gap": 0.6,
-      "lines": [
-       {
-        "t": 0.13,
-        "end": 2.06,
-        "text": "Gran's deposit box key."
-       }
-      ]
-     },
-     {
-      "audio": "audio/SoundFX/Scenes/S07/S07_Gran_If_I_Die_You_Need_To_Open_It.mp3",
-      "gap": 0.7,
-      "echo": true,
-      "lines": [
-       {
-        "t": 0.45,
-        "end": 2.2,
-        "text": "“If I die, you need to open it.”"
-       },
-       {
-        "t": 3.25,
-        "end": 5,
-        "text": "“You know I can’t tell you what’s in it.”"
-       },
-       {
-        "t": 5.7,
-        "end": 6.6,
-        "text": "“Not yet.”"
-       }
-      ],
-      "tone": {
-       "gain": 0.35,
-       "highpass": 250,
-       "lowpass": 2000,
-       "reverb": 0.6,
-       "room": 4.2,
-       "echo": {
-        "time": 0.45,
-        "feedback": 0.35,
-        "wet": 0.35
-       },
-       "drift": {
-        "from": -0.2,
-        "to": 0.2,
-        "sec": 7
-       }
-      }
-     },
-     {
-      "audio": "audio/SoundFX/Narration/Ethel/Crash_To_Bank/Shes_busy.mp3",
-      "gap": 1,
-      "lines": [
-       {
-        "t": 0,
-        "end": 0.96,
-        "text": "She's busy."
-       }
-      ]
-     },
-     {
-      "audio": "audio/SoundFX/Narration/Ethel/Crash_To_Bank/I_Need_To_Move.mp3",
-      "gap": 0.7,
-      "lines": [
-       {
-        "t": 0.07,
-        "end": 1.1,
-        "text": "I need to move."
-       }
-      ]
-     }
-    ],
-    "fadeIn": 150,
-    "fadeOut": 2500
-   }
-  },
-  {
-   "frame": [
-    1507,
-    0,
-    1998,
-    1086
-   ],
-   "name": "Leaving on the bike",
-   "voice": {
-    "parts": [
-     {
-      "audio": "audio/SoundFX/Narration/Ethel/Crash_To_Bank/Shes_No_Social_Worker.mp3",
-      "gap": 9,
-      "lines": [
-       {
-        "t": 0.07,
-        "end": 1.76,
-        "text": "She's no social worker."
-       }
-      ],
-      "echo": true,
-      "tone": {
-       "gain": 0.6,
-       "highpass": 300,
-       "lowpass": 3200,
-       "reverb": 0.25,
-       "room": 2.2,
-       "echo": {
-        "time": 0.3,
-        "feedback": 0.2,
-        "wet": 0.15
-       }
-      }
-     }
-    ],
-    "fadeIn": 150,
-    "fadeOut": 2500
-   }
-  },
-  {
-   "frame": [
-    3505,
-    0,
-    1495,
-    1086
-   ],
-   "name": "The road out",
-   "voice": {
-    "parts": [
-     {
-      "audio": "audio/SoundFX/Narration/Ethel/Crash_To_Bank/How_Do_I_Loose_Her.mp3",
-      "gap": 0.8,
-      "lines": [
-       {
-        "t": 0,
-        "end": 1.48,
-        "text": "How do I lose her?"
-       }
-      ]
-     }
-    ],
-    "fadeIn": 150,
-    "fadeOut": 2500
-   }
-  },
-  {
-   "frame": [
-    5000,
-    0,
-    1732,
-    1086
-   ],
-   "name": "Into the city",
-   "voice": {
-    "parts": [
-     {
-      "audio": "audio/SoundFX/Narration/Ethel/Crash_To_Bank/Off_Road.mp3",
-      "gap": 0.6,
-      "lines": [
-       {
-        "t": 0,
-        "end": 1.12,
-        "text": "Off-road?"
-       }
-      ]
-     }
-    ],
-    "fadeIn": 150,
-    "fadeOut": 2500
-   }
-  },
-  {
-   "frame": [
-    6732,
-    0,
-    1533,
-    1086
-   ],
-   "name": "Along the river",
-   "voice": {
-    "parts": [
-     {
-      "audio": "audio/SoundFX/Narration/Ethel/Crash_To_Bank/Shes_Ahead_Of_Me.mp3",
-      "gap": 0.5,
-      "lines": [
-       {
-        "t": 0.01,
-        "end": 0.94,
-        "text": "She's ahead of me."
-       }
-      ]
-     },
-     {
-      "audio": "audio/SoundFX/Narration/Ethel/Crash_To_Bank/But.mp3",
-      "gap": 0.7,
-      "lines": [
-       {
-        "t": 0,
-        "end": 0.6,
-        "text": "But…"
-       }
-      ]
-     },
-     {
-      "audio": "audio/SoundFX/Narration/Ethel/Crash_To_Bank/Only_One_Way_Into_Town.mp3",
-      "gap": 0.4,
-      "lines": [
-       {
-        "t": 0.01,
-        "end": 2.2,
-        "text": "Only one way into town."
-       }
-      ]
-     }
-    ],
-    "fadeIn": 150,
-    "fadeOut": 2500
-   }
-  },
-  {
-   "frame": [
-    8218,
-    0,
-    1860,
-    930
-   ],
-   "name": "The corner",
-   "voice": {
-    "parts": [
-     {
-      "audio": "audio/SoundFX/Narration/Ethel/Crash_To_Bank/This_Is_Only_Going_To_Stall_Her.mp3",
-      "gap": 0.5,
-      "lines": [
-       {
-        "t": 0.25,
-        "end": 1.96,
-        "text": "This is only going to stall her."
-       }
-      ]
-     },
-     {
-      "audio": "audio/SoundFX/Narration/Ethel/Crash_To_Bank/I_Have_To_Think_Of_Something_Better.mp3",
-      "gap": 0.4,
-      "lines": [
-       {
-        "t": 0.15,
-        "end": 1.82,
-        "text": "I have to think of something better."
-       }
-      ]
-     }
-    ],
-    "fadeIn": 150,
-    "fadeOut": 2500
-   }
-  },
-  {
-   "frame": [
-    9854,
-    0,
-    1843,
-    900
-   ],
-   "name": "The city view",
-   "voice": {
-    "parts": [
-     {
-      "audio": "audio/SoundFX/Narration/Ethel/Crash_To_Bank/That_Distance_Wont_hold.mp3",
-      "gap": 0.5,
-      "lines": [
-       {
-        "t": 0.15,
-        "end": 1.88,
-        "text": "That distance won't hold."
-       }
-      ]
-     }
-    ],
-    "fadeIn": 150,
-    "fadeOut": 2500
-   }
-  },
-  {
-   "frame": [
-    12114,
-    0,
-    1930,
-    1086
-   ],
-   "name": "Chased 01: the car behind",
-   "voice": {
-    "parts": [
-     {
-      "audio": "audio/SoundFX/Narration/Ethel/Crash_To_Bank/How_The_Hell_Do_I_Shake_Her.mp3",
-      "gap": 0.4,
-      "lines": [
-       {
-        "t": 0,
-        "end": 2.32,
-        "text": "How the hell do I shake her?"
-       }
-      ]
-     }
-    ],
-    "fadeIn": 150,
-    "fadeOut": 2500
-   }
-  },
-  {
-   "frame": [
-    14807,
-    0,
-    1930,
-    1086
-   ],
-   "name": "Chased 01: into the tunnel",
-   "voice": {
-    "parts": [
-     {
-      "audio": "audio/SoundFX/Narration/Ethel/Crash_To_Bank/I_hope_I_Remeber_Correctly.mp3",
-      "gap": 0.5,
-      "lines": [
-       {
-        "t": 0.11,
-        "end": 1.74,
-        "text": "I hope I remember correctly."
-       }
-      ]
-     }
-    ],
-    "fadeIn": 150,
-    "fadeOut": 2500
-   }
-  },
-  {
-   "frame": [
-    16942,
-    0,
-    1930,
-    1086
-   ],
-   "name": "Chased 02",
-   "voice": {
-    "parts": [
-     {
-      "audio": "audio/SoundFX/Narration/Ethel/Crash_To_Bank/I_really_hope_I_Remeber_Correctly.mp3",
-      "gap": 0.4,
-      "lines": [
-       {
-        "t": 0.09,
-        "end": 2,
-        "text": "I really hope I remember correctly."
-       }
-      ]
-     }
-    ],
-    "fadeIn": 150,
-    "fadeOut": 2500
-   }
-  },
-  {
-   "frame": [
-    19163,
+    -37,
     0,
     1930,
     1086
@@ -957,11 +329,12 @@
    },
    "look": {
     "cold": 0.2
-   }
+   },
+   "rest": true
   },
   {
    "frame": [
-    21383,
+    2183,
     0,
     1930,
     1086
@@ -986,11 +359,12 @@
    },
    "look": {
     "cold": 0.2
-   }
+   },
+   "rest": true
   },
   {
    "frame": [
-    23703,
+    4503,
     0,
     1930,
     1086
@@ -1015,11 +389,12 @@
    },
    "look": {
     "cold": 0.2
-   }
+   },
+   "rest": true
   },
   {
    "frame": [
-    25940,
+    6740,
     0,
     1930,
     1086
@@ -1055,11 +430,12 @@
    },
    "look": {
     "cold": 0.2
-   }
+   },
+   "rest": true
   },
   {
    "frame": [
-    28961,
+    9761,
     0,
     1930,
     1086
@@ -1081,11 +457,12 @@
     ],
     "fadeIn": 150,
     "fadeOut": 2500
-   }
+   },
+   "rest": true
   },
   {
    "frame": [
-    31927,
+    12727,
     0,
     1919,
     1086
@@ -1143,11 +520,12 @@
    },
    "look": {
     "warm": 0.25
-   }
+   },
+   "rest": true
   },
   {
    "frame": [
-    33846,
+    14646,
     0,
     1781,
     1086
@@ -1177,11 +555,12 @@
     ],
     "fadeIn": 150,
     "fadeOut": 2500
-   }
+   },
+   "rest": true
   },
   {
    "frame": [
-    35737,
+    16537,
     0,
     1860,
     930
@@ -1200,7 +579,7 @@
   },
   {
    "frame": [
-    37708,
+    18508,
     0,
     2000.4,
     1086
@@ -1269,34 +648,38 @@
     ],
     "fadeIn": 150,
     "fadeOut": 2500
-   }
+   },
+   "rest": true
   },
   {
    "frame": [
-    39643.4,
+    20443.4,
     0,
     1860,
     930
    ],
-   "name": "The call"
+   "name": "The call",
+   "rest": true
   },
   {
    "frame": [
-    41439.4,
+    22239.4,
     0,
     1700,
     1086
    ],
-   "name": "The office: Ethel"
+   "name": "The office: Ethel",
+   "rest": true
   },
   {
    "frame": [
-    41539.4,
+    22339.4,
     0,
     2050,
     1086
    ],
-   "name": "The office: Ethel and the lawyers"
+   "name": "The office: Ethel and the lawyers",
+   "rest": true
   }
  ],
  "startStop": 0,
@@ -1313,7 +696,7 @@
  },
  "exits": {
   "left": {
-   "to": "2019-03-01_homestead-sorrow",
+   "to": "2019-03-02_the-chase-into-the-city",
    "style": "push"
   },
   "right": {
@@ -1325,114 +708,6 @@
  "era": "later",
  "cues": {
   "library": "audio/",
-  "list": [
-   {
-    "name": "7 the garage: the house",
-    "stops": [
-     0,
-     0
-    ],
-    "file": "SoundFX/Scenes/S06/S06_Homestead_Ambience.mp3",
-    "gain": 0.875,
-    "loop": true,
-    "x": 2,
-    "fadeIn": 3,
-    "fadeOut": 3,
-    "duck": false
-   },
-   {
-    "name": "7 the garage: the desert",
-    "stops": [
-     0,
-     0
-    ],
-    "file": "SoundFX/Land/Land_Ground_B.mp3",
-    "gain": 0.559,
-    "loop": true,
-    "x": 2,
-    "fadeIn": 3,
-    "fadeOut": 3,
-    "duck": false,
-    "offset": 1.5,
-    "loopEnd": 26.5
-   },
-   {
-    "name": "swipe: the movement A (leaving the garage)",
-    "stops": [
-     0
-    ],
-    "leave": true,
-    "file": "SoundFX/Swipes/Swipe_Move_A.mp3",
-    "gain": 2.2,
-    "duck": false
-   },
-   {
-    "name": "swipe: low deep C, strong (onto the bike)",
-    "stops": [
-     1
-    ],
-    "once": true,
-    "file": "SoundFX/Swipes/Swipe_Low_Deep_C.mp3",
-    "gain": 1.5,
-    "fadeOut": 0.6,
-    "duck": false
-   },
-   {
-    "name": "8 the bike: the desert",
-    "stops": [
-     1,
-     1
-    ],
-    "file": "SoundFX/Land/Land_Ground_B.mp3",
-    "gain": 0.215,
-    "loop": true,
-    "x": 2,
-    "fadeIn": 3,
-    "fadeOut": 3,
-    "duck": false,
-    "offset": 1.5,
-    "loopEnd": 26.5
-   },
-   {
-    "name": "8 the bike: the evening",
-    "stops": [
-     1,
-     1
-    ],
-    "file": "SoundFX/Scenes/S08/S08_Australian_Evening.mp3",
-    "gain": 0.875,
-    "loop": true,
-    "x": 2,
-    "fadeIn": 3,
-    "fadeOut": 3,
-    "duck": false
-   },
-   {
-    "name": "8 the bike: her bike starts and rides past",
-    "stops": [
-     1
-    ],
-    "once": true,
-    "file": "SoundFX/Scenes/S08/S08_Dirt_Bike_Starts_Rides_Past.mp3",
-    "gain": 0.9,
-    "fadeOut": 2,
-    "duck": false,
-    "delay": 0.4,
-    "fadeIn": 0.3
-   },
-   {
-    "name": "8 the bike: the woman runs, starts her car, drives after her",
-    "stops": [
-     1
-    ],
-    "once": true,
-    "file": "SoundFX/Scenes/S08/S08_Woman_Runs_Starts_Car_Drives_Past.mp3",
-    "gain": 2.2,
-    "fadeOut": 3,
-    "duck": false,
-    "delay": 0.4,
-    "fadeIn": 5.5
-   }
-  ]
+  "list": []
  }
 }

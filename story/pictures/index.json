@@ -4270,386 +4270,6 @@
   "bytes": 62754,
   "v": "0395a35cad"
  },
- "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_01_Background.webp": {
-  "w": 1507,
-  "h": 1086,
-  "bytes": 127690,
-  "v": "b9a4750cbe",
-  "box": [
-   0,
-   0,
-   1507,
-   1086
-  ],
-  "px": 127670
- },
- "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_01_Background_Depth.webp": {
-  "w": 1505,
-  "h": 1086,
-  "bytes": 143560,
-  "v": "8d69a06083"
- },
- "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_01_Mid.webp": {
-  "w": 1507,
-  "h": 1086,
-  "bytes": 85474,
-  "v": "8a4b4bec9c",
-  "box": [
-   0,
-   324,
-   1507,
-   762
-  ],
-  "px": 85438
- },
- "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_01_Mid_Depth.webp": {
-  "w": 1505,
-  "h": 1086,
-  "bytes": 139568,
-  "v": "f7ceb3a6da"
- },
- "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_01_Top.webp": {
-  "w": 1507,
-  "h": 1086,
-  "bytes": 177390,
-  "v": "d123fb3af9",
-  "box": [
-   0,
-   0,
-   1507,
-   1086
-  ],
-  "px": 177353
- },
- "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_01_Top_Depth.webp": {
-  "w": 1505,
-  "h": 1086,
-  "bytes": 234502,
-  "v": "94b1583dfb"
- },
- "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_02_Background.webp": {
-  "w": 1998,
-  "h": 1086,
-  "bytes": 252454,
-  "v": "71cc61fc6f",
-  "box": [
-   0,
-   0,
-   1998,
-   1086
-  ],
-  "px": 252434
- },
- "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_02_Background_Depth.webp": {
-  "w": 1998,
-  "h": 1086,
-  "bytes": 314976,
-  "v": "2c706d7fa9"
- },
- "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_02_Mid.webp": {
-  "w": 1998,
-  "h": 1086,
-  "bytes": 196420,
-  "v": "8f350fdc46",
-  "box": [
-   0,
-   0,
-   1998,
-   1086
-  ],
-  "px": 196383
- },
- "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_02_Mid_Depth.webp": {
-  "w": 1998,
-  "h": 1086,
-  "bytes": 203612,
-  "v": "59cdfe0ac6"
- },
- "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_02_Top.webp": {
-  "w": 1998,
-  "h": 1086,
-  "bytes": 280114,
-  "v": "a541ff44ce",
-  "box": [
-   0,
-   158,
-   1998,
-   928
-  ],
-  "px": 280078
- },
- "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_02_Top_Depth.webp": {
-  "w": 1998,
-  "h": 1086,
-  "bytes": 324810,
-  "v": "ecd2d1acf3"
- },
- "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_03_Background.webp": {
-  "w": 1495,
-  "h": 1086,
-  "bytes": 217982,
-  "v": "7162af7a6d",
-  "box": [
-   0,
-   0,
-   1495,
-   1086
-  ],
-  "px": 217962
- },
- "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_03_Background_Depth.webp": {
-  "w": 1495,
-  "h": 1086,
-  "bytes": 417960,
-  "v": "9fe4d88be1"
- },
- "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_03_Mid.webp": {
-  "w": 1495,
-  "h": 1086,
-  "bytes": 55172,
-  "v": "423766bc3b",
-  "box": [
-   0,
-   746,
-   1495,
-   340
-  ],
-  "px": 55135
- },
- "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_03_Mid_Depth.webp": {
-  "w": 1495,
-  "h": 1086,
-  "bytes": 312276,
-  "v": "1a83bcc736"
- },
- "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_04_Background.webp": {
-  "w": 1732,
-  "h": 1086,
-  "bytes": 310738,
-  "v": "c3b86dc536",
-  "box": [
-   0,
-   0,
-   1732,
-   1086
-  ],
-  "px": 310718
- },
- "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_04_Background_Depth.webp": {
-  "w": 1732,
-  "h": 1086,
-  "bytes": 430874,
-  "v": "ed35d6a9ce"
- },
- "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_04_Mid.webp": {
-  "w": 1732,
-  "h": 1086,
-  "bytes": 161596,
-  "v": "67979c766a",
-  "box": [
-   0,
-   189,
-   1732,
-   897
-  ],
-  "px": 161560
- },
- "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_04_Mid_Depth.webp": {
-  "w": 1732,
-  "h": 1086,
-  "bytes": 290512,
-  "v": "c512fffdbf"
- },
- "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_04_Top.webp": {
-  "w": 1732,
-  "h": 1086,
-  "bytes": 126544,
-  "v": "812a14a9ba",
-  "box": [
-   0,
-   507,
-   1732,
-   579
-  ],
-  "px": 126508
- },
- "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_04_Top_Depth.webp": {
-  "w": 1732,
-  "h": 1086,
-  "bytes": 259510,
-  "v": "c76114cf26"
- },
- "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_05_Background.webp": {
-  "w": 1533,
-  "h": 1086,
-  "bytes": 214726,
-  "v": "1239752f9b",
-  "box": [
-   0,
-   0,
-   1533,
-   1086
-  ],
-  "px": 214706
- },
- "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_05_Background_Depth.webp": {
-  "w": 1533,
-  "h": 1086,
-  "bytes": 260834,
-  "v": "819ffcfd6c"
- },
- "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_05_Mid.webp": {
-  "w": 1533,
-  "h": 1086,
-  "bytes": 114992,
-  "v": "bfe394767a",
-  "box": [
-   0,
-   52,
-   1533,
-   1034
-  ],
-  "px": 114955
- },
- "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_05_Mid_Depth.webp": {
-  "w": 1533,
-  "h": 1086,
-  "bytes": 177850,
-  "v": "a46871c18f"
- },
- "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_05_Top.webp": {
-  "w": 1533,
-  "h": 1086,
-  "bytes": 109852,
-  "v": "77cfcf9c53",
-  "box": [
-   0,
-   512,
-   1533,
-   574
-  ],
-  "px": 109816
- },
- "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_05_Top_Depth.webp": {
-  "w": 1533,
-  "h": 1086,
-  "bytes": 188160,
-  "v": "588bb1ebe9"
- },
- "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_06_Background.webp": {
-  "w": 1767,
-  "h": 1086,
-  "bytes": 280012,
-  "v": "79079ffb75",
-  "box": [
-   0,
-   0,
-   1767,
-   1086
-  ],
-  "px": 279992
- },
- "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_06_Background_Depth.webp": {
-  "w": 1767,
-  "h": 1086,
-  "bytes": 324322,
-  "v": "c3f6416469"
- },
- "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_06_Mid.webp": {
-  "w": 1767,
-  "h": 1086,
-  "bytes": 317704,
-  "v": "839a0b65ab",
-  "box": [
-   0,
-   0,
-   1767,
-   1086
-  ],
-  "px": 317667
- },
- "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_06_Mid_Depth.webp": {
-  "w": 1767,
-  "h": 1086,
-  "bytes": 303672,
-  "v": "e1bbc43c27"
- },
- "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_06_Top.webp": {
-  "w": 1767,
-  "h": 1086,
-  "bytes": 298882,
-  "v": "6e5ad84ce5",
-  "box": [
-   0,
-   0,
-   1767,
-   1086
-  ],
-  "px": 298845
- },
- "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_06_Top_Depth.webp": {
-  "w": 1767,
-  "h": 1086,
-  "bytes": 289326,
-  "v": "d9973e404a"
- },
- "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_07_Background.webp": {
-  "w": 1486,
-  "h": 1086,
-  "bytes": 179608,
-  "v": "93c6543c40",
-  "box": [
-   0,
-   0,
-   1486,
-   1086
-  ],
-  "px": 179588
- },
- "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_07_Background_Depth.webp": {
-  "w": 1486,
-  "h": 1086,
-  "bytes": 169698,
-  "v": "bd478e5195"
- },
- "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_07_Mid.webp": {
-  "w": 1486,
-  "h": 1086,
-  "bytes": 25498,
-  "v": "c1f90a1838",
-  "box": [
-   0,
-   0,
-   1486,
-   1086
-  ],
-  "px": 25461
- },
- "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_07_Mid_Depth.webp": {
-  "w": 1486,
-  "h": 1086,
-  "bytes": 200178,
-  "v": "348cc58c5b"
- },
- "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_07_Top.webp": {
-  "w": 1486,
-  "h": 1086,
-  "bytes": 294208,
-  "v": "8be4f435f1",
-  "box": [
-   0,
-   0,
-   1486,
-   1086
-  ],
-  "px": 294171
- },
- "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_07_Top_Depth.webp": {
-  "w": 1486,
-  "h": 1086,
-  "bytes": 241850,
-  "v": "ee5a362fa4"
- },
  "2_Later_Story/23_Ethel_in_saftey_Dep_Box_Sequence/23_Ethel_in_saftey_Dep_Box_Sequence_08_Background.webp": {
   "w": 1919,
   "h": 1086,
@@ -5523,101 +5143,6 @@
   "h": 920,
   "bytes": 237694,
   "v": "2210a520cf"
- },
- "2_Later_Story/Ethel_chased_After_Crash/Ethel_chased_After_Crash_01_Background.webp": {
-  "w": 4694,
-  "h": 941,
-  "bytes": 370874,
-  "v": "3cb9259043",
-  "box": [
-   0,
-   0,
-   4694,
-   941
-  ],
-  "px": 370854
- },
- "2_Later_Story/Ethel_chased_After_Crash/Ethel_chased_After_Crash_01_Background_Depth.webp": {
-  "w": 4688,
-  "h": 936,
-  "bytes": 348780,
-  "v": "56d7209085"
- },
- "2_Later_Story/Ethel_chased_After_Crash/Ethel_chased_After_Crash_01_Mid.webp": {
-  "w": 4694,
-  "h": 941,
-  "bytes": 114580,
-  "v": "40b2bbbca7",
-  "box": [
-   1175,
-   175,
-   2939,
-   761
-  ],
-  "px": 114543
- },
- "2_Later_Story/Ethel_chased_After_Crash/Ethel_chased_After_Crash_01_Mid_Depth.webp": {
-  "w": 4688,
-  "h": 936,
-  "bytes": 480526,
-  "v": "1c2546408a"
- },
- "2_Later_Story/Ethel_chased_After_Crash/Ethel_chased_After_Crash_01_Top.webp": {
-  "w": 4694,
-  "h": 941,
-  "bytes": 274720,
-  "v": "c52d06da1b",
-  "box": [
-   0,
-   0,
-   3847,
-   941
-  ],
-  "px": 274683
- },
- "2_Later_Story/Ethel_chased_After_Crash/Ethel_chased_After_Crash_01_Top_Depth.webp": {
-  "w": 4688,
-  "h": 936,
-  "bytes": 359824,
-  "v": "ac0be398e3"
- },
- "2_Later_Story/Ethel_chased_After_Crash/Ethel_chased_After_Crash_02_Background.webp": {
-  "w": 1963,
-  "h": 941,
-  "bytes": 161496,
-  "v": "e82dccb1f8",
-  "box": [
-   0,
-   0,
-   1963,
-   941
-  ],
-  "px": 161459
- },
- "2_Later_Story/Ethel_chased_After_Crash/Ethel_chased_After_Crash_02_Background_Depth.webp": {
-  "w": 1960,
-  "h": 936,
-  "bytes": 164750,
-  "v": "5881d681a3"
- },
- "2_Later_Story/Ethel_chased_After_Crash/Ethel_chased_After_Crash_02_Top.webp": {
-  "w": 1963,
-  "h": 941,
-  "bytes": 105828,
-  "v": "92ff9dca42",
-  "box": [
-   514,
-   102,
-   669,
-   839
-  ],
-  "px": 105791
- },
- "2_Later_Story/Ethel_chased_After_Crash/Ethel_chased_After_Crash_02_Top_Depth.webp": {
-  "w": 1960,
-  "h": 936,
-  "bytes": 178222,
-  "v": "4427164e4a"
  },
  "2_Later_Story/Ethel_chased_After_Crash/Ethel_chased_After_Crash_03_Background.webp": {
   "w": 1875,
@@ -7633,6 +7158,1184 @@
   "bytes": 111400,
   "v": "5158ec9896"
  },
+ "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_01_Background.webp": {
+  "w": 3416,
+  "h": 1024,
+  "bytes": 130028,
+  "v": "a44ae3b90f",
+  "box": [
+   0,
+   0,
+   3416,
+   1024
+  ],
+  "px": 130008
+ },
+ "phone/MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_01_Background.webp": {
+  "w": 2562,
+  "h": 768,
+  "bytes": 90974,
+  "v": "d326de618b",
+  "box": [
+   0,
+   0,
+   2562,
+   768
+  ],
+  "px": 90954
+ },
+ "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_01_Background_Depth.webp": {
+  "w": 3416,
+  "h": 1024,
+  "bytes": 220914,
+  "v": "ed98e6f176"
+ },
+ "phone/MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_01_Background_Depth.webp": {
+  "w": 2562,
+  "h": 768,
+  "bytes": 145282,
+  "v": "70a6177ab1"
+ },
+ "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_01_Mid.webp": {
+  "w": 3416,
+  "h": 1024,
+  "bytes": 22834,
+  "v": "6ef17c959a",
+  "box": [
+   3250,
+   309,
+   166,
+   684
+  ],
+  "px": 22797
+ },
+ "phone/MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_01_Mid.webp": {
+  "w": 2562,
+  "h": 768,
+  "bytes": 15440,
+  "v": "cf3244c537",
+  "box": [
+   2437,
+   231,
+   125,
+   514
+  ],
+  "px": 15403
+ },
+ "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_01_Mid_Depth.webp": {
+  "w": 3416,
+  "h": 1024,
+  "bytes": 220436,
+  "v": "8bf684ec2a"
+ },
+ "phone/MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_01_Mid_Depth.webp": {
+  "w": 2562,
+  "h": 768,
+  "bytes": 145064,
+  "v": "be777cd489"
+ },
+ "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_01_Over.webp": {
+  "w": 3416,
+  "h": 1024,
+  "bytes": 293100,
+  "v": "72084e4eb6",
+  "box": [
+   1055,
+   0,
+   2361,
+   1024
+  ],
+  "px": 293064
+ },
+ "phone/MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_01_Over.webp": {
+  "w": 2562,
+  "h": 768,
+  "bytes": 197102,
+  "v": "152228b49c",
+  "box": [
+   789,
+   0,
+   1773,
+   768
+  ],
+  "px": 197065
+ },
+ "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_01_Over_Depth.webp": {
+  "w": 3416,
+  "h": 1024,
+  "bytes": 396614,
+  "v": "1265045971"
+ },
+ "phone/MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_01_Over_Depth.webp": {
+  "w": 2562,
+  "h": 768,
+  "bytes": 254684,
+  "v": "0023c99f90"
+ },
+ "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_01_Top.webp": {
+  "w": 3416,
+  "h": 1024,
+  "bytes": 125122,
+  "v": "904f932f3e",
+  "box": [
+   0,
+   190,
+   3416,
+   773
+  ],
+  "px": 125085
+ },
+ "phone/MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_01_Top.webp": {
+  "w": 2562,
+  "h": 768,
+  "bytes": 56436,
+  "v": "e78af3cc48",
+  "box": [
+   0,
+   141,
+   2562,
+   583
+  ],
+  "px": 56400
+ },
+ "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_01_Top_Depth.webp": {
+  "w": 3416,
+  "h": 1024,
+  "bytes": 228528,
+  "v": "d5f4dff62e"
+ },
+ "phone/MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_01_Top_Depth.webp": {
+  "w": 2562,
+  "h": 768,
+  "bytes": 146572,
+  "v": "2abb4420d3"
+ },
+ "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_02_Background.webp": {
+  "w": 4838,
+  "h": 1024,
+  "bytes": 674794,
+  "v": "aec5b90f93",
+  "box": [
+   0,
+   0,
+   4838,
+   1024
+  ],
+  "px": 674774
+ },
+ "phone/MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_02_Background.webp": {
+  "w": 3628,
+  "h": 768,
+  "bytes": 461176,
+  "v": "6af273ade3",
+  "box": [
+   0,
+   0,
+   3628,
+   768
+  ],
+  "px": 461156
+ },
+ "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_02_Background_Depth.webp": {
+  "w": 4838,
+  "h": 1024,
+  "bytes": 626748,
+  "v": "789886f0e5"
+ },
+ "phone/MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_02_Background_Depth.webp": {
+  "w": 3628,
+  "h": 768,
+  "bytes": 396492,
+  "v": "5d7b491d57"
+ },
+ "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_02_Mid.webp": {
+  "w": 4838,
+  "h": 1024,
+  "bytes": 692970,
+  "v": "adb70e53a8",
+  "box": [
+   0,
+   0,
+   4838,
+   1024
+  ],
+  "px": 692933
+ },
+ "phone/MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_02_Mid.webp": {
+  "w": 3628,
+  "h": 768,
+  "bytes": 420874,
+  "v": "57a41cb91e",
+  "box": [
+   0,
+   0,
+   3628,
+   768
+  ],
+  "px": 420837
+ },
+ "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_02_Mid_Depth.webp": {
+  "w": 4838,
+  "h": 1024,
+  "bytes": 676370,
+  "v": "64ee3ec075"
+ },
+ "phone/MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_02_Mid_Depth.webp": {
+  "w": 3628,
+  "h": 768,
+  "bytes": 426742,
+  "v": "dd55ad8b36"
+ },
+ "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_02_Over.webp": {
+  "w": 4838,
+  "h": 1024,
+  "bytes": 190916,
+  "v": "13b511dc20",
+  "box": [
+   0,
+   0,
+   2737,
+   1024
+  ],
+  "px": 190879
+ },
+ "phone/MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_02_Over.webp": {
+  "w": 3628,
+  "h": 768,
+  "bytes": 41072,
+  "v": "986aa7f1f6",
+  "box": [
+   0,
+   0,
+   2054,
+   768
+  ],
+  "px": 41035
+ },
+ "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_02_Over_Depth.webp": {
+  "w": 4838,
+  "h": 1024,
+  "bytes": 631444,
+  "v": "c6fdaca8e7"
+ },
+ "phone/MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_02_Over_Depth.webp": {
+  "w": 3628,
+  "h": 768,
+  "bytes": 398156,
+  "v": "8285b686b5"
+ },
+ "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_02_Top.webp": {
+  "w": 4838,
+  "h": 1024,
+  "bytes": 572764,
+  "v": "260d83fab0",
+  "box": [
+   0,
+   239,
+   3813,
+   785
+  ],
+  "px": 572728
+ },
+ "phone/MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_02_Top.webp": {
+  "w": 3628,
+  "h": 768,
+  "bytes": 177984,
+  "v": "cf2cfd5f2d",
+  "box": [
+   0,
+   177,
+   2861,
+   591
+  ],
+  "px": 177948
+ },
+ "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_02_Top_Depth.webp": {
+  "w": 4838,
+  "h": 1024,
+  "bytes": 709884,
+  "v": "55e748a484"
+ },
+ "phone/MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_02_Top_Depth.webp": {
+  "w": 3628,
+  "h": 768,
+  "bytes": 447234,
+  "v": "bd949c57b0"
+ },
+ "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_03_Background.webp": {
+  "w": 2646,
+  "h": 1024,
+  "bytes": 74090,
+  "v": "f165d75ba9",
+  "box": [
+   0,
+   0,
+   2646,
+   1024
+  ],
+  "px": 74070
+ },
+ "phone/MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_03_Background.webp": {
+  "w": 1984,
+  "h": 768,
+  "bytes": 46538,
+  "v": "cc2b399de5",
+  "box": [
+   0,
+   0,
+   1984,
+   768
+  ],
+  "px": 46518
+ },
+ "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_03_Background_Depth.webp": {
+  "w": 2646,
+  "h": 1024,
+  "bytes": 222272,
+  "v": "231c2971a6"
+ },
+ "phone/MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_03_Background_Depth.webp": {
+  "w": 1984,
+  "h": 768,
+  "bytes": 148312,
+  "v": "52e117d04f"
+ },
+ "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_03_Mid.webp": {
+  "w": 2646,
+  "h": 1024,
+  "bytes": 28476,
+  "v": "d4b9e1e2d3",
+  "box": [
+   1938,
+   242,
+   514,
+   782
+  ],
+  "px": 28440
+ },
+ "phone/MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_03_Mid.webp": {
+  "w": 1984,
+  "h": 768,
+  "bytes": 19568,
+  "v": "bfa8cd8f2d",
+  "box": [
+   1452,
+   182,
+   387,
+   586
+  ],
+  "px": 19531
+ },
+ "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_03_Mid_Depth.webp": {
+  "w": 2646,
+  "h": 1024,
+  "bytes": 225130,
+  "v": "690a49e7df"
+ },
+ "phone/MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_03_Mid_Depth.webp": {
+  "w": 1984,
+  "h": 768,
+  "bytes": 148880,
+  "v": "dbae116d83"
+ },
+ "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_03_Over.webp": {
+  "w": 2646,
+  "h": 1024,
+  "bytes": 111044,
+  "v": "e6b677eba4",
+  "box": [
+   382,
+   0,
+   1417,
+   1024
+  ],
+  "px": 111008
+ },
+ "phone/MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_03_Over.webp": {
+  "w": 1984,
+  "h": 768,
+  "bytes": 33778,
+  "v": "08eeab338a",
+  "box": [
+   285,
+   0,
+   1066,
+   768
+  ],
+  "px": 33742
+ },
+ "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_03_Over_Depth.webp": {
+  "w": 2646,
+  "h": 1024,
+  "bytes": 268554,
+  "v": "877ce3b31b"
+ },
+ "phone/MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_03_Over_Depth.webp": {
+  "w": 1984,
+  "h": 768,
+  "bytes": 172880,
+  "v": "c81f2aa35e"
+ },
+ "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_03_Top.webp": {
+  "w": 2646,
+  "h": 1024,
+  "bytes": 124132,
+  "v": "bab8700e5a",
+  "box": [
+   1211,
+   74,
+   911,
+   950
+  ],
+  "px": 124096
+ },
+ "phone/MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_03_Top.webp": {
+  "w": 1984,
+  "h": 768,
+  "bytes": 72684,
+  "v": "aadd406a4b",
+  "box": [
+   906,
+   55,
+   687,
+   713
+  ],
+  "px": 72648
+ },
+ "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_03_Top_Depth.webp": {
+  "w": 2646,
+  "h": 1024,
+  "bytes": 277072,
+  "v": "711eff80c8"
+ },
+ "phone/MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_03_Top_Depth.webp": {
+  "w": 1984,
+  "h": 768,
+  "bytes": 180220,
+  "v": "3720e9f981"
+ },
+ "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_04_Background.webp": {
+  "w": 2483,
+  "h": 1024,
+  "bytes": 118500,
+  "v": "edf32185aa",
+  "box": [
+   0,
+   0,
+   2483,
+   1024
+  ],
+  "px": 118480
+ },
+ "phone/MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_04_Background.webp": {
+  "w": 1862,
+  "h": 768,
+  "bytes": 88076,
+  "v": "c6471aa7bc",
+  "box": [
+   0,
+   0,
+   1862,
+   768
+  ],
+  "px": 88056
+ },
+ "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_04_Background_Depth.webp": {
+  "w": 2483,
+  "h": 1024,
+  "bytes": 228962,
+  "v": "0d0f09e913"
+ },
+ "phone/MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_04_Background_Depth.webp": {
+  "w": 1862,
+  "h": 768,
+  "bytes": 148598,
+  "v": "8a521fff7c"
+ },
+ "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_04_Mid.webp": {
+  "w": 2483,
+  "h": 1024,
+  "bytes": 33802,
+  "v": "ae9c567364",
+  "box": [
+   2315,
+   415,
+   168,
+   609
+  ],
+  "px": 33765
+ },
+ "phone/MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_04_Mid.webp": {
+  "w": 1862,
+  "h": 768,
+  "bytes": 21884,
+  "v": "f66f01236b",
+  "box": [
+   1735,
+   309,
+   127,
+   459
+  ],
+  "px": 21848
+ },
+ "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_04_Mid_Depth.webp": {
+  "w": 2483,
+  "h": 1024,
+  "bytes": 230204,
+  "v": "3f3f4ddf64"
+ },
+ "phone/MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_04_Mid_Depth.webp": {
+  "w": 1862,
+  "h": 768,
+  "bytes": 149470,
+  "v": "d79c40e119"
+ },
+ "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_04_Over.webp": {
+  "w": 2483,
+  "h": 1024,
+  "bytes": 174130,
+  "v": "73b3dbe1cc",
+  "box": [
+   360,
+   0,
+   2123,
+   1024
+  ],
+  "px": 174094
+ },
+ "phone/MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_04_Over.webp": {
+  "w": 1862,
+  "h": 768,
+  "bytes": 95292,
+  "v": "8a26ad0087",
+  "box": [
+   268,
+   0,
+   1594,
+   768
+  ],
+  "px": 95255
+ },
+ "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_04_Over_Depth.webp": {
+  "w": 2483,
+  "h": 1024,
+  "bytes": 243982,
+  "v": "5bf14c1a04"
+ },
+ "phone/MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_04_Over_Depth.webp": {
+  "w": 1862,
+  "h": 768,
+  "bytes": 159236,
+  "v": "1ec8940da9"
+ },
+ "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_04_Top.webp": {
+  "w": 2483,
+  "h": 1024,
+  "bytes": 156406,
+  "v": "59a092e29e",
+  "box": [
+   880,
+   0,
+   1603,
+   1024
+  ],
+  "px": 156370
+ },
+ "phone/MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_04_Top.webp": {
+  "w": 1862,
+  "h": 768,
+  "bytes": 56658,
+  "v": "a88ec386d7",
+  "box": [
+   658,
+   0,
+   1204,
+   768
+  ],
+  "px": 56621
+ },
+ "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_04_Top_Depth.webp": {
+  "w": 2483,
+  "h": 1024,
+  "bytes": 220394,
+  "v": "fe32cc78a6"
+ },
+ "phone/MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_04_Top_Depth.webp": {
+  "w": 1862,
+  "h": 768,
+  "bytes": 143118,
+  "v": "25a5c04916"
+ },
+ "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_05_Background.webp": {
+  "w": 1768,
+  "h": 1024,
+  "bytes": 193010,
+  "v": "3c2d828226",
+  "box": [
+   0,
+   0,
+   1768,
+   1024
+  ],
+  "px": 192990
+ },
+ "phone/MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_05_Background.webp": {
+  "w": 1326,
+  "h": 768,
+  "bytes": 134104,
+  "v": "3affd7910b",
+  "box": [
+   0,
+   0,
+   1326,
+   768
+  ],
+  "px": 134084
+ },
+ "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_05_Background_Depth.webp": {
+  "w": 1768,
+  "h": 1024,
+  "bytes": 187182,
+  "v": "fdc12c5583"
+ },
+ "phone/MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_05_Background_Depth.webp": {
+  "w": 1326,
+  "h": 768,
+  "bytes": 121448,
+  "v": "3ff08c10c1"
+ },
+ "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_05_Mid.webp": {
+  "w": 1768,
+  "h": 1024,
+  "bytes": 181090,
+  "v": "7546466bc6",
+  "box": [
+   0,
+   121,
+   1768,
+   903
+  ],
+  "px": 181054
+ },
+ "phone/MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_05_Mid.webp": {
+  "w": 1326,
+  "h": 768,
+  "bytes": 114788,
+  "v": "b3eee02635",
+  "box": [
+   0,
+   90,
+   1326,
+   678
+  ],
+  "px": 114751
+ },
+ "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_05_Mid_Depth.webp": {
+  "w": 1768,
+  "h": 1024,
+  "bytes": 202166,
+  "v": "5d6e9882b7"
+ },
+ "phone/MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_05_Mid_Depth.webp": {
+  "w": 1326,
+  "h": 768,
+  "bytes": 131664,
+  "v": "4444728f41"
+ },
+ "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_05_Over.webp": {
+  "w": 1768,
+  "h": 1024,
+  "bytes": 96672,
+  "v": "24a770e74c",
+  "box": [
+   0,
+   0,
+   1768,
+   1024
+  ],
+  "px": 96635
+ },
+ "phone/MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_05_Over.webp": {
+  "w": 1326,
+  "h": 768,
+  "bytes": 28804,
+  "v": "8f3d6c04c1",
+  "box": [
+   0,
+   0,
+   1326,
+   768
+  ],
+  "px": 28768
+ },
+ "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_05_Over_Depth.webp": {
+  "w": 1768,
+  "h": 1024,
+  "bytes": 206178,
+  "v": "7356a512a0"
+ },
+ "phone/MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_05_Over_Depth.webp": {
+  "w": 1326,
+  "h": 768,
+  "bytes": 132020,
+  "v": "f69d7d468a"
+ },
+ "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_05_Top.webp": {
+  "w": 1768,
+  "h": 1024,
+  "bytes": 84814,
+  "v": "f8612bfb36",
+  "box": [
+   0,
+   0,
+   1768,
+   1024
+  ],
+  "px": 84777
+ },
+ "phone/MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_05_Top.webp": {
+  "w": 1326,
+  "h": 768,
+  "bytes": 38924,
+  "v": "3e1afa2afa",
+  "box": [
+   0,
+   0,
+   1326,
+   768
+  ],
+  "px": 38887
+ },
+ "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_05_Top_Depth.webp": {
+  "w": 1768,
+  "h": 1024,
+  "bytes": 202874,
+  "v": "a99b8b482d"
+ },
+ "phone/MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_05_Top_Depth.webp": {
+  "w": 1326,
+  "h": 768,
+  "bytes": 131660,
+  "v": "9126e0c8eb"
+ },
+ "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_06_Background.webp": {
+  "w": 2657,
+  "h": 1024,
+  "bytes": 227422,
+  "v": "4669f40413",
+  "box": [
+   0,
+   0,
+   2657,
+   1024
+  ],
+  "px": 227402
+ },
+ "phone/MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_06_Background.webp": {
+  "w": 1993,
+  "h": 768,
+  "bytes": 165066,
+  "v": "fadfd54c74",
+  "box": [
+   0,
+   0,
+   1993,
+   768
+  ],
+  "px": 165046
+ },
+ "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_06_Background_Depth.webp": {
+  "w": 2657,
+  "h": 1024,
+  "bytes": 257904,
+  "v": "413b92bfa6"
+ },
+ "phone/MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_06_Background_Depth.webp": {
+  "w": 1993,
+  "h": 768,
+  "bytes": 166580,
+  "v": "d2e60f19b1"
+ },
+ "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_06_Mid.webp": {
+  "w": 2657,
+  "h": 1024,
+  "bytes": 10016,
+  "v": "d5d1fa664b",
+  "box": [
+   0,
+   686,
+   91,
+   338
+  ],
+  "px": 9979
+ },
+ "phone/MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_06_Mid.webp": {
+  "w": 1993,
+  "h": 768,
+  "bytes": 6126,
+  "v": "742eff4c8d",
+  "box": [
+   0,
+   514,
+   71,
+   254
+  ],
+  "px": 6089
+ },
+ "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_06_Mid_Depth.webp": {
+  "w": 2657,
+  "h": 1024,
+  "bytes": 257728,
+  "v": "3825b9cf22"
+ },
+ "phone/MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_06_Mid_Depth.webp": {
+  "w": 1993,
+  "h": 768,
+  "bytes": 166402,
+  "v": "93fad7ec99"
+ },
+ "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_06_Over.webp": {
+  "w": 2657,
+  "h": 1024,
+  "bytes": 248314,
+  "v": "5ad1c0163f",
+  "box": [
+   0,
+   0,
+   1567,
+   1024
+  ],
+  "px": 248277
+ },
+ "phone/MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_06_Over.webp": {
+  "w": 1993,
+  "h": 768,
+  "bytes": 38578,
+  "v": "e6742bbdcc",
+  "box": [
+   0,
+   0,
+   1176,
+   768
+  ],
+  "px": 38541
+ },
+ "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_06_Over_Depth.webp": {
+  "w": 2657,
+  "h": 1024,
+  "bytes": 298230,
+  "v": "4c8661db4f"
+ },
+ "phone/MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_06_Over_Depth.webp": {
+  "w": 1993,
+  "h": 768,
+  "bytes": 193046,
+  "v": "9f9fae8f9d"
+ },
+ "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_06_Top.webp": {
+  "w": 2657,
+  "h": 1024,
+  "bytes": 155760,
+  "v": "d907871e09",
+  "box": [
+   0,
+   0,
+   1003,
+   1024
+  ],
+  "px": 155723
+ },
+ "phone/MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_06_Top.webp": {
+  "w": 1993,
+  "h": 768,
+  "bytes": 53208,
+  "v": "0ed70a9484",
+  "box": [
+   0,
+   0,
+   752,
+   768
+  ],
+  "px": 53171
+ },
+ "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_06_Top_Depth.webp": {
+  "w": 2657,
+  "h": 1024,
+  "bytes": 276534,
+  "v": "56b3d0c071"
+ },
+ "phone/MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_06_Top_Depth.webp": {
+  "w": 1993,
+  "h": 768,
+  "bytes": 178174,
+  "v": "c6304ca133"
+ },
+ "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_07_Background.webp": {
+  "w": 2706,
+  "h": 1024,
+  "bytes": 98046,
+  "v": "eac4923b56",
+  "box": [
+   0,
+   0,
+   2706,
+   1024
+  ],
+  "px": 98026
+ },
+ "phone/MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_07_Background.webp": {
+  "w": 2030,
+  "h": 768,
+  "bytes": 66932,
+  "v": "0363d1fad7",
+  "box": [
+   0,
+   0,
+   2030,
+   768
+  ],
+  "px": 66912
+ },
+ "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_07_Background_Depth.webp": {
+  "w": 2706,
+  "h": 1024,
+  "bytes": 287806,
+  "v": "6fb2e5e3d5"
+ },
+ "phone/MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_07_Background_Depth.webp": {
+  "w": 2030,
+  "h": 768,
+  "bytes": 182842,
+  "v": "29933b5560"
+ },
+ "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_07_Mid.webp": {
+  "w": 2706,
+  "h": 1024,
+  "bytes": 150062,
+  "v": "1ab3541e34",
+  "box": [
+   0,
+   0,
+   2626,
+   1024
+  ],
+  "px": 150026
+ },
+ "phone/MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_07_Mid.webp": {
+  "w": 2030,
+  "h": 768,
+  "bytes": 104266,
+  "v": "bc74f1849b",
+  "box": [
+   0,
+   0,
+   1973,
+   768
+  ],
+  "px": 104230
+ },
+ "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_07_Mid_Depth.webp": {
+  "w": 2706,
+  "h": 1024,
+  "bytes": 268884,
+  "v": "6008a7b69e"
+ },
+ "phone/MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_07_Mid_Depth.webp": {
+  "w": 2030,
+  "h": 768,
+  "bytes": 172626,
+  "v": "9c5854f91e"
+ },
+ "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_07_Over.webp": {
+  "w": 2706,
+  "h": 1024,
+  "bytes": 159598,
+  "v": "672a26ea23",
+  "box": [
+   66,
+   581,
+   1687,
+   443
+  ],
+  "px": 159562
+ },
+ "phone/MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_07_Over.webp": {
+  "w": 2030,
+  "h": 768,
+  "bytes": 34928,
+  "v": "a62f242fa8",
+  "box": [
+   48,
+   434,
+   1268,
+   334
+  ],
+  "px": 34892
+ },
+ "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_07_Over_Depth.webp": {
+  "w": 2706,
+  "h": 1024,
+  "bytes": 280526,
+  "v": "f8703f95ca"
+ },
+ "phone/MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_07_Over_Depth.webp": {
+  "w": 2030,
+  "h": 768,
+  "bytes": 180282,
+  "v": "c485843fd1"
+ },
+ "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_07_Top.webp": {
+  "w": 2706,
+  "h": 1024,
+  "bytes": 37104,
+  "v": "9fe0e9b21e",
+  "box": [
+   198,
+   336,
+   301,
+   617
+  ],
+  "px": 37068
+ },
+ "phone/MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_07_Top.webp": {
+  "w": 2030,
+  "h": 768,
+  "bytes": 18772,
+  "v": "2fcc1e9db5",
+  "box": [
+   147,
+   250,
+   229,
+   467
+  ],
+  "px": 18736
+ },
+ "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_07_Top_Depth.webp": {
+  "w": 2706,
+  "h": 1024,
+  "bytes": 273932,
+  "v": "ae920db428"
+ },
+ "phone/MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_07_Top_Depth.webp": {
+  "w": 2030,
+  "h": 768,
+  "bytes": 175814,
+  "v": "f4af54071e"
+ },
+ "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_08_Background.webp": {
+  "w": 2486,
+  "h": 1024,
+  "bytes": 187634,
+  "v": "ca8750ad1a",
+  "box": [
+   0,
+   0,
+   2486,
+   1024
+  ],
+  "px": 187614
+ },
+ "phone/MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_08_Background.webp": {
+  "w": 1864,
+  "h": 768,
+  "bytes": 130920,
+  "v": "60de9bb172",
+  "box": [
+   0,
+   0,
+   1864,
+   768
+  ],
+  "px": 130900
+ },
+ "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_08_Background_Depth.webp": {
+  "w": 2486,
+  "h": 1024,
+  "bytes": 395266,
+  "v": "438ea39c32"
+ },
+ "phone/MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_08_Background_Depth.webp": {
+  "w": 1864,
+  "h": 768,
+  "bytes": 236282,
+  "v": "e827a6b89a"
+ },
+ "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_08_Mid.webp": {
+  "w": 2486,
+  "h": 1024,
+  "bytes": 173520,
+  "v": "6d5ed105ea",
+  "box": [
+   44,
+   0,
+   2442,
+   1024
+  ],
+  "px": 173484
+ },
+ "phone/MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_08_Mid.webp": {
+  "w": 1864,
+  "h": 768,
+  "bytes": 88836,
+  "v": "47c0bfed4e",
+  "box": [
+   30,
+   0,
+   1834,
+   768
+  ],
+  "px": 88799
+ },
+ "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_08_Mid_Depth.webp": {
+  "w": 2486,
+  "h": 1024,
+  "bytes": 372964,
+  "v": "4d81c5c00b"
+ },
+ "phone/MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_08_Mid_Depth.webp": {
+  "w": 1864,
+  "h": 768,
+  "bytes": 238192,
+  "v": "31074fdafc"
+ },
+ "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_08_Over.webp": {
+  "w": 2486,
+  "h": 1024,
+  "bytes": 44292,
+  "v": "3167d7ed77",
+  "box": [
+   209,
+   0,
+   625,
+   1024
+  ],
+  "px": 44255
+ },
+ "phone/MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_08_Over.webp": {
+  "w": 1864,
+  "h": 768,
+  "bytes": 29900,
+  "v": "edac80c927",
+  "box": [
+   155,
+   0,
+   472,
+   768
+  ],
+  "px": 29863
+ },
+ "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_08_Over_Depth.webp": {
+  "w": 2486,
+  "h": 1024,
+  "bytes": 381942,
+  "v": "64258e323b"
+ },
+ "phone/MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_08_Over_Depth.webp": {
+  "w": 1864,
+  "h": 768,
+  "bytes": 243006,
+  "v": "11b1c4acb3"
+ },
  "MASTERS/02_The_Crash_Sequence/02_The_Crash_Sequence_02_Background.webp": {
   "w": 2602,
   "h": 1024,
@@ -8241,6 +8944,120 @@
   "bytes": 119150,
   "v": "89d38fc792"
  },
+ "MASTERS/02_The_Crash_Sequence/02_The_Crash_Sequence_06B_Background.webp": {
+  "w": 2282,
+  "h": 1024,
+  "bytes": 558388,
+  "v": "d793c75f23",
+  "box": [
+   0,
+   0,
+   2282,
+   1024
+  ],
+  "px": 558352
+ },
+ "phone/MASTERS/02_The_Crash_Sequence/02_The_Crash_Sequence_06B_Background.webp": {
+  "w": 1712,
+  "h": 768,
+  "bytes": 370448,
+  "v": "0fc4803bc4",
+  "box": [
+   0,
+   0,
+   1712,
+   768
+  ],
+  "px": 370412
+ },
+ "MASTERS/02_The_Crash_Sequence/02_The_Crash_Sequence_06B_Background_Depth.webp": {
+  "w": 2282,
+  "h": 1024,
+  "bytes": 306452,
+  "v": "23afaec1c0"
+ },
+ "phone/MASTERS/02_The_Crash_Sequence/02_The_Crash_Sequence_06B_Background_Depth.webp": {
+  "w": 1712,
+  "h": 768,
+  "bytes": 178964,
+  "v": "4f3b53b250"
+ },
+ "MASTERS/02_The_Crash_Sequence/02_The_Crash_Sequence_06B_Mid.webp": {
+  "w": 2282,
+  "h": 1024,
+  "bytes": 480438,
+  "v": "5ddc233585",
+  "box": [
+   0,
+   193,
+   2282,
+   831
+  ],
+  "px": 480401
+ },
+ "phone/MASTERS/02_The_Crash_Sequence/02_The_Crash_Sequence_06B_Mid.webp": {
+  "w": 1712,
+  "h": 768,
+  "bytes": 310286,
+  "v": "fa226c96e2",
+  "box": [
+   0,
+   145,
+   1712,
+   623
+  ],
+  "px": 310249
+ },
+ "MASTERS/02_The_Crash_Sequence/02_The_Crash_Sequence_06B_Mid_Depth.webp": {
+  "w": 2282,
+  "h": 1024,
+  "bytes": 246842,
+  "v": "8998b36c60"
+ },
+ "phone/MASTERS/02_The_Crash_Sequence/02_The_Crash_Sequence_06B_Mid_Depth.webp": {
+  "w": 1712,
+  "h": 768,
+  "bytes": 157094,
+  "v": "afe247cffb"
+ },
+ "MASTERS/02_The_Crash_Sequence/02_The_Crash_Sequence_06B_Top.webp": {
+  "w": 2282,
+  "h": 1024,
+  "bytes": 534778,
+  "v": "e1064bea79",
+  "box": [
+   0,
+   57,
+   2282,
+   967
+  ],
+  "px": 534741
+ },
+ "phone/MASTERS/02_The_Crash_Sequence/02_The_Crash_Sequence_06B_Top.webp": {
+  "w": 1712,
+  "h": 768,
+  "bytes": 320364,
+  "v": "9b552e9538",
+  "box": [
+   0,
+   43,
+   1712,
+   725
+  ],
+  "px": 320328
+ },
+ "MASTERS/02_The_Crash_Sequence/02_The_Crash_Sequence_06B_Top_Depth.webp": {
+  "w": 2282,
+  "h": 1024,
+  "bytes": 309454,
+  "v": "669f704c05"
+ },
+ "phone/MASTERS/02_The_Crash_Sequence/02_The_Crash_Sequence_06B_Top_Depth.webp": {
+  "w": 1712,
+  "h": 768,
+  "bytes": 199410,
+  "v": "ecb36590bf"
+ },
  "MASTERS/02_The_Crash_Sequence/02_The_Crash_Sequence_06_Background.webp": {
   "w": 2746,
   "h": 1024,
@@ -8355,118 +9172,2232 @@
   "bytes": 145068,
   "v": "22a57c55ed"
  },
- "MASTERS/02_The_Crash_Sequence/02_The_Crash_Sequence_07_Background.webp": {
-  "w": 1965,
+ "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_03_Background.webp": {
+  "w": 2300,
   "h": 1024,
-  "bytes": 216268,
-  "v": "3e981eb5b3",
+  "bytes": 236684,
+  "v": "68882cbb81",
   "box": [
    0,
    0,
-   1965,
+   2300,
    1024
   ],
-  "px": 216248
+  "px": 236664
  },
- "phone/MASTERS/02_The_Crash_Sequence/02_The_Crash_Sequence_07_Background.webp": {
-  "w": 1474,
+ "phone/MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_03_Background.webp": {
+  "w": 1725,
   "h": 768,
-  "bytes": 154086,
-  "v": "bc2362e64a",
+  "bytes": 165622,
+  "v": "694dd2f304",
   "box": [
    0,
    0,
-   1474,
+   1725,
    768
   ],
-  "px": 154066
+  "px": 165602
  },
- "MASTERS/02_The_Crash_Sequence/02_The_Crash_Sequence_07_Background_Depth.webp": {
-  "w": 1965,
+ "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_03_Background_Depth.webp": {
+  "w": 2300,
   "h": 1024,
-  "bytes": 230826,
-  "v": "af41e59228"
+  "bytes": 228814,
+  "v": "09ca839f3b"
  },
- "phone/MASTERS/02_The_Crash_Sequence/02_The_Crash_Sequence_07_Background_Depth.webp": {
-  "w": 1474,
+ "phone/MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_03_Background_Depth.webp": {
+  "w": 1725,
   "h": 768,
-  "bytes": 142702,
-  "v": "e25f37d9c4"
+  "bytes": 154226,
+  "v": "4f1aae8e30"
  },
- "MASTERS/02_The_Crash_Sequence/02_The_Crash_Sequence_07_Mid.webp": {
-  "w": 1965,
+ "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_03_Mid.webp": {
+  "w": 2300,
   "h": 1024,
-  "bytes": 199562,
-  "v": "75ffb4e973",
+  "bytes": 364868,
+  "v": "0ce3c61417",
   "box": [
    0,
-   120,
-   1965,
-   904
+   0,
+   2300,
+   1024
+  ],
+  "px": 364831
+ },
+ "phone/MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_03_Mid.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 242478,
+  "v": "e185a469a2",
+  "box": [
+   0,
+   0,
+   1725,
+   768
+  ],
+  "px": 242442
+ },
+ "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_03_Mid_Depth.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 387618,
+  "v": "9f1a3bb36f"
+ },
+ "phone/MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_03_Mid_Depth.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 229402,
+  "v": "e9d2d54f8d"
+ },
+ "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_03_Top.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 371106,
+  "v": "dea507ba9a",
+  "box": [
+   0,
+   227,
+   2300,
+   797
+  ],
+  "px": 371070
+ },
+ "phone/MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_03_Top.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 214892,
+  "v": "12902813b0",
+  "box": [
+   0,
+   169,
+   1725,
+   599
+  ],
+  "px": 214856
+ },
+ "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_03_Top_Depth.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 227604,
+  "v": "8e494d7699"
+ },
+ "phone/MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_03_Top_Depth.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 140314,
+  "v": "26c6a55997"
+ },
+ "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_04_Background.webp": {
+  "w": 2394,
+  "h": 1024,
+  "bytes": 144654,
+  "v": "7a2cc7f8b1",
+  "box": [
+   0,
+   0,
+   2394,
+   1024
+  ],
+  "px": 144618
+ },
+ "phone/MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_04_Background.webp": {
+  "w": 1796,
+  "h": 768,
+  "bytes": 100556,
+  "v": "a5f456eeab",
+  "box": [
+   0,
+   0,
+   1796,
+   768
+  ],
+  "px": 100519
+ },
+ "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_04_Background_Depth.webp": {
+  "w": 2394,
+  "h": 1024,
+  "bytes": 253356,
+  "v": "4705fa67b5"
+ },
+ "phone/MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_04_Background_Depth.webp": {
+  "w": 1796,
+  "h": 768,
+  "bytes": 163526,
+  "v": "2a409a1efb"
+ },
+ "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_04_Mid.webp": {
+  "w": 2394,
+  "h": 1024,
+  "bytes": 244308,
+  "v": "2bb1cd2b2a",
+  "box": [
+   0,
+   0,
+   2394,
+   1024
+  ],
+  "px": 244272
+ },
+ "phone/MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_04_Mid.webp": {
+  "w": 1796,
+  "h": 768,
+  "bytes": 166338,
+  "v": "f48a77c4c0",
+  "box": [
+   0,
+   0,
+   1796,
+   768
+  ],
+  "px": 166301
+ },
+ "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_04_Mid_Depth.webp": {
+  "w": 2394,
+  "h": 1024,
+  "bytes": 288056,
+  "v": "b42a48bf14"
+ },
+ "phone/MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_04_Mid_Depth.webp": {
+  "w": 1796,
+  "h": 768,
+  "bytes": 185964,
+  "v": "f14f820a57"
+ },
+ "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_04_Over.webp": {
+  "w": 2394,
+  "h": 1024,
+  "bytes": 174528,
+  "v": "f75020cee8",
+  "box": [
+   908,
+   0,
+   1486,
+   1024
+  ],
+  "px": 174491
+ },
+ "phone/MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_04_Over.webp": {
+  "w": 1796,
+  "h": 768,
+  "bytes": 105732,
+  "v": "d58ca76e8c",
+  "box": [
+   679,
+   0,
+   1117,
+   768
+  ],
+  "px": 105696
+ },
+ "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_04_Over_Depth.webp": {
+  "w": 2394,
+  "h": 1024,
+  "bytes": 312380,
+  "v": "280296024e"
+ },
+ "phone/MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_04_Over_Depth.webp": {
+  "w": 1796,
+  "h": 768,
+  "bytes": 195056,
+  "v": "430633ab64"
+ },
+ "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_04_Top.webp": {
+  "w": 2394,
+  "h": 1024,
+  "bytes": 199562,
+  "v": "86dbccc388",
+  "box": [
+   0,
+   236,
+   2394,
+   788
   ],
   "px": 199526
  },
- "phone/MASTERS/02_The_Crash_Sequence/02_The_Crash_Sequence_07_Mid.webp": {
-  "w": 1474,
+ "phone/MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_04_Top.webp": {
+  "w": 1796,
   "h": 768,
-  "bytes": 126352,
-  "v": "05937a2c45",
+  "bytes": 131864,
+  "v": "e7dc1de1d8",
   "box": [
    0,
-   90,
-   1474,
-   678
+   174,
+   1796,
+   594
   ],
-  "px": 126315
+  "px": 131827
  },
- "MASTERS/02_The_Crash_Sequence/02_The_Crash_Sequence_07_Mid_Depth.webp": {
-  "w": 1965,
+ "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_04_Top_Depth.webp": {
+  "w": 2394,
   "h": 1024,
-  "bytes": 265088,
-  "v": "504d5d61a0"
+  "bytes": 191628,
+  "v": "cb715f3078"
  },
- "phone/MASTERS/02_The_Crash_Sequence/02_The_Crash_Sequence_07_Mid_Depth.webp": {
-  "w": 1474,
+ "phone/MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_04_Top_Depth.webp": {
+  "w": 1796,
   "h": 768,
-  "bytes": 148096,
-  "v": "4cc0566c59"
+  "bytes": 123538,
+  "v": "f11d2f77e8"
  },
- "MASTERS/02_The_Crash_Sequence/02_The_Crash_Sequence_07_Top.webp": {
-  "w": 1965,
+ "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_05_Background.webp": {
+  "w": 2300,
   "h": 1024,
-  "bytes": 51958,
-  "v": "3eb899455a",
+  "bytes": 76106,
+  "v": "dad77ed542",
   "box": [
    0,
    0,
-   1965,
+   2300,
    1024
   ],
-  "px": 51922
+  "px": 76086
  },
- "phone/MASTERS/02_The_Crash_Sequence/02_The_Crash_Sequence_07_Top.webp": {
-  "w": 1474,
+ "phone/MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_05_Background.webp": {
+  "w": 1725,
   "h": 768,
-  "bytes": 28972,
-  "v": "ea275a1f6e",
+  "bytes": 50362,
+  "v": "9afc0399ca",
   "box": [
    0,
    0,
-   1474,
+   1725,
    768
   ],
-  "px": 28935
+  "px": 50342
  },
- "MASTERS/02_The_Crash_Sequence/02_The_Crash_Sequence_07_Top_Depth.webp": {
-  "w": 1965,
+ "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_05_Background_Depth.webp": {
+  "w": 2300,
   "h": 1024,
-  "bytes": 66168,
-  "v": "9d97aad64f"
+  "bytes": 197472,
+  "v": "5b5dc9dec4"
  },
- "phone/MASTERS/02_The_Crash_Sequence/02_The_Crash_Sequence_07_Top_Depth.webp": {
-  "w": 1474,
+ "phone/MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_05_Background_Depth.webp": {
+  "w": 1725,
   "h": 768,
-  "bytes": 42620,
-  "v": "f422c88231"
+  "bytes": 135366,
+  "v": "ae779f9b37"
+ },
+ "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_05_Mid.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 143208,
+  "v": "862bfe5bf0",
+  "box": [
+   0,
+   0,
+   2300,
+   1024
+  ],
+  "px": 143172
+ },
+ "phone/MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_05_Mid.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 78776,
+  "v": "19fb801be4",
+  "box": [
+   0,
+   0,
+   1725,
+   768
+  ],
+  "px": 78739
+ },
+ "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_05_Mid_Depth.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 259560,
+  "v": "c2e759daad"
+ },
+ "phone/MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_05_Mid_Depth.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 171994,
+  "v": "357d9fd660"
+ },
+ "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_06_Background.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 96240,
+  "v": "75191b8bee",
+  "box": [
+   0,
+   0,
+   2300,
+   1024
+  ],
+  "px": 96220
+ },
+ "phone/MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_06_Background.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 65170,
+  "v": "be5b712ae1",
+  "box": [
+   0,
+   0,
+   1725,
+   768
+  ],
+  "px": 65150
+ },
+ "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_06_Background_Depth.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 201452,
+  "v": "f1afaf55a4"
+ },
+ "phone/MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_06_Background_Depth.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 135758,
+  "v": "f25bffc342"
+ },
+ "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_06_Mid.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 150310,
+  "v": "027041bcbe",
+  "box": [
+   0,
+   89,
+   2300,
+   935
+  ],
+  "px": 150274
+ },
+ "phone/MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_06_Mid.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 91050,
+  "v": "24450933b7",
+  "box": [
+   0,
+   67,
+   1725,
+   701
+  ],
+  "px": 91013
+ },
+ "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_06_Mid_Depth.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 200804,
+  "v": "66ecb8ed14"
+ },
+ "phone/MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_06_Mid_Depth.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 135282,
+  "v": "b64bbe6296"
+ },
+ "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_06_Top.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 191880,
+  "v": "f15207a769",
+  "box": [
+   0,
+   595,
+   2300,
+   429
+  ],
+  "px": 191843
+ },
+ "phone/MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_06_Top.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 78478,
+  "v": "46a285f4ef",
+  "box": [
+   0,
+   445,
+   1725,
+   323
+  ],
+  "px": 78442
+ },
+ "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_06_Top_Depth.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 50998,
+  "v": "cbfa444fa7"
+ },
+ "phone/MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_06_Top_Depth.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 32108,
+  "v": "fc50b90c46"
+ },
+ "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_07_Background.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 192438,
+  "v": "120d67ab26",
+  "box": [
+   0,
+   0,
+   2300,
+   1024
+  ],
+  "px": 192418
+ },
+ "phone/MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_07_Background.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 133810,
+  "v": "aaaeb68ad3",
+  "box": [
+   0,
+   0,
+   1725,
+   768
+  ],
+  "px": 133790
+ },
+ "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_07_Background_Depth.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 242826,
+  "v": "2e8b88084e"
+ },
+ "phone/MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_07_Background_Depth.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 159944,
+  "v": "805b3e4ddb"
+ },
+ "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_07_Mid.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 57318,
+  "v": "f62fc0204d",
+  "box": [
+   0,
+   554,
+   754,
+   470
+  ],
+  "px": 57281
+ },
+ "phone/MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_07_Mid.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 19458,
+  "v": "7405c9956b",
+  "box": [
+   0,
+   415,
+   566,
+   353
+  ],
+  "px": 19422
+ },
+ "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_07_Mid_Depth.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 242726,
+  "v": "a76cc640f1"
+ },
+ "phone/MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_07_Mid_Depth.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 159926,
+  "v": "df3ea6a6c1"
+ },
+ "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_07_Top.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 280700,
+  "v": "7c70e4161c",
+  "box": [
+   0,
+   569,
+   2171,
+   455
+  ],
+  "px": 280664
+ },
+ "phone/MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_07_Top.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 96264,
+  "v": "3a7ecafad6",
+  "box": [
+   0,
+   425,
+   1630,
+   343
+  ],
+  "px": 96228
+ },
+ "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_07_Top_Depth.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 62556,
+  "v": "3af7dde3e5"
+ },
+ "phone/MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_07_Top_Depth.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 39764,
+  "v": "599f1ab5e6"
+ },
+ "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_08_Background.webp": {
+  "w": 2059,
+  "h": 1024,
+  "bytes": 206132,
+  "v": "dec79aebb4",
+  "box": [
+   0,
+   0,
+   2059,
+   1024
+  ],
+  "px": 206112
+ },
+ "phone/MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_08_Background.webp": {
+  "w": 1544,
+  "h": 768,
+  "bytes": 140484,
+  "v": "b3fafc2730",
+  "box": [
+   0,
+   0,
+   1544,
+   768
+  ],
+  "px": 140464
+ },
+ "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_08_Background_Depth.webp": {
+  "w": 2059,
+  "h": 1024,
+  "bytes": 250814,
+  "v": "a754f22f2e"
+ },
+ "phone/MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_08_Background_Depth.webp": {
+  "w": 1544,
+  "h": 768,
+  "bytes": 166178,
+  "v": "fb25ac60d8"
+ },
+ "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_08_Mid_Depth.webp": {
+  "w": 2059,
+  "h": 1024,
+  "bytes": 250756,
+  "v": "ce0f802ab1"
+ },
+ "phone/MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_08_Mid_Depth.webp": {
+  "w": 1544,
+  "h": 768,
+  "bytes": 166048,
+  "v": "4edeb48e32"
+ },
+ "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_08_Top.webp": {
+  "w": 2059,
+  "h": 1024,
+  "bytes": 269472,
+  "v": "ef17ebfe2f",
+  "box": [
+   140,
+   630,
+   1919,
+   394
+  ],
+  "px": 269435
+ },
+ "phone/MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_08_Top.webp": {
+  "w": 1544,
+  "h": 768,
+  "bytes": 73084,
+  "v": "ed191acb1a",
+  "box": [
+   104,
+   472,
+   1440,
+   296
+  ],
+  "px": 73047
+ },
+ "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_08_Top_Depth.webp": {
+  "w": 2059,
+  "h": 1024,
+  "bytes": 40992,
+  "v": "59b5469ba9"
+ },
+ "phone/MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_08_Top_Depth.webp": {
+  "w": 1544,
+  "h": 768,
+  "bytes": 26178,
+  "v": "7347624dc7"
+ },
+ "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_02_Background.webp": {
+  "w": 2541,
+  "h": 1024,
+  "bytes": 170782,
+  "v": "3e3bcea023",
+  "box": [
+   0,
+   0,
+   2541,
+   1024
+  ],
+  "px": 170762
+ },
+ "phone/MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_02_Background.webp": {
+  "w": 1906,
+  "h": 768,
+  "bytes": 118610,
+  "v": "281d275cc5",
+  "box": [
+   0,
+   0,
+   1906,
+   768
+  ],
+  "px": 118590
+ },
+ "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_02_Background_Depth.webp": {
+  "w": 2541,
+  "h": 1024,
+  "bytes": 346688,
+  "v": "cb5769458d"
+ },
+ "phone/MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_02_Background_Depth.webp": {
+  "w": 1906,
+  "h": 768,
+  "bytes": 214098,
+  "v": "edbb2582ff"
+ },
+ "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_02_Mid.webp": {
+  "w": 2541,
+  "h": 1024,
+  "bytes": 282968,
+  "v": "ed1ec311c3",
+  "box": [
+   54,
+   0,
+   2487,
+   1024
+  ],
+  "px": 282931
+ },
+ "phone/MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_02_Mid.webp": {
+  "w": 1906,
+  "h": 768,
+  "bytes": 176456,
+  "v": "db5468aa8f",
+  "box": [
+   41,
+   0,
+   1865,
+   768
+  ],
+  "px": 176420
+ },
+ "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_02_Mid_Depth.webp": {
+  "w": 2541,
+  "h": 1024,
+  "bytes": 365106,
+  "v": "9c36c61c2f"
+ },
+ "phone/MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_02_Mid_Depth.webp": {
+  "w": 1906,
+  "h": 768,
+  "bytes": 226752,
+  "v": "4ded00aa86"
+ },
+ "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_02_Top.webp": {
+  "w": 2541,
+  "h": 1024,
+  "bytes": 198318,
+  "v": "00868aa876",
+  "box": [
+   0,
+   0,
+   1827,
+   1024
+  ],
+  "px": 198281
+ },
+ "phone/MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_02_Top.webp": {
+  "w": 1906,
+  "h": 768,
+  "bytes": 96380,
+  "v": "4da4adc49c",
+  "box": [
+   0,
+   0,
+   1372,
+   768
+  ],
+  "px": 96343
+ },
+ "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_02_Top_Depth.webp": {
+  "w": 2541,
+  "h": 1024,
+  "bytes": 118952,
+  "v": "4c05be25f0"
+ },
+ "phone/MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_02_Top_Depth.webp": {
+  "w": 1906,
+  "h": 768,
+  "bytes": 70620,
+  "v": "f3e8a17598"
+ },
+ "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_03_Background.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 159766,
+  "v": "d52f6c65b4",
+  "box": [
+   0,
+   0,
+   2300,
+   1024
+  ],
+  "px": 159746
+ },
+ "phone/MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_03_Background.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 112590,
+  "v": "7c99e03017",
+  "box": [
+   0,
+   0,
+   1725,
+   768
+  ],
+  "px": 112570
+ },
+ "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_03_Background_Depth.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 238058,
+  "v": "0a9c7cd5a7"
+ },
+ "phone/MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_03_Background_Depth.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 159068,
+  "v": "a1fd6be6e5"
+ },
+ "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_03_Mid.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 8246,
+  "v": "d1185ee1c1",
+  "box": [
+   0,
+   399,
+   91,
+   625
+  ],
+  "px": 8210
+ },
+ "phone/MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_03_Mid.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 4808,
+  "v": "ae71638680",
+  "box": [
+   0,
+   299,
+   68,
+   469
+  ],
+  "px": 4772
+ },
+ "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_03_Mid_Depth.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 323642,
+  "v": "490272abcc"
+ },
+ "phone/MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_03_Mid_Depth.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 190868,
+  "v": "f68161bd54"
+ },
+ "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_03_Top.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 179422,
+  "v": "24d722ee47",
+  "box": [
+   0,
+   0,
+   2300,
+   1024
+  ],
+  "px": 179385
+ },
+ "phone/MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_03_Top.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 116956,
+  "v": "760288fff7",
+  "box": [
+   0,
+   0,
+   1725,
+   768
+  ],
+  "px": 116920
+ },
+ "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_03_Top_Depth.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 191798,
+  "v": "f1c1689d7b"
+ },
+ "phone/MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_03_Top_Depth.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 116882,
+  "v": "43291e0e73"
+ },
+ "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_04_Background.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 124354,
+  "v": "f2792b52c0",
+  "box": [
+   0,
+   0,
+   2300,
+   1024
+  ],
+  "px": 124334
+ },
+ "phone/MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_04_Background.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 86836,
+  "v": "4b55272893",
+  "box": [
+   0,
+   0,
+   1725,
+   768
+  ],
+  "px": 86816
+ },
+ "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_04_Background_Depth.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 213612,
+  "v": "395c4fc3ac"
+ },
+ "phone/MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_04_Background_Depth.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 141030,
+  "v": "93c169ab47"
+ },
+ "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_04_Mid.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 38734,
+  "v": "f50a2a4c71",
+  "box": [
+   897,
+   0,
+   1023,
+   936
+  ],
+  "px": 38697
+ },
+ "phone/MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_04_Mid.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 25726,
+  "v": "62ab1a8598",
+  "box": [
+   671,
+   0,
+   771,
+   704
+  ],
+  "px": 25690
+ },
+ "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_04_Mid_Depth.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 145128,
+  "v": "e9bca52cb6"
+ },
+ "phone/MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_04_Mid_Depth.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 90502,
+  "v": "7525a222e4"
+ },
+ "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_04_Top.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 86476,
+  "v": "fe9f505777",
+  "box": [
+   0,
+   0,
+   2300,
+   1024
+  ],
+  "px": 86440
+ },
+ "phone/MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_04_Top.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 56828,
+  "v": "e98cc96e6c",
+  "box": [
+   0,
+   0,
+   1725,
+   768
+  ],
+  "px": 56791
+ },
+ "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_04_Top_Depth.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 141576,
+  "v": "2f415ed3d1"
+ },
+ "phone/MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_04_Top_Depth.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 98404,
+  "v": "c4d1e0037e"
+ },
+ "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_05_Background.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 125402,
+  "v": "cd14e909b9",
+  "box": [
+   0,
+   0,
+   2300,
+   1024
+  ],
+  "px": 125382
+ },
+ "phone/MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_05_Background.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 86648,
+  "v": "999618e888",
+  "box": [
+   0,
+   0,
+   1725,
+   768
+  ],
+  "px": 86628
+ },
+ "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_05_Background_Depth.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 255004,
+  "v": "60bf7d18c3"
+ },
+ "phone/MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_05_Background_Depth.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 168500,
+  "v": "a3be427964"
+ },
+ "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_05_Mid.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 199066,
+  "v": "d52ad9c897",
+  "box": [
+   406,
+   32,
+   1894,
+   992
+  ],
+  "px": 199030
+ },
+ "phone/MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_05_Mid.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 99182,
+  "v": "e13bd3da2f",
+  "box": [
+   304,
+   22,
+   1421,
+   746
+  ],
+  "px": 99146
+ },
+ "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_05_Mid_Depth.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 247864,
+  "v": "bbb9f789b1"
+ },
+ "phone/MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_05_Mid_Depth.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 165876,
+  "v": "de06e93f82"
+ },
+ "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_05_Top.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 147610,
+  "v": "bf294da127",
+  "box": [
+   0,
+   522,
+   2260,
+   502
+  ],
+  "px": 147574
+ },
+ "phone/MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_05_Top.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 84612,
+  "v": "0b6c66511a",
+  "box": [
+   0,
+   390,
+   1697,
+   378
+  ],
+  "px": 84575
+ },
+ "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_05_Top_Depth.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 52128,
+  "v": "36426134a5"
+ },
+ "phone/MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_05_Top_Depth.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 34572,
+  "v": "a94ef50680"
+ },
+ "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_06_Background.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 153572,
+  "v": "8f52a8b002",
+  "box": [
+   0,
+   0,
+   2300,
+   1024
+  ],
+  "px": 153552
+ },
+ "phone/MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_06_Background.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 106562,
+  "v": "690053cbfe",
+  "box": [
+   0,
+   0,
+   1725,
+   768
+  ],
+  "px": 106542
+ },
+ "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_06_Background_Depth.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 289506,
+  "v": "cb3c55b730"
+ },
+ "phone/MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_06_Background_Depth.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 179412,
+  "v": "4f8df3c749"
+ },
+ "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_06_Mid.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 74358,
+  "v": "f94f1a46ef",
+  "box": [
+   0,
+   0,
+   504,
+   1024
+  ],
+  "px": 74321
+ },
+ "phone/MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_06_Mid.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 49976,
+  "v": "e81166bf2c",
+  "box": [
+   0,
+   0,
+   378,
+   768
+  ],
+  "px": 49940
+ },
+ "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_06_Mid_Depth.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 258750,
+  "v": "c6d610b31c"
+ },
+ "phone/MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_06_Mid_Depth.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 151166,
+  "v": "d814479ade"
+ },
+ "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_06_Top_Depth.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 144,
+  "v": "305dc7063e"
+ },
+ "phone/MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_06_Top_Depth.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 100,
+  "v": "80e141ecf7"
+ },
+ "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_07_Background.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 75246,
+  "v": "aa9f454912",
+  "box": [
+   0,
+   0,
+   2300,
+   1024
+  ],
+  "px": 75226
+ },
+ "phone/MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_07_Background.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 50986,
+  "v": "db8acb6739",
+  "box": [
+   0,
+   0,
+   1725,
+   768
+  ],
+  "px": 50966
+ },
+ "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_07_Background_Depth.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 229482,
+  "v": "ec16fa5a82"
+ },
+ "phone/MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_07_Background_Depth.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 160918,
+  "v": "f9d98fa9bd"
+ },
+ "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_07_Mid.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 153676,
+  "v": "ea8c11ec27",
+  "box": [
+   40,
+   0,
+   2260,
+   1024
+  ],
+  "px": 153639
+ },
+ "phone/MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_07_Mid.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 87078,
+  "v": "1afafb692d",
+  "box": [
+   30,
+   0,
+   1695,
+   768
+  ],
+  "px": 87042
+ },
+ "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_07_Mid_Depth.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 234850,
+  "v": "a99d5b2470"
+ },
+ "phone/MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_07_Mid_Depth.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 161084,
+  "v": "736905c66e"
+ },
+ "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_07_Top.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 120140,
+  "v": "6410dbb46f",
+  "box": [
+   204,
+   0,
+   977,
+   1024
+  ],
+  "px": 120103
+ },
+ "phone/MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_07_Top.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 77322,
+  "v": "7a8f0bed28",
+  "box": [
+   151,
+   0,
+   736,
+   768
+  ],
+  "px": 77286
+ },
+ "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_07_Top_Depth.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 120284,
+  "v": "fbecd10ca3"
+ },
+ "phone/MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_07_Top_Depth.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 77932,
+  "v": "583ffc358d"
+ },
+ "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_08_Background.webp": {
+  "w": 2059,
+  "h": 1024,
+  "bytes": 94044,
+  "v": "4131250d1d",
+  "box": [
+   0,
+   0,
+   2059,
+   1024
+  ],
+  "px": 94024
+ },
+ "phone/MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_08_Background.webp": {
+  "w": 1544,
+  "h": 768,
+  "bytes": 63176,
+  "v": "c5ba9da3dd",
+  "box": [
+   0,
+   0,
+   1544,
+   768
+  ],
+  "px": 63156
+ },
+ "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_08_Background_Depth.webp": {
+  "w": 2059,
+  "h": 1024,
+  "bytes": 213588,
+  "v": "4ba0b3a539"
+ },
+ "phone/MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_08_Background_Depth.webp": {
+  "w": 1544,
+  "h": 768,
+  "bytes": 148640,
+  "v": "d093025523"
+ },
+ "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_08_Mid.webp": {
+  "w": 2059,
+  "h": 1024,
+  "bytes": 156558,
+  "v": "f63368b187",
+  "box": [
+   0,
+   0,
+   2059,
+   1024
+  ],
+  "px": 156521
+ },
+ "phone/MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_08_Mid.webp": {
+  "w": 1544,
+  "h": 768,
+  "bytes": 103066,
+  "v": "f6b8329534",
+  "box": [
+   0,
+   0,
+   1544,
+   768
+  ],
+  "px": 103030
+ },
+ "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_08_Mid_Depth.webp": {
+  "w": 2059,
+  "h": 1024,
+  "bytes": 261750,
+  "v": "829155be57"
+ },
+ "phone/MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_08_Mid_Depth.webp": {
+  "w": 1544,
+  "h": 768,
+  "bytes": 168096,
+  "v": "f56d26d9aa"
+ },
+ "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_08_Top.webp": {
+  "w": 2059,
+  "h": 1024,
+  "bytes": 109306,
+  "v": "2278d92aaf",
+  "box": [
+   189,
+   546,
+   1870,
+   478
+  ],
+  "px": 109270
+ },
+ "phone/MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_08_Top.webp": {
+  "w": 1544,
+  "h": 768,
+  "bytes": 73758,
+  "v": "ee8295debe",
+  "box": [
+   141,
+   409,
+   1403,
+   359
+  ],
+  "px": 73722
+ },
+ "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_08_Top_Depth.webp": {
+  "w": 2059,
+  "h": 1024,
+  "bytes": 81342,
+  "v": "7dc246cff1"
+ },
+ "phone/MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_08_Top_Depth.webp": {
+  "w": 1544,
+  "h": 768,
+  "bytes": 50944,
+  "v": "1c4d4b9a19"
+ },
+ "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_02_Background.webp": {
+  "w": 2541,
+  "h": 1024,
+  "bytes": 108580,
+  "v": "7eb2b88322",
+  "box": [
+   0,
+   0,
+   2541,
+   1024
+  ],
+  "px": 108560
+ },
+ "phone/MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_02_Background.webp": {
+  "w": 1906,
+  "h": 768,
+  "bytes": 74506,
+  "v": "8bee90f061",
+  "box": [
+   0,
+   0,
+   1906,
+   768
+  ],
+  "px": 74486
+ },
+ "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_02_Background_Depth.webp": {
+  "w": 2541,
+  "h": 1024,
+  "bytes": 335362,
+  "v": "4f70d1c145"
+ },
+ "phone/MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_02_Background_Depth.webp": {
+  "w": 1906,
+  "h": 768,
+  "bytes": 220988,
+  "v": "f03d74017a"
+ },
+ "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_02_Mid.webp": {
+  "w": 2541,
+  "h": 1024,
+  "bytes": 154776,
+  "v": "0c925f1255",
+  "box": [
+   0,
+   0,
+   2541,
+   1024
+  ],
+  "px": 154740
+ },
+ "phone/MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_02_Mid.webp": {
+  "w": 1906,
+  "h": 768,
+  "bytes": 103684,
+  "v": "3bb97ca415",
+  "box": [
+   0,
+   0,
+   1906,
+   768
+  ],
+  "px": 103648
+ },
+ "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_02_Mid_Depth.webp": {
+  "w": 2541,
+  "h": 1024,
+  "bytes": 249714,
+  "v": "a1eab8e14f"
+ },
+ "phone/MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_02_Mid_Depth.webp": {
+  "w": 1906,
+  "h": 768,
+  "bytes": 152116,
+  "v": "2ca9ff1a80"
+ },
+ "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_02_Over.webp": {
+  "w": 2541,
+  "h": 1024,
+  "bytes": 11986,
+  "v": "453c4ddc07",
+  "box": [
+   0,
+   770,
+   464,
+   254
+  ],
+  "px": 11950
+ },
+ "phone/MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_02_Over.webp": {
+  "w": 1906,
+  "h": 768,
+  "bytes": 7404,
+  "v": "731334a814",
+  "box": [
+   0,
+   576,
+   349,
+   192
+  ],
+  "px": 7367
+ },
+ "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_02_Over_Depth.webp": {
+  "w": 2541,
+  "h": 1024,
+  "bytes": 10034,
+  "v": "8a0a54a49c"
+ },
+ "phone/MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_02_Over_Depth.webp": {
+  "w": 1906,
+  "h": 768,
+  "bytes": 6844,
+  "v": "04dfbeb5b2"
+ },
+ "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_02_Top.webp": {
+  "w": 2541,
+  "h": 1024,
+  "bytes": 101598,
+  "v": "ca5b204f66",
+  "box": [
+   1184,
+   267,
+   1357,
+   757
+  ],
+  "px": 101562
+ },
+ "phone/MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_02_Top.webp": {
+  "w": 1906,
+  "h": 768,
+  "bytes": 66874,
+  "v": "e261a1034f",
+  "box": [
+   888,
+   199,
+   1018,
+   569
+  ],
+  "px": 66837
+ },
+ "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_02_Top_Depth.webp": {
+  "w": 2541,
+  "h": 1024,
+  "bytes": 46836,
+  "v": "eeaf82b8fa"
+ },
+ "phone/MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_02_Top_Depth.webp": {
+  "w": 1906,
+  "h": 768,
+  "bytes": 31598,
+  "v": "43c92bbdba"
+ },
+ "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_03_Background.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 183100,
+  "v": "3b89b5870a",
+  "box": [
+   0,
+   0,
+   2300,
+   1024
+  ],
+  "px": 183080
+ },
+ "phone/MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_03_Background.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 127266,
+  "v": "9c46c01f68",
+  "box": [
+   0,
+   0,
+   1725,
+   768
+  ],
+  "px": 127246
+ },
+ "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_03_Background_Depth.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 284228,
+  "v": "345ca5df38"
+ },
+ "phone/MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_03_Background_Depth.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 186408,
+  "v": "fb98e74601"
+ },
+ "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_03_Mid.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 368298,
+  "v": "121eda8cf0",
+  "box": [
+   0,
+   0,
+   2300,
+   1024
+  ],
+  "px": 368262
+ },
+ "phone/MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_03_Mid.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 256856,
+  "v": "9678f5014c",
+  "box": [
+   0,
+   0,
+   1725,
+   768
+  ],
+  "px": 256820
+ },
+ "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_03_Mid_Depth.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 338460,
+  "v": "7bb5660d61"
+ },
+ "phone/MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_03_Mid_Depth.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 205968,
+  "v": "bafd969fb7"
+ },
+ "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_03_Top.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 224828,
+  "v": "abe9e04a0a",
+  "box": [
+   0,
+   428,
+   1286,
+   596
+  ],
+  "px": 224791
+ },
+ "phone/MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_03_Top.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 50654,
+  "v": "6c2e240b15",
+  "box": [
+   0,
+   320,
+   965,
+   448
+  ],
+  "px": 50617
+ },
+ "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_03_Top_Depth.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 31578,
+  "v": "cdfcd0b399"
+ },
+ "phone/MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_03_Top_Depth.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 21144,
+  "v": "2bca325385"
+ },
+ "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_04_Background.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 206858,
+  "v": "807c5e1a7c",
+  "box": [
+   0,
+   0,
+   2300,
+   1024
+  ],
+  "px": 206838
+ },
+ "phone/MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_04_Background.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 145694,
+  "v": "3b70aaa1d5",
+  "box": [
+   0,
+   0,
+   1725,
+   768
+  ],
+  "px": 145674
+ },
+ "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_04_Background_Depth.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 314328,
+  "v": "0843cca396"
+ },
+ "phone/MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_04_Background_Depth.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 202326,
+  "v": "e779969303"
+ },
+ "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_04_Mid.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 269768,
+  "v": "fe34db530e",
+  "box": [
+   0,
+   0,
+   2300,
+   1024
+  ],
+  "px": 269732
+ },
+ "phone/MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_04_Mid.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 180230,
+  "v": "8887d04d6c",
+  "box": [
+   0,
+   0,
+   1725,
+   768
+  ],
+  "px": 180194
+ },
+ "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_04_Mid_Depth.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 331464,
+  "v": "5a64193ace"
+ },
+ "phone/MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_04_Mid_Depth.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 195806,
+  "v": "8b9db870a8"
+ },
+ "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_04_Over.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 7538,
+  "v": "02af47caf4",
+  "box": [
+   2101,
+   835,
+   199,
+   189
+  ],
+  "px": 7501
+ },
+ "phone/MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_04_Over.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 4690,
+  "v": "1e503dae9b",
+  "box": [
+   1574,
+   625,
+   151,
+   143
+  ],
+  "px": 4654
+ },
+ "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_04_Over_Depth.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 846,
+  "v": "911c6dcbe5"
+ },
+ "phone/MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_04_Over_Depth.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 562,
+  "v": "deeaa7e227"
+ },
+ "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_04_Top.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 96726,
+  "v": "f541734186",
+  "box": [
+   670,
+   175,
+   1337,
+   849
+  ],
+  "px": 96689
+ },
+ "phone/MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_04_Top.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 67798,
+  "v": "25e339035e",
+  "box": [
+   502,
+   130,
+   1006,
+   638
+  ],
+  "px": 67762
+ },
+ "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_04_Top_Depth.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 45862,
+  "v": "b554ffb831"
+ },
+ "phone/MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_04_Top_Depth.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 29966,
+  "v": "8bdbebea5d"
+ },
+ "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_05_Background.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 201760,
+  "v": "8b1c43644e",
+  "box": [
+   0,
+   0,
+   2300,
+   1024
+  ],
+  "px": 201740
+ },
+ "phone/MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_05_Background.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 146396,
+  "v": "86b87251ce",
+  "box": [
+   0,
+   0,
+   1725,
+   768
+  ],
+  "px": 146376
+ },
+ "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_05_Background_Depth.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 263304,
+  "v": "4fd7c2f18d"
+ },
+ "phone/MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_05_Background_Depth.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 177328,
+  "v": "73ca68db43"
+ },
+ "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_05_Mid.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 199932,
+  "v": "2893ab7568",
+  "box": [
+   0,
+   0,
+   2300,
+   1024
+  ],
+  "px": 199895
+ },
+ "phone/MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_05_Mid.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 123910,
+  "v": "2a226c17ba",
+  "box": [
+   0,
+   0,
+   1725,
+   768
+  ],
+  "px": 123874
+ },
+ "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_05_Mid_Depth.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 245082,
+  "v": "75b967fb76"
+ },
+ "phone/MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_05_Mid_Depth.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 162194,
+  "v": "5926019d3f"
+ },
+ "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_05_Over.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 125004,
+  "v": "f5d7e0938d",
+  "box": [
+   0,
+   553,
+   2300,
+   471
+  ],
+  "px": 124968
+ },
+ "phone/MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_05_Over.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 91478,
+  "v": "6f2ebb9988",
+  "box": [
+   0,
+   413,
+   1725,
+   355
+  ],
+  "px": 91442
+ },
+ "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_05_Over_Depth.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 92462,
+  "v": "82502b6f1c"
+ },
+ "phone/MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_05_Over_Depth.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 59398,
+  "v": "dadc60955e"
+ },
+ "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_06_Background.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 171430,
+  "v": "cdb3723d8a",
+  "box": [
+   0,
+   0,
+   2300,
+   1024
+  ],
+  "px": 171410
+ },
+ "phone/MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_06_Background.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 120174,
+  "v": "dedeffe9d2",
+  "box": [
+   0,
+   0,
+   1725,
+   768
+  ],
+  "px": 120154
+ },
+ "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_06_Background_Depth.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 262634,
+  "v": "58114ee2a0"
+ },
+ "phone/MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_06_Background_Depth.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 173146,
+  "v": "eb735da14b"
+ },
+ "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_06_Mid.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 76834,
+  "v": "ea1ab4007f",
+  "box": [
+   0,
+   0,
+   950,
+   1024
+  ],
+  "px": 76797
+ },
+ "phone/MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_06_Mid.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 54288,
+  "v": "08e7976970",
+  "box": [
+   0,
+   0,
+   714,
+   768
+  ],
+  "px": 54252
+ },
+ "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_06_Mid_Depth.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 102628,
+  "v": "aed858848d"
+ },
+ "phone/MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_06_Mid_Depth.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 68620,
+  "v": "d9b6e169eb"
+ },
+ "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_06_Over.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 223786,
+  "v": "65a4b86fc7",
+  "box": [
+   0,
+   0,
+   2300,
+   1024
+  ],
+  "px": 223750
+ },
+ "phone/MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_06_Over.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 50922,
+  "v": "06faf3af4b",
+  "box": [
+   0,
+   0,
+   1725,
+   768
+  ],
+  "px": 50886
+ },
+ "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_06_Over_Depth.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 85704,
+  "v": "26ffade051"
+ },
+ "phone/MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_06_Over_Depth.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 53970,
+  "v": "5f80463548"
+ },
+ "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_06_Top.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 252844,
+  "v": "cb88a65652",
+  "box": [
+   236,
+   272,
+   2064,
+   752
+  ],
+  "px": 252808
+ },
+ "phone/MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_06_Top.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 108220,
+  "v": "72a450e8b0",
+  "box": [
+   177,
+   202,
+   1548,
+   566
+  ],
+  "px": 108183
+ },
+ "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_06_Top_Depth.webp": {
+  "w": 2300,
+  "h": 1024,
+  "bytes": 84128,
+  "v": "cb1992de4a"
+ },
+ "phone/MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_06_Top_Depth.webp": {
+  "w": 1725,
+  "h": 768,
+  "bytes": 56970,
+  "v": "eebc5185a9"
+ },
+ "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_07_Background.webp": {
+  "w": 2430,
+  "h": 1024,
+  "bytes": 180612,
+  "v": "dd41c16ce7",
+  "box": [
+   0,
+   0,
+   2430,
+   1024
+  ],
+  "px": 180592
+ },
+ "phone/MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_07_Background.webp": {
+  "w": 1822,
+  "h": 768,
+  "bytes": 127824,
+  "v": "beecaa70ee",
+  "box": [
+   0,
+   0,
+   1822,
+   768
+  ],
+  "px": 127804
+ },
+ "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_07_Background_Depth.webp": {
+  "w": 2430,
+  "h": 1024,
+  "bytes": 215498,
+  "v": "d2d138637b"
+ },
+ "phone/MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_07_Background_Depth.webp": {
+  "w": 1822,
+  "h": 768,
+  "bytes": 145154,
+  "v": "450c3fbb4f"
+ },
+ "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_07_Over.webp": {
+  "w": 2430,
+  "h": 1024,
+  "bytes": 78774,
+  "v": "775ed241ac",
+  "box": [
+   0,
+   0,
+   916,
+   1024
+  ],
+  "px": 78738
+ },
+ "phone/MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_07_Over.webp": {
+  "w": 1822,
+  "h": 768,
+  "bytes": 20774,
+  "v": "d29a20480e",
+  "box": [
+   0,
+   0,
+   689,
+   768
+  ],
+  "px": 20737
+ },
+ "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_07_Over_Depth.webp": {
+  "w": 2430,
+  "h": 1024,
+  "bytes": 15792,
+  "v": "be0b505655"
+ },
+ "phone/MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_07_Over_Depth.webp": {
+  "w": 1822,
+  "h": 768,
+  "bytes": 10860,
+  "v": "8900d6de9a"
+ },
+ "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_07_Top.webp": {
+  "w": 2430,
+  "h": 1024,
+  "bytes": 237340,
+  "v": "110037b086",
+  "box": [
+   0,
+   0,
+   2430,
+   1024
+  ],
+  "px": 237304
+ },
+ "phone/MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_07_Top.webp": {
+  "w": 1822,
+  "h": 768,
+  "bytes": 122522,
+  "v": "de4024d03f",
+  "box": [
+   0,
+   0,
+   1822,
+   768
+  ],
+  "px": 122485
+ },
+ "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_07_Top_Depth.webp": {
+  "w": 2430,
+  "h": 1024,
+  "bytes": 164840,
+  "v": "2da277feaa"
+ },
+ "phone/MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_07_Top_Depth.webp": {
+  "w": 1822,
+  "h": 768,
+  "bytes": 104720,
+  "v": "0dae96de6c"
  }
 }

@@ -25,6 +25,10 @@
   {
    "name": "At the wreck",
    "width": 2746
+  },
+  {
+   "name": "Police pressure near the crash",
+   "width": 2282
   }
  ],
  "layers": [
@@ -200,6 +204,34 @@
    "role": "top",
    "image": "MASTERS/02_The_Crash_Sequence/02_The_Crash_Sequence_06_Top.webp",
    "depth": "MASTERS/02_The_Crash_Sequence/02_The_Crash_Sequence_06_Top_Depth.webp",
+   "plane": 0.88,
+   "rigid": true,
+   "travel": null
+  },
+  {
+   "section": 5,
+   "role": "background",
+   "image": "MASTERS/02_The_Crash_Sequence/02_The_Crash_Sequence_06B_Background.webp",
+   "depth": "MASTERS/02_The_Crash_Sequence/02_The_Crash_Sequence_06B_Background_Depth.webp",
+   "plane": 0.16,
+   "rigid": false,
+   "travel": null,
+   "seamLock": 0
+  },
+  {
+   "section": 5,
+   "role": "mid",
+   "image": "MASTERS/02_The_Crash_Sequence/02_The_Crash_Sequence_06B_Mid.webp",
+   "depth": "MASTERS/02_The_Crash_Sequence/02_The_Crash_Sequence_06B_Mid_Depth.webp",
+   "plane": 0.64,
+   "rigid": true,
+   "travel": null
+  },
+  {
+   "section": 5,
+   "role": "top",
+   "image": "MASTERS/02_The_Crash_Sequence/02_The_Crash_Sequence_06B_Top.webp",
+   "depth": "MASTERS/02_The_Crash_Sequence/02_The_Crash_Sequence_06B_Top_Depth.webp",
    "plane": 0.88,
    "rigid": true,
    "travel": null
@@ -677,49 +709,41 @@
        },
        {
         "t": 2.95,
-        "end": 3.57,
+        "end": 3.95,
         "text": "No tape."
        },
        {
         "t": 4,
-        "end": 5.07,
+        "end": 5.37,
         "text": "No investigation."
        },
        {
-        "t": 5.6,
-        "end": 6.27,
-        "text": "And a cop…"
-       },
-       {
-        "t": 6.5,
-        "end": 7.53,
-        "text": "“You can’t be here.”",
+        "t": 5.67,
+        "end": 6.32,
+        "text": "“Hey!”",
         "echo": true
        },
        {
-        "t": 7.67,
-        "end": 8.87,
-        "text": "Not a normal cop."
-       },
-       {
-        "t": 9.03,
-        "end": 9.82,
-        "text": "How do I know that?"
-       },
-       {
-        "t": 9.87,
-        "end": 11.03,
-        "text": "“I can’t let you look anymore.”",
+        "t": 6.37,
+        "end": 7.55,
+        "text": "“Hey!!!”",
         "echo": true
        },
        {
-        "t": 11.4,
-        "end": 12.61,
-        "text": "Wrong intent."
+        "t": 7.6,
+        "end": 9.39,
+        "text": "“You can’t be out here.”",
+        "echo": true
        },
        {
-        "t": 18,
-        "end": 20.15,
+        "t": 11.73,
+        "end": 13.28,
+        "text": "How did this happen?",
+        "echo": true
+       },
+       {
+        "t": 17.1,
+        "end": 19.25,
         "text": "Who the fuck are these people?"
        }
       ],
@@ -730,7 +754,7 @@
     ],
     "fadeIn": 0,
     "fadeOut": 2500,
-    "note": "BAKED (22 Nov 2026): 05_At_The_Wreck_main from After Effects; the old parts are in voiceUnbaked."
+    "note": "RE-RENDERED (8 Dec 2026, evening) from Crash_Sequence.aep: 05_At_The_Wreck_main; the old voice (if any) is in voiceUnbaked."
    },
    "voiceUnbaked": {
     "parts": [
@@ -877,12 +901,6 @@
     "dropOld": 1.5,
     "lines": [
      {
-      "t": 3.7,
-      "end": 5.25,
-      "text": "How did this happen?",
-      "echo": true
-     },
-     {
       "t": 8.97,
       "end": 10.17,
       "text": "His people.",
@@ -895,16 +913,144 @@
       "echo": true
      }
     ],
-    "note": "BAKED (22 Nov 2026): 05_At_The_Wreck_loop, its sound carrying straight on from the end of main, with its own captions each time round; loops until the swipe.",
+    "note": "RE-RENDERED (8 Dec 2026, evening) from Crash_Sequence.aep: 05_At_The_Wreck_loop, carrying straight on from the end of main, with its own captions each time round; loops until the swipe.",
     "join": {
      "main": "05_At_The_Wreck/05_At_The_Wreck_main.mp3",
-     "at": 21.692813,
+     "at": 21.69248,
      "from": 0.025812,
      "to": 23.025813
     }
    },
    "frameNote": "23 Nov 2026: moved 1440 px right with the picture (the gap for the road)",
    "rest": true
+  },
+  {
+   "frame": [
+    12591,
+    0,
+    2282,
+    1024
+   ],
+   "name": "Police pressure near the crash",
+   "rest": true,
+   "voice": {
+    "parts": [
+     {
+      "audio": "audio/Scenes/02_The_Crash_Sequence/06B_Police_Pressure_Near_The_Crash/06B_Police_Pressure_Near_The_Crash_main.mp3",
+      "gap": 0,
+      "lines": [
+       {
+        "t": 0.3,
+        "end": 1.58,
+        "text": "Cops on his payroll."
+       },
+       {
+        "t": 1.63,
+        "end": 2.92,
+        "text": "“You can’t be riding back.”",
+        "echo": true
+       },
+       {
+        "t": 2.97,
+        "end": 3.98,
+        "text": "How do I know that?"
+       },
+       {
+        "t": 4.03,
+        "end": 4.75,
+        "text": "“Leave the bike here.”",
+        "echo": true
+       },
+       {
+        "t": 4.8,
+        "end": 6,
+        "text": "Wrong intent."
+       }
+      ],
+      "tone": {
+       "gain": 1
+      }
+     }
+    ],
+    "fadeIn": 0,
+    "fadeOut": 2500,
+    "note": "RE-RENDERED (8 Dec 2026, evening) from Crash_Sequence.aep: 06B_Police_Pressure_Near_The_Crash_main; the old voice (if any) is in voiceUnbaked."
+   },
+   "sound": {
+    "after": "audio/Scenes/02_The_Crash_Sequence/06B_Police_Pressure_Near_The_Crash/06B_Police_Pressure_Near_The_Crash_loop.mp3",
+    "startBeforeEnd": 0,
+    "fadeIn": 0.05,
+    "overlap": 0.1,
+    "volume": 1,
+    "dropOld": 1.5,
+    "lines": [
+     {
+      "t": 1.67,
+      "end": 3.16,
+      "text": "What do I do, Gran?"
+     },
+     {
+      "t": 7.87,
+      "end": 9.07,
+      "text": "Keep moving."
+     },
+     {
+      "t": 10.17,
+      "end": 11.6,
+      "text": "Keep going anyway."
+     }
+    ],
+    "note": "RE-RENDERED (8 Dec 2026, evening) from Crash_Sequence.aep: 06B_Police_Pressure_Near_The_Crash_loop, carrying straight on from the end of main, with its own captions each time round; loops until the swipe.",
+    "join": {
+     "main": "06B_Police_Pressure_Near_The_Crash/06B_Police_Pressure_Near_The_Crash_main.mp3",
+     "at": 20.025813,
+     "from": 0.025812,
+     "to": 23.025813
+    }
+   },
+   "voiceUnbaked": {
+    "parts": [
+     {
+      "audio": "audio/Scenes/02_The_Crash_Sequence/06B_Police_Pressure_Near_The_Crash/06B_Police_Pressure_Near_The_Crash_main.mp3",
+      "gap": 0,
+      "lines": [
+       {
+        "t": 0.49,
+        "end": 0.99,
+        "text": "Cops on his payroll."
+       },
+       {
+        "t": 1.03,
+        "end": 2.92,
+        "text": "“You can’t be riding back.”",
+        "echo": true
+       },
+       {
+        "t": 2.97,
+        "end": 4.12,
+        "text": "How do I know that?"
+       },
+       {
+        "t": 4.17,
+        "end": 4.75,
+        "text": "“Leave the bike here.”",
+        "echo": true
+       },
+       {
+        "t": 4.8,
+        "end": 6,
+        "text": "Wrong intent."
+       }
+      ],
+      "tone": {
+       "gain": 1
+      }
+     }
+    ],
+    "fadeIn": 0,
+    "fadeOut": 2500,
+    "note": "RE-RENDERED (7 Dec 2026) from Crash_Sequence.aep: 06B_Police_Pressure_Near_The_Crash_main; the old voice (if any) is in voiceUnbaked."
+   }
   }
  ],
  "startStop": 0,
@@ -1222,7 +1368,7 @@
    }
   ]
  },
- "note": "23 Nov 2026 (the author): a clean cut at strip x 9800 in The Road, everything right of it moved 1440 px right and the gap painted (the road on into the smoke); The road 2619 -> 4059 wide, the At the wreck stop moved with it. Before: WorkingFiles/_backups/strip02_gap_2026-11-23. Strip 02 (21 Nov 2026): pictures from Master_PNGS_PSDS/MASTERS/02_The_Crash_Sequence (painted seamless, 1024 tall): the five crash scenes (02-06), each one whole piece; 02 has the bridge to the past on its left. Layers: Background, BackgroundB (05, and its edge in 04), Mid, MidB (03, 04), Top, each with its own _Depth, with the crash's own settings. Stops moved to the new pixels exactly as the pictures were (x 0.682643, y 0.682667, after the 768 px bridge). seamLock 0: the painted edges already meet. Before: WorkingFiles/_backups/strip02_engine_2026-11-21.",
+ "note": "23 Nov 2026 (the author): a clean cut at strip x 9800 in The Road, everything right of it moved 1440 px right and the gap painted (the road on into the smoke); The road 2619 -> 4059 wide, the At the wreck stop moved with it. Before: WorkingFiles/_backups/strip02_gap_2026-11-23. Strip 02 (21 Nov 2026): pictures from Master_PNGS_PSDS/MASTERS/02_The_Crash_Sequence (painted seamless, 1024 tall): the five crash scenes (02-06), each one whole piece; 02 has the bridge to the past on its left. Layers: Background, BackgroundB (05, and its edge in 04), Mid, MidB (03, 04), Top, each with its own _Depth, with the crash's own settings. Stops moved to the new pixels exactly as the pictures were (x 0.682643, y 0.682667, after the 768 px bridge). seamLock 0: the painted edges already meet. Before: WorkingFiles/_backups/strip02_engine_2026-11-21. 1 Dec 2026 (author): two new scenes after At the wreck, before the homestead: Police pressure near the crash (02_The_Crash_Sequence_06B, 2282 wide) and The return (06C, 2540 wide, with an Over layer), from WorkingFiles/pngUpdates; depth maps made on Comfy Cloud (cloud-depth, Marigold), resized to their pictures. Not yet in the strip PSD, so the seams are not painted; no sound yet. Before: WorkingFiles/_backups/engine_update_2026-12-01. 2 Dec 2026 (author): The return (06C, postCrashReturn) parked: its section, layers and stop removed; masters in MASTERS/02_The_Crash_Sequence/WorkingFiles/Parked/06C_The_Return_2026-12-02. Police pressure near the crash (06B) is now the last scene before homestead sorrow. Before: WorkingFiles/_backups/engine_update_2026-12-02/crash_memory.json.",
  "voiceUnbaked": {
   "parts": [
    {

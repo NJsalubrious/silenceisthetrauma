@@ -9,7 +9,7 @@
 (() => {
   'use strict';
   if (new URLSearchParams(location.search).get('drive') === '0') return;
-  const D = { thr: .20, amount: .57, vert: .55, attack: 55, release: 190 };   // the author's settings (22 Nov 2026 drive test)
+  const D = { thr: .20, amount: .0855, vert: .55, attack: 55, release: 190 };   // the author's settings (22 Nov 2026 drive test); 27 Nov 2026 (author): amount 15% of what it was (.57)
   const DIR = 'audio/Scenes/02_The_Crash_Sequence/01_Crash_Opening/', DRV = { main: DIR + '01_Crash_Opening_main_audioDriver.mp3', loop: DIR + '01_Crash_Opening_loop_audioDriver.mp3' };
   let an = null, actx = null, bufs = {}, mainSrc = null, mainAt = 0, mainOff = 0, loopSrc = null, openingEl = null;
   // the opening's main is her voice's own player (voice.js): known when it starts

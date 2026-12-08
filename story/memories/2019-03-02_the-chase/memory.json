@@ -1,0 +1,1144 @@
+{
+ "id": "the-chase",
+ "title": "The chase: the homestead to the bush",
+ "date": "2019-03-02",
+ "order": 1,
+ "kind": "strip",
+ "height": 1024,
+ "source": "../WorkingFiles/Master_PNGS_PSDS/MASTERS/03_The_Chase_Sequence/",
+ "note": "Strip 03 (27 Nov 2026): pictures from Master_PNGS_PSDS/MASTERS/03_The_Chase_Sequence (1024 tall, painted seamless; every scene one whole 2300 slot, its picture measured and the buffer added; slots.md there). Layers: Background, Mid, Top, Over, each with its own _Depth. Each stop frames its scene's own picture. Replaces the old in-betweens of the deposit box (the garage .. Chased 02), whose lines and sounds moved here in order. Before: WorkingFiles/_backups/chase_export_2026-11-27. 27 Nov 2026 (author): the old lines and sounds are off every scene but Gran's safe, for new audio; they are kept in WorkingFiles/_audio/parked_from_web/chase_2026-11-27_old_audio.json. 27 Nov 2026 (author): every stop has \"rest\": one swipe, drag or flick never passes more than one scene (as the crash). 1 Dec 2026 (author): The departure (slot 04) is now ChaseKickOff (from 04_The_Chase_Night_Road/WorkingFiles/Update_Pngs: Background, Mid, Over, Top, each with its depth), 2613 wide instead of 2300: its section widened by 313 and every later stop moved 313 to the right; an Over layer added (plane 0.96, as Gran's safe). Not yet in the strip PSD, so its seams with Mounting the bike and Headlights behind are not painted. Before: WorkingFiles/_backups/engine_update_2026-12-01. 2 Dec 2026 (author): Gran's safe (slot 02) is replaced by the homestead interior (homesteadExitReplacement/InTheHomstead/Inmages, 2723 wide; section 0 widened by 423): one room, the burning-towel way (as the glass house lounge), the Background and Top always there and the people as keyframes, each shown only at its own stops (\"stops\", crossfading by \"fade\"): 1 Gran's books (Mid_2, the man behind the camera Over_1), 2 reading on (Mid_2b: he has crossed the room), 3 at the doors (Mid_1), 4 the woman joins him (Mid_1 + Mid_3), 5 she waits alone (Mid_3), 6 Ethel's run in (Over_2), 7 out the doors (Mid_5, kept as the view leaves), then Mounting the bike (reordered 2 Dec, author: the woman alone; the man at the bookshelf before he is across the room). The people fade out in the first half of the move into Ethel's run and she comes in only in the second half, so she never shares a frame with them. Every house frame is 1819 wide and inside the room (x 0 to 2723), so the view never shows the next picture; no \"keep\": the joined story strip (2008-07-01_the-opening) moves a stop's frame but not its keep, which held the view on the strip's first picture. Gran's safe's sound stays on the first house stop as it was (not changed: the author's audio); the house beds (cues) now span the seven house stops; every later stop number moved by 6. The departure (slot 04) is the newer ChaseKickoff from the same folder, 2394 wide instead of 2613 (section 2 narrower by 219, its stop centred in it, every later stop moved by +204 in all). Depth maps: Comfy Cloud (Marigold), centred at their own size. Parked: MASTERS/03_The_Chase_Sequence/WorkingFiles/Parked (Gran's safe; the 2613 ChaseKickOff). Not yet in the strip PSD: seams and depth maps to be painted by the author. Before: WorkingFiles/_backups/engine_update_2026-12-02. 6 Dec 2026 (the author): the homestead interior (section 0, its seven stops) moved out: the new 02B sequence (2019-03-01_homestead-sorrow) holds the whole homestead now. This memory starts at Mounting the bike; every stop moved 2723 left and 7 down in number (cues with it). Gran's safe's beat chain went with the \"Gran's books\" picture. NOTE: the chase audio wire scripts (wire_chase_b/c/d/v3.cjs) number the stops from 08_Grans_Safe = 0; before running one again, map 09_Mounting_The_Bike to stop 0 here and 08_Grans_Safe to the homestead's Gran's books stop. Before: WorkingFiles/_backups/homestead_02B_2026-12-06. TRY (6 Dec 2026, the author): the rail (02B slot 08) after Mounting the bike; undo: node WorkingFiles/_tools/strips/swap_rail_mount.cjs --undo.",
+ "sections": [
+  {
+   "name": "Mounting the bike",
+   "width": 2300
+  },
+  {
+   "name": "The rail",
+   "width": 2486
+  },
+  {
+   "name": "The departure",
+   "width": 2394
+  },
+  {
+   "name": "Headlights behind",
+   "width": 2300
+  },
+  {
+   "name": "The road train",
+   "width": 2300
+  },
+  {
+   "name": "Off the bitumen",
+   "width": 2300
+  },
+  {
+   "name": "Rough terrain",
+   "width": 2059
+  }
+ ],
+ "layers": [
+  {
+   "section": 0,
+   "role": "background",
+   "image": "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_03_Background.webp",
+   "depth": "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_03_Background_Depth.webp",
+   "plane": 0.16,
+   "rigid": false,
+   "travel": null,
+   "seamLock": 0
+  },
+  {
+   "section": 0,
+   "role": "mid",
+   "image": "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_03_Mid.webp",
+   "depth": "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_03_Mid_Depth.webp",
+   "plane": 0.64,
+   "rigid": true,
+   "travel": null
+  },
+  {
+   "section": 0,
+   "role": "top",
+   "image": "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_03_Top.webp",
+   "depth": "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_03_Top_Depth.webp",
+   "plane": 0.88,
+   "rigid": true,
+   "travel": null
+  },
+  {
+   "section": 1,
+   "role": "background",
+   "image": "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_08_Background.webp",
+   "depth": "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_08_Background_Depth.webp",
+   "plane": 0.16,
+   "rigid": false,
+   "travel": null,
+   "seamLock": 0
+  },
+  {
+   "section": 1,
+   "role": "mid",
+   "image": "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_08_Mid.webp",
+   "depth": "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_08_Mid_Depth.webp",
+   "plane": 0.64,
+   "rigid": true,
+   "travel": null
+  },
+  {
+   "section": 1,
+   "role": "over",
+   "image": "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_08_Over.webp",
+   "depth": "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_08_Over_Depth.webp",
+   "plane": 0.96,
+   "rigid": true,
+   "travel": null
+  },
+  {
+   "section": 2,
+   "role": "background",
+   "image": "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_04_Background.webp",
+   "depth": "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_04_Background_Depth.webp",
+   "plane": 0.16,
+   "rigid": false,
+   "travel": null,
+   "seamLock": 0
+  },
+  {
+   "section": 2,
+   "role": "mid",
+   "image": "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_04_Mid.webp",
+   "depth": "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_04_Mid_Depth.webp",
+   "plane": 0.64,
+   "rigid": true,
+   "travel": null
+  },
+  {
+   "section": 2,
+   "role": "top",
+   "image": "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_04_Top.webp",
+   "depth": "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_04_Top_Depth.webp",
+   "plane": 0.88,
+   "rigid": true,
+   "travel": null
+  },
+  {
+   "section": 2,
+   "role": "over",
+   "image": "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_04_Over.webp",
+   "depth": "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_04_Over_Depth.webp",
+   "plane": 0.96,
+   "rigid": true,
+   "travel": null
+  },
+  {
+   "section": 3,
+   "role": "background",
+   "image": "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_05_Background.webp",
+   "depth": "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_05_Background_Depth.webp",
+   "plane": 0.16,
+   "rigid": false,
+   "travel": null,
+   "seamLock": 0
+  },
+  {
+   "section": 3,
+   "role": "mid",
+   "image": "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_05_Mid.webp",
+   "depth": "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_05_Mid_Depth.webp",
+   "plane": 0.64,
+   "rigid": true,
+   "travel": null
+  },
+  {
+   "section": 4,
+   "role": "background",
+   "image": "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_06_Background.webp",
+   "depth": "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_06_Background_Depth.webp",
+   "plane": 0.16,
+   "rigid": false,
+   "travel": null,
+   "seamLock": 0
+  },
+  {
+   "section": 4,
+   "role": "mid",
+   "image": "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_06_Mid.webp",
+   "depth": "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_06_Mid_Depth.webp",
+   "plane": 0.64,
+   "rigid": true,
+   "travel": null
+  },
+  {
+   "section": 4,
+   "role": "top",
+   "image": "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_06_Top.webp",
+   "depth": "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_06_Top_Depth.webp",
+   "plane": 0.88,
+   "rigid": true,
+   "travel": null
+  },
+  {
+   "section": 5,
+   "role": "background",
+   "image": "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_07_Background.webp",
+   "depth": "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_07_Background_Depth.webp",
+   "plane": 0.16,
+   "rigid": false,
+   "travel": null,
+   "seamLock": 0
+  },
+  {
+   "section": 5,
+   "role": "mid",
+   "image": "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_07_Mid.webp",
+   "depth": "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_07_Mid_Depth.webp",
+   "plane": 0.64,
+   "rigid": true,
+   "travel": null
+  },
+  {
+   "section": 5,
+   "role": "top",
+   "image": "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_07_Top.webp",
+   "depth": "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_07_Top_Depth.webp",
+   "plane": 0.88,
+   "rigid": true,
+   "travel": null
+  },
+  {
+   "section": 6,
+   "role": "background",
+   "image": "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_08_Background.webp",
+   "depth": "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_08_Background_Depth.webp",
+   "plane": 0.16,
+   "rigid": false,
+   "travel": null,
+   "seamLock": 0
+  },
+  {
+   "section": 6,
+   "role": "top",
+   "image": "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_08_Top.webp",
+   "depth": "MASTERS/03_The_Chase_Sequence/03_The_Chase_Sequence_08_Top_Depth.webp",
+   "plane": 0.88,
+   "rigid": true,
+   "travel": null
+  }
+ ],
+ "stops": [
+  {
+   "frame": [
+    211,
+    0,
+    1877,
+    1024
+   ],
+   "name": "Mounting the bike",
+   "rest": true,
+   "beatAside": {
+    "voice": {
+     "parts": [
+      {
+       "audio": "audio/Scenes/03_The_Chase_Sequence/09_Mounting_The_Bike/09_Mounting_The_Bike_main.mp3",
+       "gap": 0,
+       "lines": [],
+       "tone": {
+        "gain": 1
+       }
+      }
+     ],
+     "fadeIn": 0,
+     "fadeOut": 2500,
+     "note": "BAKED (28 Nov 2026): 09_Mounting_The_Bike_main, soundscape v1 from After Effects (ElevenLabs library)."
+    },
+    "sound": {
+     "after": "audio/Scenes/03_The_Chase_Sequence/09_Mounting_The_Bike/09_Mounting_The_Bike_loop.mp3",
+     "startBeforeEnd": 0,
+     "fadeIn": 0.05,
+     "overlap": 0.1,
+     "volume": 1,
+     "dropOld": 1.5,
+     "lines": [],
+     "note": "BAKED (28 Nov 2026): 09_Mounting_The_Bike_loop, soundscape v1 (30 s), carrying straight on from the end of main; loops until the swipe.",
+     "join": {
+      "main": "09_Mounting_The_Bike/09_Mounting_The_Bike_main.mp3",
+      "at": 20.225812,
+      "from": 0.025812,
+      "to": 30.025813
+     }
+    }
+   },
+   "beat": {
+    "main": "audio/Scenes/03_The_Chase_Sequence/09_Mounting_The_Bike/liveUpdate/09_Mounting_The_Bike_main.mp3",
+    "loop": "audio/Scenes/03_The_Chase_Sequence/09_Mounting_The_Bike/liveUpdate/09_Mounting_The_Bike_loop.mp3",
+    "swipe": "audio/Scenes/03_The_Chase_Sequence/09_Mounting_The_Bike/C/09_Mounting_The_Bike_swipe.mp3",
+    "mainDur": 20.2,
+    "loopDur": 30,
+    "swipeDur": 1,
+    "beats": 36,
+    "phase": 0.6667,
+    "lines": [],
+    "note": "09_Mounting_The_Bike: UPDATED (8 Dec 2026, late) from Crash_Sequence.aep: 09_Mounting_The_Bike_main_liveUpdate and 09_Mounting_The_Bike_loop_liveUpdate re-rendered. Voices off in the comps (no captions; the six tabs in the loop sit on Pre-comp 1, which is off). Swipe: C's. The beat before 7 Dec is beatV3."
+   },
+   "beatB": {
+    "main": "audio/Scenes/03_The_Chase_Sequence/09_Mounting_The_Bike/B/09_Mounting_The_Bike_main.mp3",
+    "loop": "audio/Scenes/03_The_Chase_Sequence/09_Mounting_The_Bike/B/09_Mounting_The_Bike_loop.mp3",
+    "swipe": "audio/Scenes/03_The_Chase_Sequence/09_Mounting_The_Bike/B/09_Mounting_The_Bike_swipe.mp3",
+    "mainDur": 20.2,
+    "loopDur": 30,
+    "swipeDur": 1,
+    "beats": 36,
+    "pad": 0,
+    "lines": [
+     {
+      "t": 6.8,
+      "end": 8.1149,
+      "text": "Move."
+     }
+    ],
+    "note": "09_Mounting_The_Bike: chase B, Astra's v3 (29 Nov 2026, offline mix from Assorted/Chase_Rebuild_v3). Heard only with ?chase=b."
+   },
+   "beatC": {
+    "main": "audio/Scenes/03_The_Chase_Sequence/09_Mounting_The_Bike/C/09_Mounting_The_Bike_main.mp3",
+    "loop": "audio/Scenes/03_The_Chase_Sequence/09_Mounting_The_Bike/C/09_Mounting_The_Bike_loop.mp3",
+    "swipe": "audio/Scenes/03_The_Chase_Sequence/09_Mounting_The_Bike/C/09_Mounting_The_Bike_swipe.mp3",
+    "mainDur": 20.2,
+    "loopDur": 30,
+    "swipeDur": 1,
+    "beats": 36,
+    "phase": 0.6667,
+    "lines": [
+     {
+      "t": 6.8,
+      "end": 8.1149,
+      "text": "Move."
+     }
+    ],
+    "note": "09_Mounting_The_Bike: chase C (29 Nov 2026): Astra's B with the template's pulse under it (chase_c.jsx). Heard with ?chase=c."
+   },
+   "beatD": {
+    "main": "audio/Scenes/03_The_Chase_Sequence/09_Mounting_The_Bike/D/09_Mounting_The_Bike_main.mp3",
+    "loop": "audio/Scenes/03_The_Chase_Sequence/09_Mounting_The_Bike/D/09_Mounting_The_Bike_loop.mp3",
+    "swipe": "audio/Scenes/03_The_Chase_Sequence/09_Mounting_The_Bike/C/09_Mounting_The_Bike_swipe.mp3",
+    "mainDur": 20.2,
+    "loopDur": 30,
+    "swipeDur": 1,
+    "beats": 36,
+    "phase": 0.6667,
+    "lines": [],
+    "note": "09_Mounting_The_Bike: chase D (29 Nov 2026): the live C comps with Ethel's voice off (author's test). Heard with ?chase=d."
+   },
+   "beatV3": {
+    "main": "audio/Scenes/03_The_Chase_Sequence/09_Mounting_The_Bike/09_Mounting_The_Bike_main.mp3",
+    "loop": "audio/Scenes/03_The_Chase_Sequence/09_Mounting_The_Bike/09_Mounting_The_Bike_loop.mp3",
+    "swipe": "audio/Scenes/03_The_Chase_Sequence/09_Mounting_The_Bike/09_Mounting_The_Bike_swipe.mp3",
+    "mainDur": 20.16,
+    "loopDur": 26.88,
+    "swipeDur": 0.84,
+    "beats": 32,
+    "lines": [
+     {
+      "t": 9.13,
+      "end": 11.1767,
+      "text": "She's no social worker.",
+      "echo": true
+     }
+    ],
+    "note": "09_Mounting_The_Bike: chase v3 (29 Nov 2026, Claude with Astra): the Suno template's stems re-sequenced on its 0.84 s beat, her lines, the author's recordings (chase_v3.jsx). Beat chain: engine/beat.js."
+   }
+  },
+  {
+   "frame": [
+    2686.5,
+    0,
+    1819,
+    1024
+   ],
+   "name": "Homestead: the rail",
+   "rest": true,
+   "voice": {
+    "parts": [
+     {
+      "audio": "audio/Scenes/02B_Homestead_Sorrow/02B_08_The_Rail/02B_08_The_Rail_main.mp3",
+      "gap": 0,
+      "lines": [
+       {
+        "t": 0.33,
+        "end": 1.53,
+        "text": "“She’s off.”",
+        "echo": true
+       },
+       {
+        "t": 1.6,
+        "end": 2.82,
+        "text": "“I’ll need to stay on her.”",
+        "echo": true
+       },
+       {
+        "t": 2.87,
+        "end": 4.82,
+        "text": "“In case she pulls the tag.”",
+        "echo": true
+       },
+       {
+        "t": 4.87,
+        "end": 6.72,
+        "text": "“One road into the city.”",
+        "echo": true
+       },
+       {
+        "t": 6.97,
+        "end": 8.52,
+        "text": "“Shouldn’t be hard.”",
+        "echo": true
+       }
+      ],
+      "tone": {
+       "gain": 1
+      }
+     }
+    ],
+    "fadeIn": 0,
+    "fadeOut": 2500,
+    "note": "UPDATED (8 Dec 2026, late) from Crash_Sequence.aep: main re-rendered, captions from the tabs. Voice: 02B_08_The_Rail_main; the old voice (if any) is in voiceUnbaked."
+   },
+   "sound": {
+    "after": "audio/Scenes/02B_Homestead_Sorrow/02B_08_The_Rail/02B_08_The_Rail_loop.mp3",
+    "startBeforeEnd": 0,
+    "fadeIn": 0.05,
+    "overlap": 0.1,
+    "volume": 1,
+    "dropOld": 1.5,
+    "lines": [],
+    "note": "UPDATED (8 Dec 2026, late) from Crash_Sequence.aep: main re-rendered, captions from the tabs. Sound: 02B_08_The_Rail_loop, carrying straight on from the end of main, with its own captions each time round; loops until the swipe.",
+    "join": {
+     "main": "02B_08_The_Rail/02B_08_The_Rail_main.mp3",
+     "at": 12.025813,
+     "from": 0.025812,
+     "to": 30.025813
+    }
+   }
+  },
+  {
+   "frame": [
+    4901,
+    0,
+    2163,
+    1024
+   ],
+   "name": "The departure",
+   "rest": true,
+   "beatAside": {
+    "voice": {
+     "parts": [
+      {
+       "audio": "audio/Scenes/03_The_Chase_Sequence/10_The_Departure/10_The_Departure_main.mp3",
+       "gap": 0,
+       "lines": [],
+       "tone": {
+        "gain": 1
+       }
+      }
+     ],
+     "fadeIn": 0,
+     "fadeOut": 2500,
+     "note": "BAKED (28 Nov 2026): 10_The_Departure_main, soundscape v1 from After Effects (ElevenLabs library)."
+    },
+    "sound": {
+     "after": "audio/Scenes/03_The_Chase_Sequence/10_The_Departure/10_The_Departure_loop.mp3",
+     "startBeforeEnd": 0,
+     "fadeIn": 0.05,
+     "overlap": 0.1,
+     "volume": 1,
+     "dropOld": 1.5,
+     "lines": [],
+     "note": "BAKED (28 Nov 2026): 10_The_Departure_loop, soundscape v1 (30 s), carrying straight on from the end of main; loops until the swipe.",
+     "join": {
+      "main": "10_The_Departure/10_The_Departure_main.mp3",
+      "at": 20.292479,
+      "from": 0.025812,
+      "to": 30.025813
+     }
+    }
+   },
+   "beat": {
+    "main": "audio/Scenes/03_The_Chase_Sequence/10_The_Departure/liveUpdate/10_The_Departure_main.mp3",
+    "loop": "audio/Scenes/03_The_Chase_Sequence/10_The_Departure/liveUpdate/10_The_Departure_loop.mp3",
+    "swipe": "audio/Scenes/03_The_Chase_Sequence/10_The_Departure/C/10_The_Departure_swipe.mp3",
+    "mainDur": 20.28,
+    "loopDur": 30,
+    "swipeDur": 1,
+    "beats": 36,
+    "phase": 0.6667,
+    "lines": [],
+    "note": "10_The_Departure: RE-RENDERED (7 Dec 2026) from Crash_Sequence.aep: 10_The_Departure_main_liveUpdate / 10_The_Departure_loop_liveUpdate (the fully live comps), voices off (the author, 7 Dec: the ride with its soundscape only). Swipe: C's. The beat that played before is beatV3."
+   },
+   "beatB": {
+    "main": "audio/Scenes/03_The_Chase_Sequence/10_The_Departure/B/10_The_Departure_main.mp3",
+    "loop": "audio/Scenes/03_The_Chase_Sequence/10_The_Departure/B/10_The_Departure_loop.mp3",
+    "swipe": "audio/Scenes/03_The_Chase_Sequence/10_The_Departure/B/10_The_Departure_swipe.mp3",
+    "mainDur": 20.2667,
+    "loopDur": 30,
+    "swipeDur": 1,
+    "beats": 36,
+    "pad": 0,
+    "lines": [
+     {
+      "t": 4.2,
+      "end": 5.6749,
+      "text": "She’s coming."
+     }
+    ],
+    "note": "10_The_Departure: chase B, Astra's v3 (29 Nov 2026, offline mix from Assorted/Chase_Rebuild_v3). Heard only with ?chase=b."
+   },
+   "beatC": {
+    "main": "audio/Scenes/03_The_Chase_Sequence/10_The_Departure/C/10_The_Departure_main.mp3",
+    "loop": "audio/Scenes/03_The_Chase_Sequence/10_The_Departure/C/10_The_Departure_loop.mp3",
+    "swipe": "audio/Scenes/03_The_Chase_Sequence/10_The_Departure/C/10_The_Departure_swipe.mp3",
+    "mainDur": 20.2667,
+    "loopDur": 30,
+    "swipeDur": 1,
+    "beats": 36,
+    "phase": 0.6667,
+    "lines": [
+     {
+      "t": 4.2,
+      "end": 5.6749,
+      "text": "She’s coming."
+     }
+    ],
+    "note": "10_The_Departure: chase C (29 Nov 2026): Astra's B with the template's pulse under it (chase_c.jsx). Heard with ?chase=c."
+   },
+   "beatD": {
+    "main": "audio/Scenes/03_The_Chase_Sequence/10_The_Departure/D/10_The_Departure_main.mp3",
+    "loop": "audio/Scenes/03_The_Chase_Sequence/10_The_Departure/D/10_The_Departure_loop.mp3",
+    "swipe": "audio/Scenes/03_The_Chase_Sequence/10_The_Departure/C/10_The_Departure_swipe.mp3",
+    "mainDur": 20.2667,
+    "loopDur": 30,
+    "swipeDur": 1,
+    "beats": 36,
+    "phase": 0.6667,
+    "lines": [],
+    "note": "10_The_Departure: chase D (29 Nov 2026): the live C comps with Ethel's voice off (author's test). Heard with ?chase=d."
+   },
+   "beatV3": {
+    "main": "audio/Scenes/03_The_Chase_Sequence/10_The_Departure/10_The_Departure_main.mp3",
+    "loop": "audio/Scenes/03_The_Chase_Sequence/10_The_Departure/10_The_Departure_loop.mp3",
+    "swipe": "audio/Scenes/03_The_Chase_Sequence/10_The_Departure/10_The_Departure_swipe.mp3",
+    "mainDur": 20.16,
+    "loopDur": 26.88,
+    "swipeDur": 0.84,
+    "beats": 32,
+    "lines": [
+     {
+      "t": 3.6,
+      "end": 4.865,
+      "text": "She's coming."
+     },
+     {
+      "t": 8.8,
+      "end": 10.3267,
+      "text": "I'll play this as it comes."
+     }
+    ],
+    "note": "10_The_Departure: chase v3 (29 Nov 2026, Claude with Astra): the Suno template's stems re-sequenced on its 0.84 s beat, her lines, the author's recordings (chase_v3.jsx). Beat chain: engine/beat.js."
+   }
+  },
+  {
+   "frame": [
+    7420,
+    0,
+    1819,
+    1024
+   ],
+   "name": "Headlights behind",
+   "rest": true,
+   "beatAside": {
+    "voice": {
+     "parts": [
+      {
+       "audio": "audio/Scenes/03_The_Chase_Sequence/11_Headlights_Behind/11_Headlights_Behind_main.mp3",
+       "gap": 0,
+       "lines": [],
+       "tone": {
+        "gain": 1
+       }
+      }
+     ],
+     "fadeIn": 0,
+     "fadeOut": 2500,
+     "note": "BAKED (28 Nov 2026): 11_Headlights_Behind_main, soundscape v1 from After Effects (ElevenLabs library)."
+    },
+    "sound": {
+     "after": "audio/Scenes/03_The_Chase_Sequence/11_Headlights_Behind/11_Headlights_Behind_loop.mp3",
+     "startBeforeEnd": 0,
+     "fadeIn": 0.05,
+     "overlap": 0.1,
+     "volume": 1,
+     "dropOld": 1.5,
+     "lines": [],
+     "note": "BAKED (28 Nov 2026): 11_Headlights_Behind_loop, soundscape v1 (30 s), carrying straight on from the end of main; loops until the swipe.",
+     "join": {
+      "main": "11_Headlights_Behind/11_Headlights_Behind_main.mp3",
+      "at": 20.025813,
+      "from": 0.025812,
+      "to": 30.025813
+     }
+    }
+   },
+   "beat": {
+    "main": "audio/Scenes/03_The_Chase_Sequence/11_Headlights_Behind/liveUpdate/11_Headlights_Behind_main.mp3",
+    "loop": "audio/Scenes/03_The_Chase_Sequence/11_Headlights_Behind/liveUpdate/11_Headlights_Behind_loop.mp3",
+    "swipe": "audio/Scenes/03_The_Chase_Sequence/11_Headlights_Behind/C/11_Headlights_Behind_swipe.mp3",
+    "mainDur": 20,
+    "loopDur": 30,
+    "swipeDur": 1,
+    "beats": 36,
+    "phase": 0.6667,
+    "lines": [],
+    "note": "11_Headlights_Behind: RE-RENDERED (7 Dec 2026) from Crash_Sequence.aep: 11_Headlights_Behind_main_liveUpdate / 11_Headlights_Behind_loop_liveUpdate (the fully live comps), voices off (the author, 7 Dec: the ride with its soundscape only). Swipe: C's. The beat that played before is beatV3."
+   },
+   "beatB": {
+    "main": "audio/Scenes/03_The_Chase_Sequence/11_Headlights_Behind/B/11_Headlights_Behind_main.mp3",
+    "loop": "audio/Scenes/03_The_Chase_Sequence/11_Headlights_Behind/B/11_Headlights_Behind_loop.mp3",
+    "swipe": "audio/Scenes/03_The_Chase_Sequence/11_Headlights_Behind/B/11_Headlights_Behind_swipe.mp3",
+    "mainDur": 20,
+    "loopDur": 30,
+    "swipeDur": 1,
+    "beats": 36,
+    "pad": 0,
+    "lines": [
+     {
+      "t": 5.2,
+      "end": 7.2084,
+      "text": "How the hell do I lose her?"
+     }
+    ],
+    "note": "11_Headlights_Behind: chase B, Astra's v3 (29 Nov 2026, offline mix from Assorted/Chase_Rebuild_v3). Heard only with ?chase=b."
+   },
+   "beatC": {
+    "main": "audio/Scenes/03_The_Chase_Sequence/11_Headlights_Behind/C/11_Headlights_Behind_main.mp3",
+    "loop": "audio/Scenes/03_The_Chase_Sequence/11_Headlights_Behind/C/11_Headlights_Behind_loop.mp3",
+    "swipe": "audio/Scenes/03_The_Chase_Sequence/11_Headlights_Behind/C/11_Headlights_Behind_swipe.mp3",
+    "mainDur": 20,
+    "loopDur": 30,
+    "swipeDur": 1,
+    "beats": 36,
+    "phase": 0.6667,
+    "lines": [
+     {
+      "t": 5.2,
+      "end": 7.2084,
+      "text": "How the hell do I lose her?"
+     }
+    ],
+    "note": "11_Headlights_Behind: chase C (29 Nov 2026): Astra's B with the template's pulse under it (chase_c.jsx). Heard with ?chase=c."
+   },
+   "beatD": {
+    "main": "audio/Scenes/03_The_Chase_Sequence/11_Headlights_Behind/D/11_Headlights_Behind_main.mp3",
+    "loop": "audio/Scenes/03_The_Chase_Sequence/11_Headlights_Behind/D/11_Headlights_Behind_loop.mp3",
+    "swipe": "audio/Scenes/03_The_Chase_Sequence/11_Headlights_Behind/C/11_Headlights_Behind_swipe.mp3",
+    "mainDur": 20,
+    "loopDur": 30,
+    "swipeDur": 1,
+    "beats": 36,
+    "phase": 0.6667,
+    "lines": [],
+    "note": "11_Headlights_Behind: chase D (29 Nov 2026): the live C comps with Ethel's voice off (author's test). Heard with ?chase=d."
+   },
+   "beatV3": {
+    "main": "audio/Scenes/03_The_Chase_Sequence/11_Headlights_Behind/11_Headlights_Behind_main.mp3",
+    "loop": "audio/Scenes/03_The_Chase_Sequence/11_Headlights_Behind/11_Headlights_Behind_loop.mp3",
+    "swipe": "audio/Scenes/03_The_Chase_Sequence/11_Headlights_Behind/11_Headlights_Behind_swipe.mp3",
+    "mainDur": 20.16,
+    "loopDur": 26.88,
+    "swipeDur": 0.84,
+    "beats": 32,
+    "lines": [
+     {
+      "t": 2.8,
+      "end": 3.7867,
+      "text": "Lights."
+     },
+     {
+      "t": 6.5,
+      "end": 7.9967,
+      "text": "She's following fast."
+     }
+    ],
+    "note": "11_Headlights_Behind: chase v3 (29 Nov 2026, Claude with Astra): the Suno template's stems re-sequenced on its 0.84 s beat, her lines, the author's recordings (chase_v3.jsx). Beat chain: engine/beat.js."
+   }
+  },
+  {
+   "frame": [
+    9720,
+    0,
+    1819,
+    1024
+   ],
+   "name": "The road train",
+   "rest": true,
+   "beatAside": {
+    "voice": {
+     "parts": [
+      {
+       "audio": "audio/Scenes/03_The_Chase_Sequence/12_The_Road_Train/12_The_Road_Train_main.mp3",
+       "gap": 0,
+       "lines": [],
+       "tone": {
+        "gain": 1
+       }
+      }
+     ],
+     "fadeIn": 0,
+     "fadeOut": 2500,
+     "note": "BAKED (28 Nov 2026): 12_The_Road_Train_main, soundscape v1 from After Effects (ElevenLabs library)."
+    },
+    "sound": {
+     "after": "audio/Scenes/03_The_Chase_Sequence/12_The_Road_Train/12_The_Road_Train_loop.mp3",
+     "startBeforeEnd": 0,
+     "fadeIn": 0.05,
+     "overlap": 0.1,
+     "volume": 1,
+     "dropOld": 1.5,
+     "lines": [],
+     "note": "BAKED (28 Nov 2026): 12_The_Road_Train_loop, soundscape v1 (30 s), carrying straight on from the end of main; loops until the swipe.",
+     "join": {
+      "main": "12_The_Road_Train/12_The_Road_Train_main.mp3",
+      "at": 20.025813,
+      "from": 0.025812,
+      "to": 30.025813
+     }
+    }
+   },
+   "beat": {
+    "main": "audio/Scenes/03_The_Chase_Sequence/12_The_Road_Train/liveUpdate/12_The_Road_Train_main.mp3",
+    "loop": "audio/Scenes/03_The_Chase_Sequence/12_The_Road_Train/liveUpdate/12_The_Road_Train_loop.mp3",
+    "swipe": "audio/Scenes/03_The_Chase_Sequence/12_The_Road_Train/C/12_The_Road_Train_swipe.mp3",
+    "mainDur": 20,
+    "loopDur": 30,
+    "swipeDur": 1,
+    "beats": 36,
+    "phase": 0.6667,
+    "lines": [],
+    "note": "12_The_Road_Train: RE-RENDERED (7 Dec 2026) from Crash_Sequence.aep: 12_The_Road_Train_main_liveUpdate / 12_The_Road_Train_loop_liveUpdate (the fully live comps), voices off (the author, 7 Dec: the ride with its soundscape only). Swipe: C's. The beat that played before is beatV3."
+   },
+   "beatB": {
+    "main": "audio/Scenes/03_The_Chase_Sequence/12_The_Road_Train/B/12_The_Road_Train_main.mp3",
+    "loop": "audio/Scenes/03_The_Chase_Sequence/12_The_Road_Train/B/12_The_Road_Train_loop.mp3",
+    "swipe": "audio/Scenes/03_The_Chase_Sequence/12_The_Road_Train/B/12_The_Road_Train_swipe.mp3",
+    "mainDur": 20,
+    "loopDur": 30,
+    "swipeDur": 1,
+    "beats": 36,
+    "pad": 0,
+    "lines": [
+     {
+      "t": 4,
+      "end": 6.3047,
+      "text": "Truck. Get past it. Now."
+     },
+     {
+      "t": 13.8,
+      "end": 15.1015,
+      "text": "Then off road."
+     }
+    ],
+    "note": "12_The_Road_Train: chase B, Astra's v3 (29 Nov 2026, offline mix from Assorted/Chase_Rebuild_v3). Heard only with ?chase=b."
+   },
+   "beatC": {
+    "main": "audio/Scenes/03_The_Chase_Sequence/12_The_Road_Train/C/12_The_Road_Train_main.mp3",
+    "loop": "audio/Scenes/03_The_Chase_Sequence/12_The_Road_Train/C/12_The_Road_Train_loop.mp3",
+    "swipe": "audio/Scenes/03_The_Chase_Sequence/12_The_Road_Train/C/12_The_Road_Train_swipe.mp3",
+    "mainDur": 20,
+    "loopDur": 30,
+    "swipeDur": 1,
+    "beats": 36,
+    "phase": 0.6667,
+    "lines": [
+     {
+      "t": 4,
+      "end": 6.3047,
+      "text": "Truck. Get past it. Now."
+     },
+     {
+      "t": 13.8,
+      "end": 15.1015,
+      "text": "Then off road."
+     }
+    ],
+    "note": "12_The_Road_Train: chase C (29 Nov 2026): Astra's B with the template's pulse under it (chase_c.jsx). Heard with ?chase=c."
+   },
+   "beatD": {
+    "main": "audio/Scenes/03_The_Chase_Sequence/12_The_Road_Train/D/12_The_Road_Train_main.mp3",
+    "loop": "audio/Scenes/03_The_Chase_Sequence/12_The_Road_Train/D/12_The_Road_Train_loop.mp3",
+    "swipe": "audio/Scenes/03_The_Chase_Sequence/12_The_Road_Train/C/12_The_Road_Train_swipe.mp3",
+    "mainDur": 20,
+    "loopDur": 30,
+    "swipeDur": 1,
+    "beats": 36,
+    "phase": 0.6667,
+    "lines": [],
+    "note": "12_The_Road_Train: chase D (29 Nov 2026): the live C comps with Ethel's voice off (author's test). Heard with ?chase=d."
+   },
+   "beatV3": {
+    "main": "audio/Scenes/03_The_Chase_Sequence/12_The_Road_Train/12_The_Road_Train_main.mp3",
+    "loop": "audio/Scenes/03_The_Chase_Sequence/12_The_Road_Train/12_The_Road_Train_loop.mp3",
+    "swipe": "audio/Scenes/03_The_Chase_Sequence/12_The_Road_Train/12_The_Road_Train_swipe.mp3",
+    "mainDur": 20.16,
+    "loopDur": 26.88,
+    "swipeDur": 0.84,
+    "beats": 32,
+    "lines": [
+     {
+      "t": 3.8,
+      "end": 5.895,
+      "text": "Truck. Get past it. Now."
+     },
+     {
+      "t": 9.2,
+      "end": 10.1,
+      "text": "Then off road.",
+      "echo": true
+     }
+    ],
+    "note": "12_The_Road_Train: chase v3 (29 Nov 2026, Claude with Astra): the Suno template's stems re-sequenced on its 0.84 s beat, her lines, the author's recordings (chase_v3.jsx). Beat chain: engine/beat.js."
+   }
+  },
+  {
+   "frame": [
+    12020,
+    0,
+    1819,
+    1024
+   ],
+   "name": "Off the bitumen",
+   "rest": true,
+   "beatAside": {
+    "voice": {
+     "parts": [
+      {
+       "audio": "audio/Scenes/03_The_Chase_Sequence/13_Off_The_Bitumen/13_Off_The_Bitumen_main.mp3",
+       "gap": 0,
+       "lines": [],
+       "tone": {
+        "gain": 1
+       }
+      }
+     ],
+     "fadeIn": 0,
+     "fadeOut": 2500,
+     "note": "BAKED (28 Nov 2026): 13_Off_The_Bitumen_main, soundscape v1 from After Effects (ElevenLabs library)."
+    },
+    "sound": {
+     "after": "audio/Scenes/03_The_Chase_Sequence/13_Off_The_Bitumen/13_Off_The_Bitumen_loop.mp3",
+     "startBeforeEnd": 0,
+     "fadeIn": 0.05,
+     "overlap": 0.1,
+     "volume": 1,
+     "dropOld": 1.5,
+     "lines": [],
+     "note": "BAKED (28 Nov 2026): 13_Off_The_Bitumen_loop, soundscape v1 (30 s), carrying straight on from the end of main; loops until the swipe.",
+     "join": {
+      "main": "13_Off_The_Bitumen/13_Off_The_Bitumen_main.mp3",
+      "at": 20.025813,
+      "from": 0.025812,
+      "to": 30.025813
+     }
+    }
+   },
+   "beat": {
+    "main": "audio/Scenes/03_The_Chase_Sequence/13_Off_The_Bitumen/liveUpdate/13_Off_The_Bitumen_main.mp3",
+    "loop": "audio/Scenes/03_The_Chase_Sequence/13_Off_The_Bitumen/liveUpdate/13_Off_The_Bitumen_loop.mp3",
+    "swipe": "audio/Scenes/03_The_Chase_Sequence/13_Off_The_Bitumen/C/13_Off_The_Bitumen_swipe.mp3",
+    "mainDur": 20,
+    "loopDur": 30,
+    "swipeDur": 1,
+    "beats": 36,
+    "phase": 0.6667,
+    "lines": [],
+    "note": "13_Off_The_Bitumen: RE-RENDERED (7 Dec 2026) from Crash_Sequence.aep: 13_Off_The_Bitumen_main_liveUpdate / 13_Off_The_Bitumen_loop_liveUpdate (the fully live comps), voices off (the author, 7 Dec: the ride with its soundscape only). Swipe: C's. The beat that played before is beatV3."
+   },
+   "beatB": {
+    "main": "audio/Scenes/03_The_Chase_Sequence/13_Off_The_Bitumen/B/13_Off_The_Bitumen_main.mp3",
+    "loop": "audio/Scenes/03_The_Chase_Sequence/13_Off_The_Bitumen/B/13_Off_The_Bitumen_loop.mp3",
+    "swipe": "audio/Scenes/03_The_Chase_Sequence/13_Off_The_Bitumen/B/13_Off_The_Bitumen_swipe.mp3",
+    "mainDur": 20,
+    "loopDur": 30,
+    "swipeDur": 1,
+    "beats": 36,
+    "pad": 0,
+    "lines": [],
+    "note": "13_Off_The_Bitumen: chase B, Astra's v3 (29 Nov 2026, offline mix from Assorted/Chase_Rebuild_v3). Heard only with ?chase=b."
+   },
+   "beatC": {
+    "main": "audio/Scenes/03_The_Chase_Sequence/13_Off_The_Bitumen/C/13_Off_The_Bitumen_main.mp3",
+    "loop": "audio/Scenes/03_The_Chase_Sequence/13_Off_The_Bitumen/C/13_Off_The_Bitumen_loop.mp3",
+    "swipe": "audio/Scenes/03_The_Chase_Sequence/13_Off_The_Bitumen/C/13_Off_The_Bitumen_swipe.mp3",
+    "mainDur": 20,
+    "loopDur": 30,
+    "swipeDur": 1,
+    "beats": 36,
+    "phase": 0.6667,
+    "lines": [],
+    "note": "13_Off_The_Bitumen: chase C (29 Nov 2026): Astra's B with the template's pulse under it (chase_c.jsx). Heard with ?chase=c."
+   },
+   "beatD": {
+    "main": "audio/Scenes/03_The_Chase_Sequence/13_Off_The_Bitumen/D/13_Off_The_Bitumen_main.mp3",
+    "loop": "audio/Scenes/03_The_Chase_Sequence/13_Off_The_Bitumen/D/13_Off_The_Bitumen_loop.mp3",
+    "swipe": "audio/Scenes/03_The_Chase_Sequence/13_Off_The_Bitumen/C/13_Off_The_Bitumen_swipe.mp3",
+    "mainDur": 20,
+    "loopDur": 30,
+    "swipeDur": 1,
+    "beats": 36,
+    "phase": 0.6667,
+    "lines": [],
+    "note": "13_Off_The_Bitumen: chase D (29 Nov 2026): the live C comps with Ethel's voice off (author's test). Heard with ?chase=d."
+   },
+   "beatV3": {
+    "main": "audio/Scenes/03_The_Chase_Sequence/13_Off_The_Bitumen/13_Off_The_Bitumen_main.mp3",
+    "loop": "audio/Scenes/03_The_Chase_Sequence/13_Off_The_Bitumen/13_Off_The_Bitumen_loop.mp3",
+    "swipe": "audio/Scenes/03_The_Chase_Sequence/13_Off_The_Bitumen/13_Off_The_Bitumen_swipe.mp3",
+    "mainDur": 20.16,
+    "loopDur": 26.88,
+    "swipeDur": 0.84,
+    "beats": 32,
+    "lines": [
+     {
+      "t": 3.2,
+      "end": 5.295,
+      "text": "I can't see anything. Just the light."
+     },
+     {
+      "t": 9.2,
+      "end": 10.6217,
+      "text": "Does she think I'm just running?"
+     },
+     {
+      "t": 12.2,
+      "end": 13.32,
+      "text": "Or aiming.",
+      "echo": true
+     }
+    ],
+    "note": "13_Off_The_Bitumen: chase v3 (29 Nov 2026, Claude with Astra): the Suno template's stems re-sequenced on its 0.84 s beat, her lines, the author's recordings (chase_v3.jsx). Beat chain: engine/beat.js."
+   }
+  },
+  {
+   "frame": [
+    14320,
+    0,
+    1819,
+    1024
+   ],
+   "name": "Rough terrain",
+   "rest": true,
+   "beatAside": {
+    "voice": {
+     "parts": [
+      {
+       "audio": "audio/Scenes/03_The_Chase_Sequence/14_Rough_Terrain/14_Rough_Terrain_main.mp3",
+       "gap": 0,
+       "lines": [],
+       "tone": {
+        "gain": 1
+       }
+      }
+     ],
+     "fadeIn": 0,
+     "fadeOut": 2500,
+     "note": "BAKED (28 Nov 2026): 14_Rough_Terrain_main, soundscape v1 from After Effects (ElevenLabs library)."
+    },
+    "sound": {
+     "after": "audio/Scenes/03_The_Chase_Sequence/14_Rough_Terrain/14_Rough_Terrain_loop.mp3",
+     "startBeforeEnd": 0,
+     "fadeIn": 0.05,
+     "overlap": 0.1,
+     "volume": 1,
+     "dropOld": 1.5,
+     "lines": [],
+     "note": "BAKED (28 Nov 2026): 14_Rough_Terrain_loop, soundscape v1 (30 s), carrying straight on from the end of main; loops until the swipe.",
+     "join": {
+      "main": "14_Rough_Terrain/14_Rough_Terrain_main.mp3",
+      "at": 20.025813,
+      "from": 0.025812,
+      "to": 30.025813
+     }
+    }
+   },
+   "beat": {
+    "main": "audio/Scenes/03_The_Chase_Sequence/14_Rough_Terrain/liveUpdate/14_Rough_Terrain_main.mp3",
+    "loop": "audio/Scenes/03_The_Chase_Sequence/14_Rough_Terrain/liveUpdate/14_Rough_Terrain_loop.mp3",
+    "swipe": "audio/Scenes/03_The_Chase_Sequence/14_Rough_Terrain/C/14_Rough_Terrain_swipe.mp3",
+    "mainDur": 20,
+    "loopDur": 30,
+    "swipeDur": 1.4667,
+    "beats": 36,
+    "phase": 0.6667,
+    "lines": [],
+    "note": "14_Rough_Terrain: RE-RENDERED (7 Dec 2026) from Crash_Sequence.aep: 14_Rough_Terrain_main_liveUpdate / 14_Rough_Terrain_loop_liveUpdate (the fully live comps), voices off (the author, 7 Dec: the ride with its soundscape only). Swipe: C's. The beat that played before is beatV3."
+   },
+   "beatB": {
+    "main": "audio/Scenes/03_The_Chase_Sequence/14_Rough_Terrain/B/14_Rough_Terrain_main.mp3",
+    "loop": "audio/Scenes/03_The_Chase_Sequence/14_Rough_Terrain/B/14_Rough_Terrain_loop.mp3",
+    "swipe": "audio/Scenes/03_The_Chase_Sequence/14_Rough_Terrain/B/14_Rough_Terrain_swipe.mp3",
+    "mainDur": 20,
+    "loopDur": 30,
+    "swipeDur": 1.4667,
+    "beats": 36,
+    "pad": 0,
+    "lines": [
+     {
+      "t": 3.2,
+      "end": 4.4031,
+      "text": "Hold on."
+     }
+    ],
+    "note": "14_Rough_Terrain: chase B, Astra's v3 (29 Nov 2026, offline mix from Assorted/Chase_Rebuild_v3). Heard only with ?chase=b."
+   },
+   "beatC": {
+    "main": "audio/Scenes/03_The_Chase_Sequence/14_Rough_Terrain/C/14_Rough_Terrain_main.mp3",
+    "loop": "audio/Scenes/03_The_Chase_Sequence/14_Rough_Terrain/C/14_Rough_Terrain_loop.mp3",
+    "swipe": "audio/Scenes/03_The_Chase_Sequence/14_Rough_Terrain/C/14_Rough_Terrain_swipe.mp3",
+    "mainDur": 20,
+    "loopDur": 30,
+    "swipeDur": 1.4667,
+    "beats": 36,
+    "phase": 0.6667,
+    "lines": [
+     {
+      "t": 3.2,
+      "end": 4.4031,
+      "text": "Hold on."
+     }
+    ],
+    "note": "14_Rough_Terrain: chase C (29 Nov 2026): Astra's B with the template's pulse under it (chase_c.jsx). Heard with ?chase=c."
+   },
+   "beatD": {
+    "main": "audio/Scenes/03_The_Chase_Sequence/14_Rough_Terrain/D/14_Rough_Terrain_main.mp3",
+    "loop": "audio/Scenes/03_The_Chase_Sequence/14_Rough_Terrain/D/14_Rough_Terrain_loop.mp3",
+    "swipe": "audio/Scenes/03_The_Chase_Sequence/14_Rough_Terrain/C/14_Rough_Terrain_swipe.mp3",
+    "mainDur": 20,
+    "loopDur": 30,
+    "swipeDur": 1.4667,
+    "beats": 36,
+    "phase": 0.6667,
+    "lines": [],
+    "note": "14_Rough_Terrain: chase D (29 Nov 2026): the live C comps with Ethel's voice off (author's test). Heard with ?chase=d."
+   },
+   "beatV3": {
+    "main": "audio/Scenes/03_The_Chase_Sequence/14_Rough_Terrain/14_Rough_Terrain_main.mp3",
+    "loop": "audio/Scenes/03_The_Chase_Sequence/14_Rough_Terrain/14_Rough_Terrain_loop.mp3",
+    "swipe": "audio/Scenes/03_The_Chase_Sequence/14_Rough_Terrain/14_Rough_Terrain_swipe.mp3",
+    "mainDur": 20.16,
+    "loopDur": 26.88,
+    "swipeDur": 0.84,
+    "beats": 32,
+    "lines": [
+     {
+      "t": 1.7,
+      "end": 2.5117,
+      "text": "Hold on."
+     },
+     {
+      "t": 8.8,
+      "end": 10.11,
+      "text": "Can't avoid the main road."
+     }
+    ],
+    "note": "14_Rough_Terrain: chase v3 (29 Nov 2026, Claude with Astra): the Suno template's stems re-sequenced on its 0.84 s beat, her lines, the author's recordings (chase_v3.jsx). Beat chain: engine/beat.js."
+   }
+  }
+ ],
+ "startStop": 0,
+ "depth": {
+  "profile": "deeper",
+  "strength": 1.5,
+  "vertical": 0.8,
+  "framing": "cover"
+ },
+ "look": {},
+ "cut": {
+  "duration": 1500,
+  "travel": 0.07
+ },
+ "exits": {
+  "left": {
+   "to": "2019-03-01_homestead-sorrow",
+   "style": "push"
+  },
+  "right": {
+   "to": "2019-03-02_the-chase-night-road",
+   "style": "push"
+  }
+ },
+ "together": null,
+ "era": "later",
+ "cues": {
+  "library": "audio/",
+  "list": []
+ },
+ "cuesBeatAside": [
+  {
+   "name": "swipe: Mounting The Bike (soundscape v1)",
+   "stops": [
+    0
+   ],
+   "leave": true,
+   "file": "Scenes/03_The_Chase_Sequence/09_Mounting_The_Bike/09_Mounting_The_Bike_swipe.mp3",
+   "gain": 1,
+   "duck": false
+  },
+  {
+   "name": "swipe: The Departure (soundscape v1)",
+   "stops": [
+    2
+   ],
+   "leave": true,
+   "file": "Scenes/03_The_Chase_Sequence/10_The_Departure/10_The_Departure_swipe.mp3",
+   "gain": 1,
+   "duck": false
+  },
+  {
+   "name": "swipe: Headlights Behind (soundscape v1)",
+   "stops": [
+    3
+   ],
+   "leave": true,
+   "file": "Scenes/03_The_Chase_Sequence/11_Headlights_Behind/11_Headlights_Behind_swipe.mp3",
+   "gain": 1,
+   "duck": false
+  },
+  {
+   "name": "swipe: The Road Train (soundscape v1)",
+   "stops": [
+    4
+   ],
+   "leave": true,
+   "file": "Scenes/03_The_Chase_Sequence/12_The_Road_Train/12_The_Road_Train_swipe.mp3",
+   "gain": 1,
+   "duck": false
+  },
+  {
+   "name": "swipe: Off The Bitumen (soundscape v1)",
+   "stops": [
+    5
+   ],
+   "leave": true,
+   "file": "Scenes/03_The_Chase_Sequence/13_Off_The_Bitumen/13_Off_The_Bitumen_swipe.mp3",
+   "gain": 1,
+   "duck": false
+  },
+  {
+   "name": "swipe: Rough Terrain (soundscape v1)",
+   "stops": [
+    6
+   ],
+   "leave": true,
+   "file": "Scenes/03_The_Chase_Sequence/14_Rough_Terrain/14_Rough_Terrain_swipe.mp3",
+   "gain": 1,
+   "duck": false
+  }
+ ]
+}

@@ -1,0 +1,323 @@
+{
+ "id": "the-chase-into-the-city",
+ "title": "The chase: into the city",
+ "date": "2019-03-02",
+ "order": 1,
+ "kind": "strip",
+ "height": 1024,
+ "source": "../WorkingFiles/Master_PNGS_PSDS/MASTERS/05_The_Chase_Into_The_City/",
+ "note": "Strip 05 (27 Nov 2026): pictures from Master_PNGS_PSDS/MASTERS/05_The_Chase_Into_The_City (1024 tall, painted seamless; every scene one whole 2300 slot, its picture measured and the buffer added; slots.md there). Layers: Background, Mid, Top, Over, each with its own _Depth. Each stop frames its scene's own picture. Replaces the old in-betweens of the deposit box (the garage .. Chased 02), whose lines and sounds moved here in order. Before: WorkingFiles/_backups/chase_export_2026-11-27. 27 Nov 2026 (author): the old lines and sounds are off every scene but Gran's safe, for new audio; they are kept in WorkingFiles/_audio/parked_from_web/chase_2026-11-27_old_audio.json. 27 Nov 2026 (author): every stop has \"rest\": one swipe, drag or flick never passes more than one scene (as the crash).",
+ "sections": [
+  {
+   "name": "City exit pursuit",
+   "width": 2541
+  },
+  {
+   "name": "Into the city",
+   "width": 2300
+  },
+  {
+   "name": "Uphill away from the bridge",
+   "width": 2300
+  },
+  {
+   "name": "Climb to the junction",
+   "width": 2300
+  },
+  {
+   "name": "The industrial area",
+   "width": 2300
+  },
+  {
+   "name": "The car park entrance",
+   "width": 2430
+  }
+ ],
+ "layers": [
+  {
+   "section": 0,
+   "role": "background",
+   "image": "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_02_Background.webp",
+   "depth": "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_02_Background_Depth.webp",
+   "plane": 0.16,
+   "rigid": false,
+   "travel": null,
+   "seamLock": 0
+  },
+  {
+   "section": 0,
+   "role": "mid",
+   "image": "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_02_Mid.webp",
+   "depth": "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_02_Mid_Depth.webp",
+   "plane": 0.64,
+   "rigid": true,
+   "travel": null
+  },
+  {
+   "section": 0,
+   "role": "top",
+   "image": "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_02_Top.webp",
+   "depth": "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_02_Top_Depth.webp",
+   "plane": 0.88,
+   "rigid": true,
+   "travel": null
+  },
+  {
+   "section": 0,
+   "role": "over",
+   "image": "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_02_Over.webp",
+   "depth": "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_02_Over_Depth.webp",
+   "plane": 0.96,
+   "rigid": true,
+   "travel": null
+  },
+  {
+   "section": 1,
+   "role": "background",
+   "image": "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_03_Background.webp",
+   "depth": "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_03_Background_Depth.webp",
+   "plane": 0.16,
+   "rigid": false,
+   "travel": null,
+   "seamLock": 0
+  },
+  {
+   "section": 1,
+   "role": "mid",
+   "image": "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_03_Mid.webp",
+   "depth": "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_03_Mid_Depth.webp",
+   "plane": 0.64,
+   "rigid": true,
+   "travel": null
+  },
+  {
+   "section": 1,
+   "role": "top",
+   "image": "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_03_Top.webp",
+   "depth": "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_03_Top_Depth.webp",
+   "plane": 0.88,
+   "rigid": true,
+   "travel": null
+  },
+  {
+   "section": 2,
+   "role": "background",
+   "image": "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_04_Background.webp",
+   "depth": "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_04_Background_Depth.webp",
+   "plane": 0.16,
+   "rigid": false,
+   "travel": null,
+   "seamLock": 0
+  },
+  {
+   "section": 2,
+   "role": "mid",
+   "image": "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_04_Mid.webp",
+   "depth": "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_04_Mid_Depth.webp",
+   "plane": 0.64,
+   "rigid": true,
+   "travel": null
+  },
+  {
+   "section": 2,
+   "role": "top",
+   "image": "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_04_Top.webp",
+   "depth": "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_04_Top_Depth.webp",
+   "plane": 0.88,
+   "rigid": true,
+   "travel": null
+  },
+  {
+   "section": 2,
+   "role": "over",
+   "image": "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_04_Over.webp",
+   "depth": "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_04_Over_Depth.webp",
+   "plane": 0.96,
+   "rigid": true,
+   "travel": null
+  },
+  {
+   "section": 3,
+   "role": "background",
+   "image": "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_05_Background.webp",
+   "depth": "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_05_Background_Depth.webp",
+   "plane": 0.16,
+   "rigid": false,
+   "travel": null,
+   "seamLock": 0
+  },
+  {
+   "section": 3,
+   "role": "mid",
+   "image": "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_05_Mid.webp",
+   "depth": "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_05_Mid_Depth.webp",
+   "plane": 0.64,
+   "rigid": true,
+   "travel": null
+  },
+  {
+   "section": 3,
+   "role": "over",
+   "image": "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_05_Over.webp",
+   "depth": "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_05_Over_Depth.webp",
+   "plane": 0.96,
+   "rigid": true,
+   "travel": null
+  },
+  {
+   "section": 4,
+   "role": "background",
+   "image": "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_06_Background.webp",
+   "depth": "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_06_Background_Depth.webp",
+   "plane": 0.16,
+   "rigid": false,
+   "travel": null,
+   "seamLock": 0
+  },
+  {
+   "section": 4,
+   "role": "mid",
+   "image": "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_06_Mid.webp",
+   "depth": "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_06_Mid_Depth.webp",
+   "plane": 0.64,
+   "rigid": true,
+   "travel": null
+  },
+  {
+   "section": 4,
+   "role": "top",
+   "image": "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_06_Top.webp",
+   "depth": "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_06_Top_Depth.webp",
+   "plane": 0.88,
+   "rigid": true,
+   "travel": null
+  },
+  {
+   "section": 4,
+   "role": "over",
+   "image": "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_06_Over.webp",
+   "depth": "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_06_Over_Depth.webp",
+   "plane": 0.96,
+   "rigid": true,
+   "travel": null
+  },
+  {
+   "section": 5,
+   "role": "background",
+   "image": "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_07_Background.webp",
+   "depth": "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_07_Background_Depth.webp",
+   "plane": 0.16,
+   "rigid": false,
+   "travel": null,
+   "seamLock": 0
+  },
+  {
+   "section": 5,
+   "role": "top",
+   "image": "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_07_Top.webp",
+   "depth": "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_07_Top_Depth.webp",
+   "plane": 0.88,
+   "rigid": true,
+   "travel": null
+  },
+  {
+   "section": 5,
+   "role": "over",
+   "image": "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_07_Over.webp",
+   "depth": "MASTERS/05_The_Chase_Into_The_City/05_The_Chase_Into_The_City_07_Over_Depth.webp",
+   "plane": 0.96,
+   "rigid": true,
+   "travel": null
+  }
+ ],
+ "stops": [
+  {
+   "frame": [
+    481,
+    0,
+    1819,
+    1024
+   ],
+   "name": "City exit pursuit",
+   "rest": true
+  },
+  {
+   "frame": [
+    2781,
+    0,
+    1819,
+    1024
+   ],
+   "name": "Into the city",
+   "rest": true
+  },
+  {
+   "frame": [
+    5081,
+    0,
+    1819,
+    1024
+   ],
+   "name": "Uphill away from the bridge",
+   "rest": true
+  },
+  {
+   "frame": [
+    7381,
+    0,
+    1819,
+    1024
+   ],
+   "name": "Climb to the junction",
+   "rest": true
+  },
+  {
+   "frame": [
+    9681,
+    0,
+    1819,
+    1024
+   ],
+   "name": "The industrial area",
+   "rest": true
+  },
+  {
+   "frame": [
+    11981,
+    0,
+    1819,
+    1024
+   ],
+   "name": "The car park entrance",
+   "rest": true
+  }
+ ],
+ "startStop": 0,
+ "depth": {
+  "profile": "deeper",
+  "strength": 1.5,
+  "vertical": 0.8,
+  "framing": "cover"
+ },
+ "look": {},
+ "cut": {
+  "duration": 1500,
+  "travel": 0.07
+ },
+ "exits": {
+  "left": {
+   "to": "2019-03-02_the-chase-night-road",
+   "style": "push"
+  },
+  "right": {
+   "to": "2019-03-02_the-deposit-box",
+   "style": "push"
+  }
+ },
+ "together": null,
+ "era": "later",
+ "cues": {
+  "library": "audio/",
+  "list": []
+ }
+}

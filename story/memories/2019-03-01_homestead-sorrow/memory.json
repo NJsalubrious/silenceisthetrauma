@@ -5,20 +5,43 @@
  "order": 1,
  "kind": "strip",
  "height": 1024,
- "source": "../assets/entry-experiment/FinalsForTest_01/22_Homestead_sorrow/",
- "note": "Strip 02 slot 07 (21 Nov 2026): pictures from Master_PNGS_PSDS/MASTERS/02_The_Crash_Sequence (1024 tall, one whole piece: the gap from At The Wreck on its left, its picture 1365 wide, then the end on its right). Stops moved with the picture (x 0.942680, y 0.942910). Before: WorkingFiles/_backups/strip02_engine_2026-11-21. Earlier note: The night after the crash, at the homestead. One picture; it comes straight after the crash sequence and leads into the deposit box sequence.",
+ "note": "6 Dec 2026 (the author): the new sequence 02B_Homestead_Sorrow_Sequence (MASTERS/02B_Homestead_Sorrow_Sequence, cut at the PSD's guides into 8 slots, 23,000 x 1024, slots.md there): the gate, stopped at the gate and the arrival, the lead, in the hall, sorrow, Gran's books, Ethel's run, the rail. Nine stops, each view 1819 wide centred on the author's red lines; slot 02 holds two. Layers Background, Mid, Top, Over, each with its depth (Comfy Cloud, Marigold: made in overlapping windows on the stack up to each layer, matched to the Background, cross-faded across every cut so the depth never jumps; _tools/strips/strip02b_slice.py). It replaces the old Homestead Sorrow (strip 02 slot 07) and the chase's homestead interior (strip 03 slot 02, its keyframes), both parked in their strips' WorkingFiles/Parked. Sound: each old sound stays on its picture (the sorrow lines on sorrow; Gran's safe's beat chain on Gran's books; the house beds over the house stops); the closer view's lines and the old beds are parked in WorkingFiles/_audio/parked_from_web/homestead_02B_2026-12-06_old_audio.json. The two outer joins (06B, Mounting the bike) are not painted yet. Before: WorkingFiles/_backups/homestead_02B_2026-12-06. Earlier: Strip 02 slot 07 (21 Nov 2026): pictures from Master_PNGS_PSDS/MASTERS/02_The_Crash_Sequence (1024 tall, one whole piece: the gap from At The Wreck on its left, its picture 1365 wide, then the end on its right). Stops moved with the picture (x 0.942680, y 0.942910). Before: WorkingFiles/_backups/strip02_engine_2026-11-21. Earlier note: The night after the crash, at the homestead. One picture; it comes straight after the crash sequence and leads into the deposit box sequence. 27 Nov 2026 (author): every stop has \"rest\": one swipe, drag or flick never passes more than one scene (as the crash). TRY (6 Dec 2026, the author): the rail (02B slot 08) after Mounting the bike; undo: node WorkingFiles/_tools/strips/swap_rail_mount.cjs --undo.",
  "sections": [
   {
-   "name": "The homestead",
-   "width": 1965
+   "name": "The gate",
+   "width": 3416
+  },
+  {
+   "name": "Stopped at the gate, the arrival",
+   "width": 4838
+  },
+  {
+   "name": "The lead",
+   "width": 2646
+  },
+  {
+   "name": "In the hall",
+   "width": 2483
+  },
+  {
+   "name": "Sorrow",
+   "width": 1768
+  },
+  {
+   "name": "Gran's books",
+   "width": 2657
+  },
+  {
+   "name": "Ethel's run",
+   "width": 2706
   }
  ],
  "layers": [
   {
    "section": 0,
    "role": "background",
-   "image": "MASTERS/02_The_Crash_Sequence/02_The_Crash_Sequence_07_Background.webp",
-   "depth": "MASTERS/02_The_Crash_Sequence/02_The_Crash_Sequence_07_Background_Depth.webp",
+   "image": "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_01_Background.webp",
+   "depth": "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_01_Background_Depth.webp",
    "plane": 0.16,
    "rigid": false,
    "travel": null,
@@ -27,8 +50,8 @@
   {
    "section": 0,
    "role": "mid",
-   "image": "MASTERS/02_The_Crash_Sequence/02_The_Crash_Sequence_07_Mid.webp",
-   "depth": "MASTERS/02_The_Crash_Sequence/02_The_Crash_Sequence_07_Mid_Depth.webp",
+   "image": "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_01_Mid.webp",
+   "depth": "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_01_Mid_Depth.webp",
    "plane": 0.64,
    "rigid": true,
    "travel": null
@@ -36,9 +59,240 @@
   {
    "section": 0,
    "role": "top",
-   "image": "MASTERS/02_The_Crash_Sequence/02_The_Crash_Sequence_07_Top.webp",
-   "depth": "MASTERS/02_The_Crash_Sequence/02_The_Crash_Sequence_07_Top_Depth.webp",
+   "image": "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_01_Top.webp",
+   "depth": "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_01_Top_Depth.webp",
    "plane": 0.88,
+   "rigid": true,
+   "travel": null
+  },
+  {
+   "section": 0,
+   "role": "over",
+   "image": "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_01_Over.webp",
+   "depth": "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_01_Over_Depth.webp",
+   "plane": 0.96,
+   "rigid": true,
+   "travel": null
+  },
+  {
+   "section": 1,
+   "role": "background",
+   "image": "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_02_Background.webp",
+   "depth": "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_02_Background_Depth.webp",
+   "plane": 0.16,
+   "rigid": false,
+   "travel": null,
+   "seamLock": 0
+  },
+  {
+   "section": 1,
+   "role": "mid",
+   "image": "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_02_Mid.webp",
+   "depth": "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_02_Mid_Depth.webp",
+   "plane": 0.64,
+   "rigid": true,
+   "travel": null
+  },
+  {
+   "section": 1,
+   "role": "top",
+   "image": "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_02_Top.webp",
+   "depth": "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_02_Top_Depth.webp",
+   "plane": 0.88,
+   "rigid": true,
+   "travel": null
+  },
+  {
+   "section": 1,
+   "role": "over",
+   "image": "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_02_Over.webp",
+   "depth": "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_02_Over_Depth.webp",
+   "plane": 0.96,
+   "rigid": true,
+   "travel": null
+  },
+  {
+   "section": 2,
+   "role": "background",
+   "image": "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_03_Background.webp",
+   "depth": "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_03_Background_Depth.webp",
+   "plane": 0.16,
+   "rigid": false,
+   "travel": null,
+   "seamLock": 0
+  },
+  {
+   "section": 2,
+   "role": "mid",
+   "image": "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_03_Mid.webp",
+   "depth": "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_03_Mid_Depth.webp",
+   "plane": 0.64,
+   "rigid": true,
+   "travel": null
+  },
+  {
+   "section": 2,
+   "role": "top",
+   "image": "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_03_Top.webp",
+   "depth": "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_03_Top_Depth.webp",
+   "plane": 0.88,
+   "rigid": true,
+   "travel": null
+  },
+  {
+   "section": 2,
+   "role": "over",
+   "image": "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_03_Over.webp",
+   "depth": "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_03_Over_Depth.webp",
+   "plane": 0.96,
+   "rigid": true,
+   "travel": null
+  },
+  {
+   "section": 3,
+   "role": "background",
+   "image": "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_04_Background.webp",
+   "depth": "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_04_Background_Depth.webp",
+   "plane": 0.16,
+   "rigid": false,
+   "travel": null,
+   "seamLock": 0
+  },
+  {
+   "section": 3,
+   "role": "mid",
+   "image": "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_04_Mid.webp",
+   "depth": "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_04_Mid_Depth.webp",
+   "plane": 0.64,
+   "rigid": true,
+   "travel": null
+  },
+  {
+   "section": 3,
+   "role": "top",
+   "image": "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_04_Top.webp",
+   "depth": "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_04_Top_Depth.webp",
+   "plane": 0.88,
+   "rigid": true,
+   "travel": null
+  },
+  {
+   "section": 3,
+   "role": "over",
+   "image": "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_04_Over.webp",
+   "depth": "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_04_Over_Depth.webp",
+   "plane": 0.96,
+   "rigid": true,
+   "travel": null
+  },
+  {
+   "section": 4,
+   "role": "background",
+   "image": "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_05_Background.webp",
+   "depth": "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_05_Background_Depth.webp",
+   "plane": 0.16,
+   "rigid": false,
+   "travel": null,
+   "seamLock": 0
+  },
+  {
+   "section": 4,
+   "role": "mid",
+   "image": "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_05_Mid.webp",
+   "depth": "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_05_Mid_Depth.webp",
+   "plane": 0.64,
+   "rigid": true,
+   "travel": null
+  },
+  {
+   "section": 4,
+   "role": "top",
+   "image": "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_05_Top.webp",
+   "depth": "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_05_Top_Depth.webp",
+   "plane": 0.88,
+   "rigid": true,
+   "travel": null
+  },
+  {
+   "section": 4,
+   "role": "over",
+   "image": "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_05_Over.webp",
+   "depth": "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_05_Over_Depth.webp",
+   "plane": 0.96,
+   "rigid": true,
+   "travel": null
+  },
+  {
+   "section": 5,
+   "role": "background",
+   "image": "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_06_Background.webp",
+   "depth": "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_06_Background_Depth.webp",
+   "plane": 0.16,
+   "rigid": false,
+   "travel": null,
+   "seamLock": 0
+  },
+  {
+   "section": 5,
+   "role": "mid",
+   "image": "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_06_Mid.webp",
+   "depth": "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_06_Mid_Depth.webp",
+   "plane": 0.64,
+   "rigid": true,
+   "travel": null
+  },
+  {
+   "section": 5,
+   "role": "top",
+   "image": "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_06_Top.webp",
+   "depth": "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_06_Top_Depth.webp",
+   "plane": 0.88,
+   "rigid": true,
+   "travel": null
+  },
+  {
+   "section": 5,
+   "role": "over",
+   "image": "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_06_Over.webp",
+   "depth": "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_06_Over_Depth.webp",
+   "plane": 0.96,
+   "rigid": true,
+   "travel": null
+  },
+  {
+   "section": 6,
+   "role": "background",
+   "image": "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_07_Background.webp",
+   "depth": "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_07_Background_Depth.webp",
+   "plane": 0.16,
+   "rigid": false,
+   "travel": null,
+   "seamLock": 0
+  },
+  {
+   "section": 6,
+   "role": "mid",
+   "image": "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_07_Mid.webp",
+   "depth": "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_07_Mid_Depth.webp",
+   "plane": 0.64,
+   "rigid": true,
+   "travel": null
+  },
+  {
+   "section": 6,
+   "role": "top",
+   "image": "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_07_Top.webp",
+   "depth": "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_07_Top_Depth.webp",
+   "plane": 0.88,
+   "rigid": true,
+   "travel": null
+  },
+  {
+   "section": 6,
+   "role": "over",
+   "image": "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_07_Over.webp",
+   "depth": "MASTERS/02B_Homestead_Sorrow_Sequence/02B_Homestead_Sorrow_Sequence_07_Over_Depth.webp",
+   "plane": 0.96,
    "rigid": true,
    "travel": null
   }
@@ -46,13 +300,659 @@
  "stops": [
   {
    "frame": [
-    300,
+    995.5,
     0,
-    1365,
+    1819,
+    1024
+   ],
+   "name": "Homestead: the gate",
+   "rest": true,
+   "voice": {
+    "parts": [
+     {
+      "audio": "audio/Scenes/02B_Homestead_Sorrow/02B_01_The_Gate/02B_01_The_Gate_main.mp3",
+      "gap": 0,
+      "lines": [
+       {
+        "t": 0,
+        "end": 0.55,
+        "text": "My home."
+       },
+       {
+        "t": 0.6,
+        "end": 1.8,
+        "text": "“Ethel Ryker!”",
+        "echo": true
+       },
+       {
+        "t": 2.1,
+        "end": 2.82,
+        "text": "Who is she?"
+       },
+       {
+        "t": 2.87,
+        "end": 4.52,
+        "text": "“I need you to get off the bike and come with me.”",
+        "echo": true
+       },
+       {
+        "t": 4.57,
+        "end": 6.18,
+        "text": "Who are these people?"
+       }
+      ],
+      "tone": {
+       "gain": 1
+      }
+     }
+    ],
+    "fadeIn": 0,
+    "fadeOut": 2500,
+    "note": "RE-RENDERED (8 Dec 2026, evening) from Crash_Sequence.aep: 02B_01_The_Gate_main; the old voice (if any) is in voiceUnbaked."
+   },
+   "sound": {
+    "after": "audio/Scenes/02B_Homestead_Sorrow/02B_01_The_Gate/02B_01_The_Gate_loop.mp3",
+    "startBeforeEnd": 0,
+    "fadeIn": 0.05,
+    "overlap": 0.1,
+    "volume": 1,
+    "dropOld": 1.5,
+    "lines": [
+     {
+      "t": 1.7,
+      "end": 2.9,
+      "text": "My home."
+     },
+     {
+      "t": 5.63,
+      "end": 6.83,
+      "text": "My home.",
+      "echo": true
+     }
+    ],
+    "note": "RE-RENDERED (8 Dec 2026, evening) from Crash_Sequence.aep: 02B_01_The_Gate_loop, carrying straight on from the end of main, with its own captions each time round; loops until the swipe.",
+    "join": {
+     "main": "02B_01_The_Gate/02B_01_The_Gate_main.mp3",
+     "at": 11.025813,
+     "from": 0.025812,
+     "to": 30.025813
+    }
+   },
+   "voiceUnbaked": {
+    "parts": [
+     {
+      "audio": "audio/Scenes/02B_Homestead_Sorrow/02B_01_The_Gate/02B_01_The_Gate_main.mp3",
+      "gap": 0,
+      "lines": [
+       {
+        "t": 0,
+        "end": 1.2,
+        "text": "My home."
+       },
+       {
+        "t": 2.1,
+        "end": 3.3,
+        "text": "Who is she?"
+       },
+       {
+        "t": 3.8,
+        "end": 5.41,
+        "text": "Who are these people?"
+       }
+      ],
+      "tone": {
+       "gain": 1
+      }
+     }
+    ],
+    "fadeIn": 0,
+    "fadeOut": 2500,
+    "note": "RE-RENDERED (7 Dec 2026) from Crash_Sequence.aep: 02B_01_The_Gate_main; the old voice (if any) is in voiceUnbaked."
+   }
+  },
+  {
+   "frame": [
+    3497.5,
+    0,
+    1819,
+    1024
+   ],
+   "name": "Homestead: stopped at the gate",
+   "rest": true,
+   "voice": {
+    "parts": [
+     {
+      "audio": "audio/Scenes/02B_Homestead_Sorrow/02B_02_Stopped_At_The_Gate/02B_02_Stopped_At_The_Gate_main.mp3",
+      "gap": 0,
+      "lines": [
+       {
+        "t": 0.13,
+        "end": 1.12,
+        "text": "My father’s people."
+       },
+       {
+        "t": 1.17,
+        "end": 2.18,
+        "text": "Who the fuck is she?"
+       },
+       {
+        "t": 2.23,
+        "end": 3.38,
+        "text": "“They’ll have paperwork.”",
+        "echo": true
+       },
+       {
+        "t": 3.43,
+        "end": 4.65,
+        "text": "“Justifications.”",
+        "echo": true
+       },
+       {
+        "t": 4.7,
+        "end": 5.9,
+        "text": "“Reasons.”",
+        "echo": true
+       },
+       {
+        "t": 6,
+        "end": 6.88,
+        "text": "“For taking you.”",
+        "echo": true
+       },
+       {
+        "t": 6.93,
+        "end": 8.02,
+        "text": "Gran’s words."
+       },
+       {
+        "t": 8.07,
+        "end": 8.75,
+        "text": "She’s gone."
+       },
+       {
+        "t": 8.8,
+        "end": 10.59,
+        "text": "That’s not a nice stare."
+       }
+      ],
+      "tone": {
+       "gain": 1
+      }
+     }
+    ],
+    "fadeIn": 0,
+    "fadeOut": 2500,
+    "note": "RE-RENDERED (8 Dec 2026, evening) from Crash_Sequence.aep: 02B_02_Stopped_At_The_Gate_main; the old voice (if any) is in voiceUnbaked."
+   },
+   "sound": {
+    "after": "audio/Scenes/02B_Homestead_Sorrow/02B_02_Stopped_At_The_Gate/02B_02_Stopped_At_The_Gate_loop.mp3",
+    "startBeforeEnd": 0,
+    "fadeIn": 0.05,
+    "overlap": 0.1,
+    "volume": 1,
+    "dropOld": 1.5,
+    "lines": [
+     {
+      "t": 1.3,
+      "end": 2.5,
+      "text": "My home."
+     },
+     {
+      "t": 3.9,
+      "end": 5.1,
+      "text": "My home.",
+      "echo": true
+     },
+     {
+      "t": 6.47,
+      "end": 7.67,
+      "text": "Not any more."
+     },
+     {
+      "t": 7.93,
+      "end": 9.13,
+      "text": "No."
+     },
+     {
+      "t": 9.23,
+      "end": 10.43,
+      "text": "No."
+     }
+    ],
+    "note": "RE-RENDERED (8 Dec 2026, evening) from Crash_Sequence.aep: 02B_02_Stopped_At_The_Gate_loop, carrying straight on from the end of main, with its own captions each time round; loops until the swipe.",
+    "join": {
+     "main": "02B_02_Stopped_At_The_Gate/02B_02_Stopped_At_The_Gate_main.mp3",
+     "at": 13.025813,
+     "from": 0.025812,
+     "to": 30.025813
+    }
+   },
+   "voiceUnbaked": {
+    "parts": [
+     {
+      "audio": "audio/Scenes/02B_Homestead_Sorrow/02B_02_Stopped_At_The_Gate/02B_02_Stopped_At_The_Gate_main.mp3",
+      "gap": 0,
+      "lines": [
+       {
+        "t": 0.13,
+        "end": 1.62,
+        "text": "My father’s people."
+       },
+       {
+        "t": 2.23,
+        "end": 3.38,
+        "text": "“They’ll have paperwork.”",
+        "echo": true
+       },
+       {
+        "t": 3.43,
+        "end": 4.65,
+        "text": "“Justifications.”",
+        "echo": true
+       },
+       {
+        "t": 4.7,
+        "end": 5.9,
+        "text": "“Reasons.”",
+        "echo": true
+       },
+       {
+        "t": 6,
+        "end": 6.88,
+        "text": "“For taking you.”",
+        "echo": true
+       },
+       {
+        "t": 6.93,
+        "end": 8.78,
+        "text": "Gran’s words. She’s gone."
+       },
+       {
+        "t": 9.77,
+        "end": 11.56,
+        "text": "That’s not a nice stare."
+       }
+      ],
+      "tone": {
+       "gain": 1
+      }
+     }
+    ],
+    "fadeIn": 0,
+    "fadeOut": 2500,
+    "note": "RE-RENDERED (7 Dec 2026) from Crash_Sequence.aep: 02B_02_Stopped_At_The_Gate_main; the old voice (if any) is in voiceUnbaked."
+   }
+  },
+  {
+   "frame": [
+    6127.5,
+    0,
+    1819,
+    1024
+   ],
+   "name": "Homestead: the arrival",
+   "rest": true,
+   "voice": {
+    "parts": [
+     {
+      "audio": "audio/Scenes/02B_Homestead_Sorrow/02B_02_The_Arrival/02B_02_The_Arrival_main.mp3",
+      "gap": 0,
+      "lines": [
+       {
+        "t": 0.47,
+        "end": 1.65,
+        "text": "“Are you listening?”",
+        "echo": true
+       },
+       {
+        "t": 1.7,
+        "end": 2.75,
+        "text": "She’s still talking to me."
+       },
+       {
+        "t": 2.8,
+        "end": 4.18,
+        "text": "Why you talking to me?"
+       },
+       {
+        "t": 4.23,
+        "end": 6.75,
+        "text": "“I know this is a hard time for you, but we really need to talk.”",
+        "echo": true
+       },
+       {
+        "t": 6.8,
+        "end": 7.98,
+        "text": "As if she belongs here."
+       },
+       {
+        "t": 8.03,
+        "end": 9.22,
+        "text": "She doesn’t."
+       },
+       {
+        "t": 9.27,
+        "end": 10.62,
+        "text": "“Ethel, please stop walking.”",
+        "echo": true
+       },
+       {
+        "t": 10.67,
+        "end": 12.16,
+        "text": "Stop talking to me."
+       }
+      ],
+      "tone": {
+       "gain": 1
+      }
+     }
+    ],
+    "fadeIn": 0,
+    "fadeOut": 2500,
+    "note": "RE-RENDERED (8 Dec 2026, evening) from Crash_Sequence.aep: 02B_02_The_Arrival_main; the old voice (if any) is in voiceUnbaked."
+   },
+   "sound": {
+    "after": "audio/Scenes/02B_Homestead_Sorrow/02B_02_The_Arrival/02B_02_The_Arrival_loop.mp3",
+    "startBeforeEnd": 0,
+    "fadeIn": 0.05,
+    "overlap": 0.1,
+    "volume": 1,
+    "dropOld": 1.5,
+    "lines": [],
+    "note": "RE-RENDERED (8 Dec 2026, evening) from Crash_Sequence.aep: 02B_02_The_Arrival_loop, carrying straight on from the end of main, with its own captions each time round; loops until the swipe.",
+    "join": {
+     "main": "02B_02_The_Arrival/02B_02_The_Arrival_main.mp3",
+     "at": 13.025813,
+     "from": 0.025812,
+     "to": 30.025813
+    }
+   },
+   "voiceUnbaked": {
+    "parts": [
+     {
+      "audio": "audio/Scenes/02B_Homestead_Sorrow/02B_02_The_Arrival/02B_02_The_Arrival_main.mp3",
+      "gap": 0,
+      "lines": [
+       {
+        "t": 0.47,
+        "end": 1.65,
+        "text": "“Ethel. Are you listening?”",
+        "echo": true
+       },
+       {
+        "t": 1.7,
+        "end": 2.75,
+        "text": "She’s still talking to me."
+       },
+       {
+        "t": 2.8,
+        "end": 4.18,
+        "text": "Why you talking to me?"
+       },
+       {
+        "t": 4.23,
+        "end": 6.75,
+        "text": "“I know this is a hard time for you, but we really need to talk.”",
+        "echo": true
+       },
+       {
+        "t": 6.8,
+        "end": 7.98,
+        "text": "As if she belongs here."
+       },
+       {
+        "t": 8.03,
+        "end": 9.22,
+        "text": "She doesn’t."
+       },
+       {
+        "t": 9.27,
+        "end": 10.62,
+        "text": "“Ethel, please stop walking.”",
+        "echo": true
+       },
+       {
+        "t": 10.67,
+        "end": 12.16,
+        "text": "Stop talking to me."
+       }
+      ],
+      "tone": {
+       "gain": 1
+      }
+     }
+    ],
+    "fadeIn": 0,
+    "fadeOut": 2500,
+    "note": "RE-RENDERED (7 Dec 2026) from Crash_Sequence.aep: 02B_02_The_Arrival_main; the old voice (if any) is in voiceUnbaked."
+   }
+  },
+  {
+   "frame": [
+    8924.5,
+    0,
+    1819,
+    1024
+   ],
+   "name": "Homestead: the lead",
+   "rest": true,
+   "voice": {
+    "parts": [
+     {
+      "audio": "audio/Scenes/02B_Homestead_Sorrow/02B_03_The_Lead/02B_03_The_Lead_main.mp3",
+      "gap": 0,
+      "lines": [],
+      "tone": {
+       "gain": 1
+      }
+     }
+    ],
+    "fadeIn": 0,
+    "fadeOut": 2500,
+    "note": "RE-RENDERED (8 Dec 2026, evening) from Crash_Sequence.aep: 02B_03_The_Lead_main; the old voice (if any) is in voiceUnbaked."
+   },
+   "sound": {
+    "after": "audio/Scenes/02B_Homestead_Sorrow/02B_03_The_Lead/02B_03_The_Lead_loop.mp3",
+    "startBeforeEnd": 0,
+    "fadeIn": 0.05,
+    "overlap": 0.1,
+    "volume": 1,
+    "dropOld": 1.5,
+    "lines": [],
+    "note": "RE-RENDERED (8 Dec 2026, evening) from Crash_Sequence.aep: 02B_03_The_Lead_loop, carrying straight on from the end of main, with its own captions each time round; loops until the swipe.",
+    "join": {
+     "main": "02B_03_The_Lead/02B_03_The_Lead_main.mp3",
+     "at": 15.025813,
+     "from": 0.025812,
+     "to": 30.025813
+    }
+   },
+   "voiceUnbaked": {
+    "parts": [
+     {
+      "audio": "audio/Scenes/02B_Homestead_Sorrow/02B_03_The_Lead/02B_03_The_Lead_main.mp3",
+      "gap": 0,
+      "lines": [],
+      "tone": {
+       "gain": 1
+      }
+     }
+    ],
+    "fadeIn": 0,
+    "fadeOut": 2500,
+    "note": "RE-RENDERED (7 Dec 2026) from Crash_Sequence.aep: 02B_03_The_Lead_main; the old voice (if any) is in voiceUnbaked."
+   }
+  },
+  {
+   "frame": [
+    11388.5,
+    0,
+    1819,
+    1024
+   ],
+   "name": "Homestead: in the hall",
+   "rest": true,
+   "voice": {
+    "parts": [
+     {
+      "audio": "audio/Scenes/02B_Homestead_Sorrow/02B_04_In_The_Hall/02B_04_In_The_Hall_main.mp3",
+      "gap": 0,
+      "lines": [],
+      "tone": {
+       "gain": 1
+      }
+     }
+    ],
+    "fadeIn": 0,
+    "fadeOut": 2500,
+    "note": "RE-RENDERED (8 Dec 2026, evening) from Crash_Sequence.aep: 02B_04_In_The_Hall_main; the old voice (if any) is in voiceUnbaked."
+   },
+   "sound": {
+    "after": "audio/Scenes/02B_Homestead_Sorrow/02B_04_In_The_Hall/02B_04_In_The_Hall_loop.mp3",
+    "startBeforeEnd": 0,
+    "fadeIn": 0.05,
+    "overlap": 0.1,
+    "volume": 1,
+    "dropOld": 1.5,
+    "lines": [
+     {
+      "t": 0.67,
+      "end": 2.95,
+      "text": "“If I am dead, get to this location.”",
+      "echo": true
+     },
+     {
+      "t": 3,
+      "end": 5.39,
+      "text": "“Enter. Open it. Ring the number.”",
+      "echo": true
+     },
+     {
+      "t": 8.6,
+      "end": 11.05,
+      "text": "“They will try to get inside your head.”",
+      "echo": true
+     },
+     {
+      "t": 11.1,
+      "end": 12.47,
+      "text": "“Don’t let them.”",
+      "echo": true
+     }
+    ],
+    "note": "RE-RENDERED (8 Dec 2026, evening) from Crash_Sequence.aep: 02B_04_In_The_Hall_loop, carrying straight on from the end of main, with its own captions each time round; loops until the swipe.",
+    "join": {
+     "main": "02B_04_In_The_Hall/02B_04_In_The_Hall_main.mp3",
+     "at": 20.025813,
+     "from": 0.025812,
+     "to": 30.025813
+    }
+   },
+   "voiceUnbaked": {
+    "parts": [
+     {
+      "audio": "audio/Scenes/02B_Homestead_Sorrow/02B_04_In_The_Hall/02B_04_In_The_Hall_main.mp3",
+      "gap": 0,
+      "lines": [],
+      "tone": {
+       "gain": 1
+      }
+     }
+    ],
+    "fadeIn": 0,
+    "fadeOut": 2500,
+    "note": "RE-RENDERED (7 Dec 2026) from Crash_Sequence.aep: 02B_04_In_The_Hall_main; the old voice (if any) is in voiceUnbaked."
+   }
+  },
+  {
+   "frame": [
+    13386,
+    0,
+    1819,
     1024
    ],
    "name": "Homestead: sorrow",
+   "rest": true,
    "voice": {
+    "parts": [
+     {
+      "audio": "audio/Scenes/02B_Homestead_Sorrow/02B_05_Sorrow/02B_05_Sorrow_main.mp3",
+      "gap": 0,
+      "lines": [
+       {
+        "t": 0,
+        "end": 1.25,
+        "text": "She’s watching."
+       },
+       {
+        "t": 2.1,
+        "end": 3.3,
+        "text": "Behind me."
+       },
+       {
+        "t": 4.1,
+        "end": 6.25,
+        "text": "She can’t sit there all night."
+       },
+       {
+        "t": 6.3,
+        "end": 7.5,
+        "text": "Maybe she can."
+       },
+       {
+        "t": 8.03,
+        "end": 9.42,
+        "text": "The bank opens at nine."
+       },
+       {
+        "t": 9.47,
+        "end": 10.92,
+        "text": "I need to leave by 4 am."
+       },
+       {
+        "t": 10.97,
+        "end": 12.35,
+        "text": "Maybe they want me to leave."
+       },
+       {
+        "t": 12.4,
+        "end": 13.48,
+        "text": "They haven’t touched my bike."
+       },
+       {
+        "t": 13.53,
+        "end": 14.48,
+        "text": "Must be tracked."
+       },
+       {
+        "t": 14.53,
+        "end": 15.45,
+        "text": "I’ll pick a moment."
+       },
+       {
+        "t": 15.5,
+        "end": 17.45,
+        "text": "I need things to be on my terms."
+       },
+       {
+        "t": 17.5,
+        "end": 18.95,
+        "text": "I need to get to that deposit box."
+       }
+      ],
+      "tone": {
+       "gain": 1
+      }
+     }
+    ],
+    "fadeIn": 0,
+    "fadeOut": 2500,
+    "note": "UPDATED (8 Dec 2026, late) from Crash_Sequence.aep: main re-rendered. Voice: 02B_05_Sorrow_main; the old voice (if any) is in voiceUnbaked."
+   },
+   "look": {
+    "warm": 0.3
+   },
+   "voiceUnbaked": {
     "parts": [
      {
       "audio": "audio/SoundFX/Narration/Ethel/Crash_To_Bank/And_A_Social_Worker_Behaving_Like_A_Cop.mp3",
@@ -132,61 +1032,103 @@
     "fadeIn": 150,
     "fadeOut": 2500
    },
-   "look": {
-    "warm": 0.3
+   "sound": {
+    "after": "audio/Scenes/02B_Homestead_Sorrow/02B_05_Sorrow/02B_05_Sorrow_loop.mp3",
+    "startBeforeEnd": 0,
+    "fadeIn": 0.05,
+    "overlap": 0.1,
+    "volume": 1,
+    "dropOld": 1.5,
+    "lines": [],
+    "note": "UPDATED (8 Dec 2026, late) from Crash_Sequence.aep: main re-rendered. Sound: 02B_05_Sorrow_loop, carrying straight on from the end of main, with its own captions each time round; loops until the swipe.",
+    "join": {
+     "main": "02B_05_Sorrow/02B_05_Sorrow_main.mp3",
+     "at": 19.025813,
+     "from": 0.025812,
+     "to": 30.025813
+    }
    }
   },
   {
    "frame": [
-    450.8,
-    56.6,
-    1214.2,
-    910.9
+    15575.5,
+    0,
+    1819,
+    1024
    ],
-   "name": "Homestead: closer",
-   "voice": {
+   "name": "Homestead: Gran's books",
+   "rest": true,
+   "voiceUnbaked": {
     "parts": [
      {
-      "audio": "audio/SoundFX/Narration/Ethel/Crash_To_Bank/I_Have_To_Find_It.mp3",
+      "audio": "audio/SoundFX/Narration/Ethel/Crash_To_Bank/Grans_Deposit_Box_Key.mp3",
       "gap": 0.6,
       "lines": [
        {
-        "t": 0.15,
-        "end": 1.24,
-        "text": "I have to find it."
+        "t": 0.13,
+        "end": 2.06,
+        "text": "Gran's deposit box key."
        }
       ]
      },
      {
-      "audio": "audio/SoundFX/Narration/Ethel/Crash_To_Bank/Grans_Key.mp3",
-      "gap": 0.45,
+      "audio": "audio/SoundFX/Scenes/S07/S07_Gran_If_I_Die_You_Need_To_Open_It.mp3",
+      "gap": 0.7,
+      "echo": true,
       "lines": [
        {
-        "t": 0.13,
-        "end": 1.28,
-        "text": "Gran's key."
+        "t": 0.45,
+        "end": 2.2,
+        "text": "“If I die, you need to open it.”"
+       },
+       {
+        "t": 3.25,
+        "end": 5,
+        "text": "“You know I can’t tell you what’s in it.”"
+       },
+       {
+        "t": 5.7,
+        "end": 6.6,
+        "text": "“Not yet.”"
        }
-      ]
+      ],
+      "tone": {
+       "gain": 0.35,
+       "highpass": 250,
+       "lowpass": 2000,
+       "reverb": 0.6,
+       "room": 4.2,
+       "echo": {
+        "time": 0.45,
+        "feedback": 0.35,
+        "wet": 0.35
+       },
+       "drift": {
+        "from": -0.2,
+        "to": 0.2,
+        "sec": 7
+       }
+      }
      },
      {
-      "audio": "audio/SoundFX/Narration/Ethel/Crash_To_Bank/That_Social_Worker_Wont_Leave_Though.mp3",
+      "audio": "audio/SoundFX/Narration/Ethel/Crash_To_Bank/Shes_busy.mp3",
       "gap": 1,
       "lines": [
        {
-        "t": 0.07,
-        "end": 2.08,
-        "text": "That social worker won't leave, though."
+        "t": 0,
+        "end": 0.96,
+        "text": "She's busy."
        }
       ]
      },
      {
-      "audio": "audio/SoundFX/Narration/Ethel/Crash_To_Bank/Shes_No_Social_Worker.mp3",
-      "gap": 0.5,
+      "audio": "audio/SoundFX/Narration/Ethel/Crash_To_Bank/I_Need_To_Move.mp3",
+      "gap": 0.7,
       "lines": [
        {
         "t": 0.07,
-        "end": 1.76,
-        "text": "She's no social worker."
+        "end": 1.1,
+        "text": "I need to move."
        }
       ]
      }
@@ -194,8 +1136,326 @@
     "fadeIn": 150,
     "fadeOut": 2500
    },
-   "look": {
-    "warm": 0.35
+   "beatAside": {
+    "voice": {
+     "parts": [
+      {
+       "audio": "audio/Scenes/03_The_Chase_Sequence/08_Grans_Safe/08_Grans_Safe_main.mp3",
+       "gap": 0,
+       "lines": [
+        {
+         "t": 0.73,
+         "end": 2.66,
+         "text": "Gran's deposit box key."
+        },
+        {
+         "t": 3.2,
+         "end": 4.95,
+         "text": "“If I die, you need to open it.”",
+         "echo": true
+        },
+        {
+         "t": 5.97,
+         "end": 7.72,
+         "text": "“You know I can’t tell you what’s in it.”",
+         "echo": true
+        },
+        {
+         "t": 8.5,
+         "end": 9.4,
+         "text": "“Not yet.”",
+         "echo": true
+        },
+        {
+         "t": 9.9,
+         "end": 10.86,
+         "text": "She's busy."
+        },
+        {
+         "t": 11.27,
+         "end": 12.3,
+         "text": "I need to move."
+        }
+       ],
+       "tone": {
+        "gain": 1
+       }
+      }
+     ],
+     "fadeIn": 0,
+     "fadeOut": 2500,
+     "note": "BAKED (28 Nov 2026): 08_Grans_Safe_main, soundscape v1 from After Effects (ElevenLabs library, her lines); the old parts are in voiceUnbaked."
+    },
+    "sound": {
+     "after": "audio/Scenes/03_The_Chase_Sequence/08_Grans_Safe/08_Grans_Safe_loop.mp3",
+     "startBeforeEnd": 0,
+     "fadeIn": 0.05,
+     "overlap": 0.1,
+     "volume": 1,
+     "dropOld": 1.5,
+     "lines": [],
+     "note": "BAKED (28 Nov 2026): 08_Grans_Safe_loop, soundscape v1 (30 s), carrying straight on from the end of main; loops until the swipe.",
+     "join": {
+      "main": "08_Grans_Safe/08_Grans_Safe_main.mp3",
+      "at": 17.759146,
+      "from": 0.025812,
+      "to": 30.025813
+     }
+    }
+   },
+   "beatsAside": {
+    "beat": {
+     "main": "audio/Scenes/03_The_Chase_Sequence/08_Grans_Safe/08_Grans_Safe_main.mp3",
+     "loop": "audio/Scenes/03_The_Chase_Sequence/08_Grans_Safe/08_Grans_Safe_loop.mp3",
+     "swipe": "audio/Scenes/03_The_Chase_Sequence/08_Grans_Safe/08_Grans_Safe_swipe.mp3",
+     "mainDur": 20.16,
+     "loopDur": 26.88,
+     "swipeDur": 0.84,
+     "beats": 32,
+     "lines": [
+      {
+       "t": 0.65,
+       "end": 2.6367,
+       "text": "Gran's deposit box key."
+      },
+      {
+       "t": 3.1,
+       "end": 9.57,
+       "text": "If I die, you need to open it. You know I can't tell you what's in it. Not yet.",
+       "echo": true
+      },
+      {
+       "t": 11.8,
+       "end": 12.8267,
+       "text": "She's busy."
+      },
+      {
+       "t": 13.6,
+       "end": 14.9233,
+       "text": "I need to move."
+      }
+     ],
+     "note": "08_Grans_Safe: chase v3 (29 Nov 2026, Claude with Astra): the Suno template's stems re-sequenced on its 0.84 s beat, her lines, the author's recordings (chase_v3.jsx). Beat chain: engine/beat.js."
+    },
+    "beatB": {
+     "main": "audio/Scenes/03_The_Chase_Sequence/08_Grans_Safe/B/08_Grans_Safe_main.mp3",
+     "loop": "audio/Scenes/03_The_Chase_Sequence/08_Grans_Safe/B/08_Grans_Safe_loop.mp3",
+     "swipe": "audio/Scenes/03_The_Chase_Sequence/08_Grans_Safe/B/08_Grans_Safe_swipe.mp3",
+     "mainDur": 17.7333,
+     "loopDur": 30,
+     "swipeDur": 1,
+     "beats": 36,
+     "pad": 0,
+     "lines": [
+      {
+       "t": 0.8,
+       "end": 3.1847,
+       "text": "Gran’s deposit box key."
+      },
+      {
+       "t": 3.1,
+       "end": 9.94,
+       "text": "If I die, you need to open it. You know I can't tell you what's in it. Not yet."
+      },
+      {
+       "t": 13.8,
+       "end": 15.3233,
+       "text": "I need to move."
+      }
+     ],
+     "note": "08_Grans_Safe: chase B, Astra's v3 (29 Nov 2026, offline mix from Assorted/Chase_Rebuild_v3). Heard only with ?chase=b."
+    },
+    "beatC": {
+     "main": "audio/Scenes/03_The_Chase_Sequence/08_Grans_Safe/C/08_Grans_Safe_main.mp3",
+     "loop": "audio/Scenes/03_The_Chase_Sequence/08_Grans_Safe/C/08_Grans_Safe_loop.mp3",
+     "swipe": "audio/Scenes/03_The_Chase_Sequence/08_Grans_Safe/C/08_Grans_Safe_swipe.mp3",
+     "mainDur": 17.7333,
+     "loopDur": 30,
+     "swipeDur": 1,
+     "beats": 36,
+     "phase": 0,
+     "lines": [
+      {
+       "t": 0.8,
+       "end": 3.1847,
+       "text": "Gran’s deposit box key."
+      },
+      {
+       "t": 3.1,
+       "end": 9.94,
+       "text": "If I die, you need to open it. You know I can't tell you what's in it. Not yet."
+      },
+      {
+       "t": 13.8,
+       "end": 15.3233,
+       "text": "I need to move."
+      }
+     ],
+     "note": "08_Grans_Safe: chase C (29 Nov 2026): Astra's B with the template's pulse under it (chase_c.jsx). Heard with ?chase=c."
+    },
+    "beatD": {
+     "main": "audio/Scenes/03_The_Chase_Sequence/08_Grans_Safe/D/08_Grans_Safe_main.mp3",
+     "loop": "audio/Scenes/03_The_Chase_Sequence/08_Grans_Safe/D/08_Grans_Safe_loop.mp3",
+     "swipe": "audio/Scenes/03_The_Chase_Sequence/08_Grans_Safe/C/08_Grans_Safe_swipe.mp3",
+     "mainDur": 17.7333,
+     "loopDur": 30,
+     "swipeDur": 1,
+     "beats": 36,
+     "phase": 0,
+     "lines": [],
+     "note": "08_Grans_Safe: chase D (29 Nov 2026): the live C comps with Ethel's voice off (author's test). Heard with ?chase=d."
+    },
+    "note": "Put aside (7 Dec 2026): the old 08_Grans_Safe chase beats. Gran's books now plays 02B_06_Grans_Books (main, loop)."
+   },
+   "voice": {
+    "parts": [
+     {
+      "audio": "audio/Scenes/02B_Homestead_Sorrow/02B_06_Grans_Books/02B_06_Grans_Books_main.mp3",
+      "gap": 0,
+      "lines": [],
+      "tone": {
+       "gain": 1
+      }
+     }
+    ],
+    "fadeIn": 0,
+    "fadeOut": 2500,
+    "note": "RE-RENDERED (8 Dec 2026, evening) from Crash_Sequence.aep: 02B_06_Grans_Books_main; the old voice (if any) is in voiceUnbaked."
+   },
+   "sound": {
+    "after": "audio/Scenes/02B_Homestead_Sorrow/02B_06_Grans_Books/02B_06_Grans_Books_loop.mp3",
+    "startBeforeEnd": 0,
+    "fadeIn": 0.05,
+    "overlap": 0.1,
+    "volume": 1,
+    "dropOld": 1.5,
+    "lines": [],
+    "note": "RE-RENDERED (8 Dec 2026, evening) from Crash_Sequence.aep: 02B_06_Grans_Books_loop, carrying straight on from the end of main, with its own captions each time round; loops until the swipe.",
+    "join": {
+     "main": "02B_06_Grans_Books/02B_06_Grans_Books_main.mp3",
+     "at": 18.025813,
+     "from": 0.025812,
+     "to": 30.025813
+    }
+   }
+  },
+  {
+   "frame": [
+    18156,
+    0,
+    1819,
+    1024
+   ],
+   "name": "Homestead: Ethel's run",
+   "rest": true,
+   "voice": {
+    "parts": [
+     {
+      "audio": "audio/Scenes/02B_Homestead_Sorrow/02B_07_Ethels_Run/02B_07_Ethels_Run_main.mp3",
+      "gap": 0,
+      "lines": [
+       {
+        "t": 0.3,
+        "end": 2.68,
+        "text": "“If something happens to me, you need to get there.”",
+        "echo": true
+       },
+       {
+        "t": 2.73,
+        "end": 3.98,
+        "text": "“Open the box.”",
+        "echo": true
+       },
+       {
+        "t": 4.2,
+        "end": 5.15,
+        "text": "“Pick up the phone.”",
+        "echo": true
+       },
+       {
+        "t": 5.2,
+        "end": 6.87,
+        "text": "“And call the number.”",
+        "echo": true
+       }
+      ],
+      "tone": {
+       "gain": 1
+      }
+     }
+    ],
+    "fadeIn": 0,
+    "fadeOut": 2500,
+    "note": "UPDATED (8 Dec 2026, late) from Crash_Sequence.aep: captions from the tabs. Voice: 02B_07_Ethels_Run_main; the old voice (if any) is in voiceUnbaked."
+   },
+   "sound": {
+    "after": "audio/Scenes/02B_Homestead_Sorrow/02B_07_Ethels_Run/02B_07_Ethels_Run_loop.mp3",
+    "startBeforeEnd": 0,
+    "fadeIn": 0.05,
+    "overlap": 0.1,
+    "volume": 1,
+    "dropOld": 1.5,
+    "lines": [
+     {
+      "t": 0.87,
+      "end": 3.25,
+      "text": "“You cannot say the location out loud.”",
+      "echo": true
+     },
+     {
+      "t": 3.3,
+      "end": 4.79,
+      "text": "“Even to yourself.”",
+      "echo": true
+     },
+     {
+      "t": 4.87,
+      "end": 9.37,
+      "text": "“You cannot ride near it, walk past it or look at it on any mapping system.”",
+      "echo": true
+     },
+     {
+      "t": 9.7,
+      "end": 11.79,
+      "text": "“It stays in your head only.”",
+      "echo": true
+     },
+     {
+      "t": 12.13,
+      "end": 14.76,
+      "text": "“This is the only time I’ll tell you.”",
+      "echo": true
+     }
+    ],
+    "note": "UPDATED (8 Dec 2026, late) from Crash_Sequence.aep: captions from the tabs. Sound: 02B_07_Ethels_Run_loop, carrying straight on from the end of main, with its own captions each time round; loops until the swipe.",
+    "join": {
+     "main": "02B_07_Ethels_Run/02B_07_Ethels_Run_main.mp3",
+     "at": 9.025813,
+     "from": 0.025812,
+     "to": 30.025813
+    }
+   },
+   "voiceUnbaked": {
+    "parts": [
+     {
+      "audio": "audio/Scenes/02B_Homestead_Sorrow/02B_07_Ethels_Run/02B_07_Ethels_Run_main.mp3",
+      "gap": 0,
+      "lines": [
+       {
+        "t": 0.3,
+        "end": 2.81,
+        "text": "“If I’m dead, get to this location—”",
+        "echo": true
+       }
+      ],
+      "tone": {
+       "gain": 1
+      }
+     }
+    ],
+    "fadeIn": 0,
+    "fadeOut": 2500,
+    "note": "RE-RENDERED (7 Dec 2026) from Crash_Sequence.aep: 02B_07_Ethels_Run_main; the old voice (if any) is in voiceUnbaked."
    }
   }
  ],
@@ -217,7 +1477,7 @@
    "style": "push"
   },
   "right": {
-   "to": "2019-03-02_the-deposit-box",
+   "to": "2019-03-02_the-chase",
    "style": "push"
   }
  },
@@ -240,7 +1500,7 @@
    {
     "name": "swipe: the movement A (on through the homestead)",
     "stops": [
-     0
+     5
     ],
     "leave": true,
     "file": "SoundFX/Swipes/Swipe_Move_A.mp3",
@@ -248,50 +1508,112 @@
     "duck": false
    },
    {
-    "name": "swipe: the movement B (on to the garage)",
+    "name": "swipe: 05_At_The_Wreck_swipe (leaving the gate)",
+    "stops": [
+     0
+    ],
+    "leave": true,
+    "file": "Scenes/02_The_Crash_Sequence/05_At_The_Wreck/05_At_The_Wreck_swipe.mp3",
+    "gain": 1,
+    "duck": false,
+    "added": "r9",
+    "note": "Added 8 Dec 2026: the author asked for 05_At_The_Wreck_swipe on every swipe in 005-014 with no swipe audio. As the wreck's own cue: either way, gain 1."
+   },
+   {
+    "name": "swipe: 05_At_The_Wreck_swipe (leaving stopped at the gate)",
     "stops": [
      1
     ],
     "leave": true,
-    "file": "SoundFX/Swipes/Swipe_Move_B.mp3",
-    "gain": 2.5,
-    "duck": false
-   },
-   {
-    "name": "6 the homestead: the house (first picture)",
-    "stops": [
-     0,
-     0
-    ],
-    "file": "SoundFX/Scenes/S06/S06_Homestead_Ambience.mp3",
-    "gain": 1.05,
-    "loop": true,
-    "x": 2,
-    "fadeIn": 5,
-    "fadeOut": 3,
-    "duck": false
-   },
-   {
-    "name": "6 the homestead: the desert under it (first picture)",
-    "stops": [
-     0,
-     0
-    ],
-    "file": "SoundFX/Land/Land_Ground_B.mp3",
-    "gain": 0.17200000000000001,
-    "loop": true,
-    "x": 2,
-    "fadeIn": 5,
-    "fadeOut": 3,
+    "file": "Scenes/02_The_Crash_Sequence/05_At_The_Wreck/05_At_The_Wreck_swipe.mp3",
+    "gain": 1,
     "duck": false,
-    "offset": 1.5,
-    "loopEnd": 26.5
+    "added": "r9",
+    "note": "Added 8 Dec 2026: the author asked for 05_At_The_Wreck_swipe on every swipe in 005-014 with no swipe audio. As the wreck's own cue: either way, gain 1."
    },
    {
-    "name": "6 the homestead: the house (closer)",
+    "name": "swipe: 05_At_The_Wreck_swipe (leaving the arrival)",
     "stops": [
-     1,
-     1
+     2
+    ],
+    "leave": true,
+    "file": "Scenes/02_The_Crash_Sequence/05_At_The_Wreck/05_At_The_Wreck_swipe.mp3",
+    "gain": 1,
+    "duck": false,
+    "added": "r9",
+    "note": "Added 8 Dec 2026: the author asked for 05_At_The_Wreck_swipe on every swipe in 005-014 with no swipe audio. As the wreck's own cue: either way, gain 1."
+   },
+   {
+    "name": "swipe: 05_At_The_Wreck_swipe (leaving the lead)",
+    "stops": [
+     3
+    ],
+    "leave": true,
+    "file": "Scenes/02_The_Crash_Sequence/05_At_The_Wreck/05_At_The_Wreck_swipe.mp3",
+    "gain": 1,
+    "duck": false,
+    "added": "r9",
+    "note": "Added 8 Dec 2026: the author asked for 05_At_The_Wreck_swipe on every swipe in 005-014 with no swipe audio. As the wreck's own cue: either way, gain 1."
+   },
+   {
+    "name": "swipe: 05_At_The_Wreck_swipe (leaving in the hall)",
+    "stops": [
+     4
+    ],
+    "leave": true,
+    "file": "Scenes/02_The_Crash_Sequence/05_At_The_Wreck/05_At_The_Wreck_swipe.mp3",
+    "gain": 1,
+    "duck": false,
+    "added": "r9",
+    "note": "Added 8 Dec 2026: the author asked for 05_At_The_Wreck_swipe on every swipe in 005-014 with no swipe audio. As the wreck's own cue: either way, gain 1."
+   },
+   {
+    "name": "swipe: 05_At_The_Wreck_swipe (leaving Gran's books)",
+    "stops": [
+     6
+    ],
+    "leave": true,
+    "file": "Scenes/02_The_Crash_Sequence/05_At_The_Wreck/05_At_The_Wreck_swipe.mp3",
+    "gain": 1,
+    "duck": false,
+    "added": "r9",
+    "note": "Added 8 Dec 2026: the author asked for 05_At_The_Wreck_swipe on every swipe in 005-014 with no swipe audio. As the wreck's own cue: either way, gain 1."
+   },
+   {
+    "name": "swipe: 05_At_The_Wreck_swipe (leaving Ethel's run)",
+    "stops": [
+     7
+    ],
+    "leave": true,
+    "file": "Scenes/02_The_Crash_Sequence/05_At_The_Wreck/05_At_The_Wreck_swipe.mp3",
+    "gain": 1,
+    "duck": false,
+    "added": "r9",
+    "note": "Added 8 Dec 2026: the author asked for 05_At_The_Wreck_swipe on every swipe in 005-014 with no swipe audio. As the wreck's own cue: either way, gain 1."
+   }
+  ]
+ },
+ "cuesBeatAside": [
+  {
+   "name": "swipe: the movement A (leaving the garage)",
+   "stops": [
+    6
+   ],
+   "leave": true,
+   "file": "Scenes/03_The_Chase_Sequence/08_Grans_Safe/08_Grans_Safe_swipe.mp3",
+   "gain": 1,
+   "duck": false,
+   "fileUnbaked": "SoundFX/Swipes/Swipe_Move_A.mp3",
+   "gainUnbaked": 2.2
+  }
+ ],
+ "cuesUnbaked": {
+  "list": [
+   {
+    "name": "the homestead (the house stops): the house",
+    "stops": [
+     2,
+     7
     ],
     "file": "SoundFX/Scenes/S06/S06_Homestead_Ambience.mp3",
     "gain": 0.875,
@@ -302,13 +1624,13 @@
     "duck": false
    },
    {
-    "name": "6 the homestead: the desert under it (closer)",
+    "name": "the homestead (the house stops): the desert",
     "stops": [
-     1,
-     1
+     2,
+     7
     ],
     "file": "SoundFX/Land/Land_Ground_B.mp3",
-    "gain": 0.43,
+    "gain": 0.559,
     "loop": true,
     "x": 2,
     "fadeIn": 3,
@@ -317,6 +1639,7 @@
     "offset": 1.5,
     "loopEnd": 26.5
    }
-  ]
+  ],
+  "note": "Put aside (7 Dec 2026): the background cues the homestead's mains and loops now carry themselves."
  }
 }

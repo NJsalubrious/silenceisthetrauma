@@ -1,0 +1,1253 @@
+{
+ "id": "the-chase-night-road",
+ "title": "The chase: the night road",
+ "date": "2019-03-02",
+ "order": 1,
+ "kind": "strip",
+ "height": 1024,
+ "source": "../WorkingFiles/Master_PNGS_PSDS/MASTERS/04_The_Chase_Night_Road/",
+ "note": "Strip 04 (27 Nov 2026): pictures from Master_PNGS_PSDS/MASTERS/04_The_Chase_Night_Road (1024 tall, painted seamless; every scene one whole 2300 slot, its picture measured and the buffer added; slots.md there). Layers: Background, Mid, Top, Over, each with its own _Depth. Each stop frames its scene's own picture. Replaces the old in-betweens of the deposit box (the garage .. Chased 02), whose lines and sounds moved here in order. Before: WorkingFiles/_backups/chase_export_2026-11-27. 27 Nov 2026 (author): the old lines and sounds are off every scene but Gran's safe, for new audio; they are kept in WorkingFiles/_audio/parked_from_web/chase_2026-11-27_old_audio.json. 27 Nov 2026 (author): every stop has \"rest\": one swipe, drag or flick never passes more than one scene (as the crash).",
+ "sections": [
+  {
+   "name": "She's ahead",
+   "width": 2541
+  },
+  {
+   "name": "Her face",
+   "width": 2300
+  },
+  {
+   "name": "The gun",
+   "width": 2300
+  },
+  {
+   "name": "Alongside",
+   "width": 2300
+  },
+  {
+   "name": "Back on the road",
+   "width": 2300
+  },
+  {
+   "name": "Highway pursuit",
+   "width": 2300
+  },
+  {
+   "name": "Through traffic",
+   "width": 2059
+  }
+ ],
+ "layers": [
+  {
+   "section": 0,
+   "role": "background",
+   "image": "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_02_Background.webp",
+   "depth": "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_02_Background_Depth.webp",
+   "plane": 0.16,
+   "rigid": false,
+   "travel": null,
+   "seamLock": 0
+  },
+  {
+   "section": 0,
+   "role": "mid",
+   "image": "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_02_Mid.webp",
+   "depth": "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_02_Mid_Depth.webp",
+   "plane": 0.64,
+   "rigid": true,
+   "travel": null
+  },
+  {
+   "section": 0,
+   "role": "top",
+   "image": "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_02_Top.webp",
+   "depth": "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_02_Top_Depth.webp",
+   "plane": 0.88,
+   "rigid": true,
+   "travel": null
+  },
+  {
+   "section": 1,
+   "role": "background",
+   "image": "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_03_Background.webp",
+   "depth": "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_03_Background_Depth.webp",
+   "plane": 0.16,
+   "rigid": false,
+   "travel": null,
+   "seamLock": 0
+  },
+  {
+   "section": 1,
+   "role": "mid",
+   "image": "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_03_Mid.webp",
+   "depth": "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_03_Mid_Depth.webp",
+   "plane": 0.64,
+   "rigid": true,
+   "travel": null
+  },
+  {
+   "section": 1,
+   "role": "top",
+   "image": "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_03_Top.webp",
+   "depth": "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_03_Top_Depth.webp",
+   "plane": 0.88,
+   "rigid": true,
+   "travel": null
+  },
+  {
+   "section": 2,
+   "role": "background",
+   "image": "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_04_Background.webp",
+   "depth": "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_04_Background_Depth.webp",
+   "plane": 0.16,
+   "rigid": false,
+   "travel": null,
+   "seamLock": 0
+  },
+  {
+   "section": 2,
+   "role": "mid",
+   "image": "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_04_Mid.webp",
+   "depth": "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_04_Mid_Depth.webp",
+   "plane": 0.64,
+   "rigid": true,
+   "travel": null
+  },
+  {
+   "section": 2,
+   "role": "top",
+   "image": "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_04_Top.webp",
+   "depth": "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_04_Top_Depth.webp",
+   "plane": 0.88,
+   "rigid": true,
+   "travel": null
+  },
+  {
+   "section": 3,
+   "role": "background",
+   "image": "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_05_Background.webp",
+   "depth": "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_05_Background_Depth.webp",
+   "plane": 0.16,
+   "rigid": false,
+   "travel": null,
+   "seamLock": 0
+  },
+  {
+   "section": 3,
+   "role": "mid",
+   "image": "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_05_Mid.webp",
+   "depth": "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_05_Mid_Depth.webp",
+   "plane": 0.64,
+   "rigid": true,
+   "travel": null
+  },
+  {
+   "section": 3,
+   "role": "top",
+   "image": "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_05_Top.webp",
+   "depth": "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_05_Top_Depth.webp",
+   "plane": 0.88,
+   "rigid": true,
+   "travel": null
+  },
+  {
+   "section": 4,
+   "role": "background",
+   "image": "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_06_Background.webp",
+   "depth": "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_06_Background_Depth.webp",
+   "plane": 0.16,
+   "rigid": false,
+   "travel": null,
+   "seamLock": 0
+  },
+  {
+   "section": 4,
+   "role": "mid",
+   "image": "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_06_Mid.webp",
+   "depth": "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_06_Mid_Depth.webp",
+   "plane": 0.64,
+   "rigid": true,
+   "travel": null
+  },
+  {
+   "section": 5,
+   "role": "background",
+   "image": "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_07_Background.webp",
+   "depth": "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_07_Background_Depth.webp",
+   "plane": 0.16,
+   "rigid": false,
+   "travel": null,
+   "seamLock": 0
+  },
+  {
+   "section": 5,
+   "role": "mid",
+   "image": "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_07_Mid.webp",
+   "depth": "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_07_Mid_Depth.webp",
+   "plane": 0.64,
+   "rigid": true,
+   "travel": null
+  },
+  {
+   "section": 5,
+   "role": "top",
+   "image": "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_07_Top.webp",
+   "depth": "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_07_Top_Depth.webp",
+   "plane": 0.88,
+   "rigid": true,
+   "travel": null
+  },
+  {
+   "section": 6,
+   "role": "background",
+   "image": "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_08_Background.webp",
+   "depth": "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_08_Background_Depth.webp",
+   "plane": 0.16,
+   "rigid": false,
+   "travel": null,
+   "seamLock": 0
+  },
+  {
+   "section": 6,
+   "role": "mid",
+   "image": "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_08_Mid.webp",
+   "depth": "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_08_Mid_Depth.webp",
+   "plane": 0.64,
+   "rigid": true,
+   "travel": null
+  },
+  {
+   "section": 6,
+   "role": "top",
+   "image": "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_08_Top.webp",
+   "depth": "MASTERS/04_The_Chase_Night_Road/04_The_Chase_Night_Road_08_Top_Depth.webp",
+   "plane": 0.88,
+   "rigid": true,
+   "travel": null
+  }
+ ],
+ "stops": [
+  {
+   "frame": [
+    481,
+    0,
+    1819,
+    1024
+   ],
+   "name": "She's ahead",
+   "rest": true,
+   "beatAside": {
+    "voice": {
+     "parts": [
+      {
+       "audio": "audio/Scenes/04_The_Chase_Night_Road/15_Shes_Ahead/15_Shes_Ahead_main.mp3",
+       "gap": 0,
+       "lines": [],
+       "tone": {
+        "gain": 1
+       }
+      }
+     ],
+     "fadeIn": 0,
+     "fadeOut": 2500,
+     "note": "BAKED (28 Nov 2026): 15_Shes_Ahead_main, soundscape v1 from After Effects (ElevenLabs library)."
+    },
+    "sound": {
+     "after": "audio/Scenes/04_The_Chase_Night_Road/15_Shes_Ahead/15_Shes_Ahead_loop.mp3",
+     "startBeforeEnd": 0,
+     "fadeIn": 0.05,
+     "overlap": 0.1,
+     "volume": 1,
+     "dropOld": 1.5,
+     "lines": [],
+     "note": "BAKED (28 Nov 2026): 15_Shes_Ahead_loop, soundscape v1 (30 s), carrying straight on from the end of main; loops until the swipe.",
+     "join": {
+      "main": "15_Shes_Ahead/15_Shes_Ahead_main.mp3",
+      "at": 20.025813,
+      "from": 0.025812,
+      "to": 30.025813
+     }
+    }
+   },
+   "beat": {
+    "main": "audio/Scenes/04_The_Chase_Night_Road/15_Shes_Ahead/liveUpdate/15_Shes_Ahead_main.mp3",
+    "loop": "audio/Scenes/04_The_Chase_Night_Road/15_Shes_Ahead/liveUpdate/15_Shes_Ahead_loop.mp3",
+    "swipe": "audio/Scenes/04_The_Chase_Night_Road/15_Shes_Ahead/C/15_Shes_Ahead_swipe.mp3",
+    "mainDur": 20,
+    "loopDur": 30,
+    "swipeDur": 1,
+    "beats": 36,
+    "phase": 0.2,
+    "lines": [],
+    "note": "15_Shes_Ahead: RE-RENDERED (7 Dec 2026) from Crash_Sequence.aep: 15_Shes_Ahead_main_liveUpdate / 15_Shes_Ahead_loop_liveUpdate (the fully live comps), voices off (the author, 7 Dec: the ride with its soundscape only). Swipe: C's. The beat that played before is beatV3."
+   },
+   "beatB": {
+    "main": "audio/Scenes/04_The_Chase_Night_Road/15_Shes_Ahead/B/15_Shes_Ahead_main.mp3",
+    "loop": "audio/Scenes/04_The_Chase_Night_Road/15_Shes_Ahead/B/15_Shes_Ahead_loop.mp3",
+    "swipe": "audio/Scenes/04_The_Chase_Night_Road/15_Shes_Ahead/B/15_Shes_Ahead_swipe.mp3",
+    "mainDur": 20,
+    "loopDur": 30,
+    "swipeDur": 1,
+    "beats": 36,
+    "pad": 0,
+    "lines": [
+     {
+      "t": 3.2,
+      "end": 4.4508,
+      "text": "She’s ahead."
+     }
+    ],
+    "note": "15_Shes_Ahead: chase B, Astra's v3 (29 Nov 2026, offline mix from Assorted/Chase_Rebuild_v3). Heard only with ?chase=b."
+   },
+   "beatC": {
+    "main": "audio/Scenes/04_The_Chase_Night_Road/15_Shes_Ahead/C/15_Shes_Ahead_main.mp3",
+    "loop": "audio/Scenes/04_The_Chase_Night_Road/15_Shes_Ahead/C/15_Shes_Ahead_loop.mp3",
+    "swipe": "audio/Scenes/04_The_Chase_Night_Road/15_Shes_Ahead/C/15_Shes_Ahead_swipe.mp3",
+    "mainDur": 20,
+    "loopDur": 30,
+    "swipeDur": 1,
+    "beats": 36,
+    "phase": 0.2,
+    "lines": [
+     {
+      "t": 3.2,
+      "end": 4.4508,
+      "text": "She’s ahead."
+     }
+    ],
+    "note": "15_Shes_Ahead: chase C (29 Nov 2026): Astra's B with the template's pulse under it (chase_c.jsx). Heard with ?chase=c."
+   },
+   "beatD": {
+    "main": "audio/Scenes/04_The_Chase_Night_Road/15_Shes_Ahead/D/15_Shes_Ahead_main.mp3",
+    "loop": "audio/Scenes/04_The_Chase_Night_Road/15_Shes_Ahead/D/15_Shes_Ahead_loop.mp3",
+    "swipe": "audio/Scenes/04_The_Chase_Night_Road/15_Shes_Ahead/C/15_Shes_Ahead_swipe.mp3",
+    "mainDur": 20,
+    "loopDur": 30,
+    "swipeDur": 1,
+    "beats": 36,
+    "phase": 0.2,
+    "lines": [],
+    "note": "15_Shes_Ahead: chase D (29 Nov 2026): the live C comps with Ethel's voice off (author's test). Heard with ?chase=d."
+   },
+   "beatV3": {
+    "main": "audio/Scenes/04_The_Chase_Night_Road/15_Shes_Ahead/15_Shes_Ahead_main.mp3",
+    "loop": "audio/Scenes/04_The_Chase_Night_Road/15_Shes_Ahead/15_Shes_Ahead_loop.mp3",
+    "swipe": "audio/Scenes/04_The_Chase_Night_Road/15_Shes_Ahead/15_Shes_Ahead_swipe.mp3",
+    "mainDur": 20.16,
+    "loopDur": 26.88,
+    "swipeDur": 0.84,
+    "beats": 32,
+    "lines": [
+     {
+      "t": 3.2,
+      "end": 4.045,
+      "text": "She's there."
+     },
+     {
+      "t": 8.1,
+      "end": 9.4733,
+      "text": "Why is she just... there?"
+     },
+     {
+      "t": 12.6,
+      "end": 13.685,
+      "text": "I'm not stopping."
+     }
+    ],
+    "note": "15_Shes_Ahead: chase v3 (29 Nov 2026, Claude with Astra): the Suno template's stems re-sequenced on its 0.84 s beat, her lines, the author's recordings (chase_v3.jsx). Beat chain: engine/beat.js."
+   }
+  },
+  {
+   "frame": [
+    2781,
+    0,
+    1819,
+    1024
+   ],
+   "name": "Her face",
+   "rest": true,
+   "beatAside": {
+    "voice": {
+     "parts": [
+      {
+       "audio": "audio/Scenes/04_The_Chase_Night_Road/16_Her_Face/16_Her_Face_main.mp3",
+       "gap": 0,
+       "lines": [],
+       "tone": {
+        "gain": 1
+       }
+      }
+     ],
+     "fadeIn": 0,
+     "fadeOut": 2500,
+     "note": "BAKED (28 Nov 2026): 16_Her_Face_main, soundscape v1 from After Effects (ElevenLabs library)."
+    },
+    "sound": {
+     "after": "audio/Scenes/04_The_Chase_Night_Road/16_Her_Face/16_Her_Face_loop.mp3",
+     "startBeforeEnd": 0,
+     "fadeIn": 0.05,
+     "overlap": 0.1,
+     "volume": 1,
+     "dropOld": 1.5,
+     "lines": [],
+     "note": "BAKED (28 Nov 2026): 16_Her_Face_loop, soundscape v1 (30 s), carrying straight on from the end of main; loops until the swipe.",
+     "join": {
+      "main": "16_Her_Face/16_Her_Face_main.mp3",
+      "at": 20.425812,
+      "from": 0.025812,
+      "to": 30.025813
+     }
+    }
+   },
+   "beat": {
+    "main": "audio/Scenes/04_The_Chase_Night_Road/16_Her_Face/liveUpdate/16_Her_Face_main.mp3",
+    "loop": "audio/Scenes/04_The_Chase_Night_Road/16_Her_Face/liveUpdate/16_Her_Face_loop.mp3",
+    "swipe": "audio/Scenes/04_The_Chase_Night_Road/16_Her_Face/C/16_Her_Face_swipe.mp3",
+    "mainDur": 20.4,
+    "loopDur": 30,
+    "swipeDur": 1.4667,
+    "beats": 36,
+    "phase": 0.6667,
+    "lines": [],
+    "note": "16_Her_Face: RE-RENDERED (7 Dec 2026) from Crash_Sequence.aep: 16_Her_Face_main_liveUpdate / 16_Her_Face_loop_liveUpdate (the fully live comps), voices off (the author, 7 Dec: the ride with its soundscape only). Swipe: C's. The beat that played before is beatV3."
+   },
+   "beatB": {
+    "main": "audio/Scenes/04_The_Chase_Night_Road/16_Her_Face/B/16_Her_Face_main.mp3",
+    "loop": "audio/Scenes/04_The_Chase_Night_Road/16_Her_Face/B/16_Her_Face_loop.mp3",
+    "swipe": "audio/Scenes/04_The_Chase_Night_Road/16_Her_Face/B/16_Her_Face_swipe.mp3",
+    "mainDur": 20.4,
+    "loopDur": 30,
+    "swipeDur": 1.4667,
+    "beats": 36,
+    "pad": 0,
+    "lines": [
+     {
+      "t": 2.7,
+      "end": 4.6039,
+      "text": "Who the fuck is she?"
+     },
+     {
+      "t": 7.8,
+      "end": 9.3404,
+      "text": "My father’s."
+     }
+    ],
+    "note": "16_Her_Face: chase B, Astra's v3 (29 Nov 2026, offline mix from Assorted/Chase_Rebuild_v3). Heard only with ?chase=b."
+   },
+   "beatC": {
+    "main": "audio/Scenes/04_The_Chase_Night_Road/16_Her_Face/C/16_Her_Face_main.mp3",
+    "loop": "audio/Scenes/04_The_Chase_Night_Road/16_Her_Face/C/16_Her_Face_loop.mp3",
+    "swipe": "audio/Scenes/04_The_Chase_Night_Road/16_Her_Face/C/16_Her_Face_swipe.mp3",
+    "mainDur": 20.4,
+    "loopDur": 30,
+    "swipeDur": 1.4667,
+    "beats": 36,
+    "phase": 0.6667,
+    "lines": [
+     {
+      "t": 2.7,
+      "end": 4.6039,
+      "text": "Who the fuck is she?"
+     },
+     {
+      "t": 7.8,
+      "end": 9.3404,
+      "text": "My father’s."
+     }
+    ],
+    "note": "16_Her_Face: chase C (29 Nov 2026): Astra's B with the template's pulse under it (chase_c.jsx). Heard with ?chase=c."
+   },
+   "beatD": {
+    "main": "audio/Scenes/04_The_Chase_Night_Road/16_Her_Face/D/16_Her_Face_main.mp3",
+    "loop": "audio/Scenes/04_The_Chase_Night_Road/16_Her_Face/D/16_Her_Face_loop.mp3",
+    "swipe": "audio/Scenes/04_The_Chase_Night_Road/16_Her_Face/C/16_Her_Face_swipe.mp3",
+    "mainDur": 20.4,
+    "loopDur": 30,
+    "swipeDur": 1.4667,
+    "beats": 36,
+    "phase": 0.6667,
+    "lines": [],
+    "note": "16_Her_Face: chase D (29 Nov 2026): the live C comps with Ethel's voice off (author's test). Heard with ?chase=d."
+   },
+   "beatV3": {
+    "main": "audio/Scenes/04_The_Chase_Night_Road/16_Her_Face/16_Her_Face_main.mp3",
+    "loop": "audio/Scenes/04_The_Chase_Night_Road/16_Her_Face/16_Her_Face_loop.mp3",
+    "swipe": "audio/Scenes/04_The_Chase_Night_Road/16_Her_Face/16_Her_Face_swipe.mp3",
+    "mainDur": 20.16,
+    "loopDur": 26.88,
+    "swipeDur": 0.84,
+    "beats": 32,
+    "lines": [
+     {
+      "t": 5.1,
+      "end": 6.8283,
+      "text": "She wants me scared. I am."
+     }
+    ],
+    "note": "16_Her_Face: chase v3 (29 Nov 2026, Claude with Astra): the Suno template's stems re-sequenced on its 0.84 s beat, her lines, the author's recordings (chase_v3.jsx). Beat chain: engine/beat.js."
+   }
+  },
+  {
+   "frame": [
+    5081,
+    0,
+    1819,
+    1024
+   ],
+   "name": "The gun",
+   "rest": true,
+   "beatAside": {
+    "voice": {
+     "parts": [
+      {
+       "audio": "audio/Scenes/04_The_Chase_Night_Road/17_The_Gun/17_The_Gun_main.mp3",
+       "gap": 0,
+       "lines": [],
+       "tone": {
+        "gain": 1
+       }
+      }
+     ],
+     "fadeIn": 0,
+     "fadeOut": 2500,
+     "note": "BAKED (28 Nov 2026): 17_The_Gun_main, soundscape v1 from After Effects (ElevenLabs library)."
+    },
+    "sound": {
+     "after": "audio/Scenes/04_The_Chase_Night_Road/17_The_Gun/17_The_Gun_loop.mp3",
+     "startBeforeEnd": 0,
+     "fadeIn": 0.05,
+     "overlap": 0.1,
+     "volume": 1,
+     "dropOld": 1.5,
+     "lines": [],
+     "note": "BAKED (28 Nov 2026): 17_The_Gun_loop, soundscape v1 (30 s), carrying straight on from the end of main; loops until the swipe.",
+     "join": {
+      "main": "17_The_Gun/17_The_Gun_main.mp3",
+      "at": 20.425812,
+      "from": 0.025812,
+      "to": 30.025813
+     }
+    }
+   },
+   "beat": {
+    "main": "audio/Scenes/04_The_Chase_Night_Road/17_The_Gun/liveUpdate/17_The_Gun_main.mp3",
+    "loop": "audio/Scenes/04_The_Chase_Night_Road/17_The_Gun/liveUpdate/17_The_Gun_loop.mp3",
+    "swipe": "audio/Scenes/04_The_Chase_Night_Road/17_The_Gun/C/17_The_Gun_swipe.mp3",
+    "mainDur": 20.4,
+    "loopDur": 30,
+    "swipeDur": 1,
+    "beats": 36,
+    "phase": 0.2,
+    "lines": [],
+    "note": "17_The_Gun: RE-RENDERED (7 Dec 2026) from Crash_Sequence.aep: 17_The_Gun_main_liveUpdate / 17_The_Gun_loop_liveUpdate (the fully live comps), voices off (the author, 7 Dec: the ride with its soundscape only). Swipe: C's. The beat that played before is beatV3."
+   },
+   "beatB": {
+    "main": "audio/Scenes/04_The_Chase_Night_Road/17_The_Gun/B/17_The_Gun_main.mp3",
+    "loop": "audio/Scenes/04_The_Chase_Night_Road/17_The_Gun/B/17_The_Gun_loop.mp3",
+    "swipe": "audio/Scenes/04_The_Chase_Night_Road/17_The_Gun/B/17_The_Gun_swipe.mp3",
+    "mainDur": 20.4,
+    "loopDur": 30,
+    "swipeDur": 1,
+    "beats": 36,
+    "pad": 0,
+    "lines": [
+     {
+      "t": 2.1,
+      "end": 3.2463,
+      "text": "A gun."
+     },
+     {
+      "t": 11.1,
+      "end": 12.6427,
+      "text": "Left me a path."
+     }
+    ],
+    "note": "17_The_Gun: chase B, Astra's v3 (29 Nov 2026, offline mix from Assorted/Chase_Rebuild_v3). Heard only with ?chase=b."
+   },
+   "beatC": {
+    "main": "audio/Scenes/04_The_Chase_Night_Road/17_The_Gun/C/17_The_Gun_main.mp3",
+    "loop": "audio/Scenes/04_The_Chase_Night_Road/17_The_Gun/C/17_The_Gun_loop.mp3",
+    "swipe": "audio/Scenes/04_The_Chase_Night_Road/17_The_Gun/C/17_The_Gun_swipe.mp3",
+    "mainDur": 20.4,
+    "loopDur": 30,
+    "swipeDur": 1,
+    "beats": 36,
+    "phase": 0.2,
+    "lines": [
+     {
+      "t": 2.1,
+      "end": 3.2463,
+      "text": "A gun."
+     },
+     {
+      "t": 11.1,
+      "end": 12.6427,
+      "text": "Left me a path."
+     }
+    ],
+    "note": "17_The_Gun: chase C (29 Nov 2026): Astra's B with the template's pulse under it (chase_c.jsx). Heard with ?chase=c."
+   },
+   "beatD": {
+    "main": "audio/Scenes/04_The_Chase_Night_Road/17_The_Gun/D/17_The_Gun_main.mp3",
+    "loop": "audio/Scenes/04_The_Chase_Night_Road/17_The_Gun/D/17_The_Gun_loop.mp3",
+    "swipe": "audio/Scenes/04_The_Chase_Night_Road/17_The_Gun/C/17_The_Gun_swipe.mp3",
+    "mainDur": 20.4,
+    "loopDur": 30,
+    "swipeDur": 1,
+    "beats": 36,
+    "phase": 0.2,
+    "lines": [],
+    "note": "17_The_Gun: chase D (29 Nov 2026): the live C comps with Ethel's voice off (author's test). Heard with ?chase=d."
+   },
+   "beatV3": {
+    "main": "audio/Scenes/04_The_Chase_Night_Road/17_The_Gun/17_The_Gun_main.mp3",
+    "loop": "audio/Scenes/04_The_Chase_Night_Road/17_The_Gun/17_The_Gun_loop.mp3",
+    "swipe": "audio/Scenes/04_The_Chase_Night_Road/17_The_Gun/17_The_Gun_swipe.mp3",
+    "mainDur": 20.16,
+    "loopDur": 26.88,
+    "swipeDur": 0.84,
+    "beats": 32,
+    "lines": [
+     {
+      "t": 1.9,
+      "end": 2.645,
+      "text": "A gun."
+     },
+     {
+      "t": 7,
+      "end": 9.215,
+      "text": "She wants me to see it. That's all. I see it."
+     },
+     {
+      "t": 12,
+      "end": 13.1417,
+      "text": "Left me a path."
+     }
+    ],
+    "note": "17_The_Gun: chase v3 (29 Nov 2026, Claude with Astra): the Suno template's stems re-sequenced on its 0.84 s beat, her lines, the author's recordings (chase_v3.jsx). Beat chain: engine/beat.js."
+   }
+  },
+  {
+   "frame": [
+    7381,
+    0,
+    1819,
+    1024
+   ],
+   "name": "Alongside",
+   "rest": true,
+   "beatAside": {
+    "voice": {
+     "parts": [
+      {
+       "audio": "audio/Scenes/04_The_Chase_Night_Road/18_Alongside/18_Alongside_main.mp3",
+       "gap": 0,
+       "lines": [],
+       "tone": {
+        "gain": 1
+       }
+      }
+     ],
+     "fadeIn": 0,
+     "fadeOut": 2500,
+     "note": "BAKED (28 Nov 2026): 18_Alongside_main, soundscape v1 from After Effects (ElevenLabs library)."
+    },
+    "sound": {
+     "after": "audio/Scenes/04_The_Chase_Night_Road/18_Alongside/18_Alongside_loop.mp3",
+     "startBeforeEnd": 0,
+     "fadeIn": 0.05,
+     "overlap": 0.1,
+     "volume": 1,
+     "dropOld": 1.5,
+     "lines": [],
+     "note": "BAKED (28 Nov 2026): 18_Alongside_loop, soundscape v1 (30 s), carrying straight on from the end of main; loops until the swipe.",
+     "join": {
+      "main": "18_Alongside/18_Alongside_main.mp3",
+      "at": 20.025813,
+      "from": 0.025812,
+      "to": 30.025813
+     }
+    }
+   },
+   "beat": {
+    "main": "audio/Scenes/04_The_Chase_Night_Road/18_Alongside/liveUpdate/18_Alongside_main.mp3",
+    "loop": "audio/Scenes/04_The_Chase_Night_Road/18_Alongside/liveUpdate/18_Alongside_loop.mp3",
+    "swipe": "audio/Scenes/04_The_Chase_Night_Road/18_Alongside/C/18_Alongside_swipe.mp3",
+    "mainDur": 20,
+    "loopDur": 30,
+    "swipeDur": 1,
+    "beats": 36,
+    "phase": 0.6667,
+    "lines": [],
+    "note": "18_Alongside: RE-RENDERED (7 Dec 2026) from Crash_Sequence.aep: 18_Alongside_main_liveUpdate / 18_Alongside_loop_liveUpdate (the fully live comps), voices off (the author, 7 Dec: the ride with its soundscape only). Swipe: C's. The beat that played before is beatV3."
+   },
+   "beatB": {
+    "main": "audio/Scenes/04_The_Chase_Night_Road/18_Alongside/B/18_Alongside_main.mp3",
+    "loop": "audio/Scenes/04_The_Chase_Night_Road/18_Alongside/B/18_Alongside_loop.mp3",
+    "swipe": "audio/Scenes/04_The_Chase_Night_Road/18_Alongside/B/18_Alongside_swipe.mp3",
+    "mainDur": 20,
+    "loopDur": 30,
+    "swipeDur": 1,
+    "beats": 36,
+    "pad": 0,
+    "lines": [
+     {
+      "t": 5.2,
+      "end": 6.9733,
+      "text": "Just trying to fuck with me."
+     }
+    ],
+    "note": "18_Alongside: chase B, Astra's v3 (29 Nov 2026, offline mix from Assorted/Chase_Rebuild_v3). Heard only with ?chase=b."
+   },
+   "beatC": {
+    "main": "audio/Scenes/04_The_Chase_Night_Road/18_Alongside/C/18_Alongside_main.mp3",
+    "loop": "audio/Scenes/04_The_Chase_Night_Road/18_Alongside/C/18_Alongside_loop.mp3",
+    "swipe": "audio/Scenes/04_The_Chase_Night_Road/18_Alongside/C/18_Alongside_swipe.mp3",
+    "mainDur": 20,
+    "loopDur": 30,
+    "swipeDur": 1,
+    "beats": 36,
+    "phase": 0.6667,
+    "lines": [
+     {
+      "t": 5.2,
+      "end": 6.9733,
+      "text": "Just trying to fuck with me."
+     }
+    ],
+    "note": "18_Alongside: chase C (29 Nov 2026): Astra's B with the template's pulse under it (chase_c.jsx). Heard with ?chase=c."
+   },
+   "beatD": {
+    "main": "audio/Scenes/04_The_Chase_Night_Road/18_Alongside/D/18_Alongside_main.mp3",
+    "loop": "audio/Scenes/04_The_Chase_Night_Road/18_Alongside/D/18_Alongside_loop.mp3",
+    "swipe": "audio/Scenes/04_The_Chase_Night_Road/18_Alongside/C/18_Alongside_swipe.mp3",
+    "mainDur": 20,
+    "loopDur": 30,
+    "swipeDur": 1,
+    "beats": 36,
+    "phase": 0.6667,
+    "lines": [],
+    "note": "18_Alongside: chase D (29 Nov 2026): the live C comps with Ethel's voice off (author's test). Heard with ?chase=d."
+   },
+   "beatV3": {
+    "main": "audio/Scenes/04_The_Chase_Night_Road/18_Alongside/18_Alongside_main.mp3",
+    "loop": "audio/Scenes/04_The_Chase_Night_Road/18_Alongside/18_Alongside_loop.mp3",
+    "swipe": "audio/Scenes/04_The_Chase_Night_Road/18_Alongside/18_Alongside_swipe.mp3",
+    "mainDur": 20.16,
+    "loopDur": 26.88,
+    "swipeDur": 0.84,
+    "beats": 32,
+    "lines": [
+     {
+      "t": 3.9,
+      "end": 5.7117,
+      "text": "Still there. She's not going anywhere."
+     },
+     {
+      "t": 10.5,
+      "end": 11.885,
+      "text": "Keep moving."
+     }
+    ],
+    "note": "18_Alongside: chase v3 (29 Nov 2026, Claude with Astra): the Suno template's stems re-sequenced on its 0.84 s beat, her lines, the author's recordings (chase_v3.jsx). Beat chain: engine/beat.js."
+   }
+  },
+  {
+   "frame": [
+    9681,
+    0,
+    1819,
+    1024
+   ],
+   "name": "Back on the road",
+   "rest": true,
+   "beatAside": {
+    "voice": {
+     "parts": [
+      {
+       "audio": "audio/Scenes/04_The_Chase_Night_Road/19_Back_On_The_Road/19_Back_On_The_Road_main.mp3",
+       "gap": 0,
+       "lines": [],
+       "tone": {
+        "gain": 1
+       }
+      }
+     ],
+     "fadeIn": 0,
+     "fadeOut": 2500,
+     "note": "BAKED (28 Nov 2026): 19_Back_On_The_Road_main, soundscape v1 from After Effects (ElevenLabs library)."
+    },
+    "sound": {
+     "after": "audio/Scenes/04_The_Chase_Night_Road/19_Back_On_The_Road/19_Back_On_The_Road_loop.mp3",
+     "startBeforeEnd": 0,
+     "fadeIn": 0.05,
+     "overlap": 0.1,
+     "volume": 1,
+     "dropOld": 1.5,
+     "lines": [],
+     "note": "BAKED (28 Nov 2026): 19_Back_On_The_Road_loop, soundscape v1 (30 s), carrying straight on from the end of main; loops until the swipe.",
+     "join": {
+      "main": "19_Back_On_The_Road/19_Back_On_The_Road_main.mp3",
+      "at": 20.425812,
+      "from": 0.025812,
+      "to": 30.025813
+     }
+    }
+   },
+   "beat": {
+    "main": "audio/Scenes/04_The_Chase_Night_Road/19_Back_On_The_Road/liveUpdate/19_Back_On_The_Road_main.mp3",
+    "loop": "audio/Scenes/04_The_Chase_Night_Road/19_Back_On_The_Road/liveUpdate/19_Back_On_The_Road_loop.mp3",
+    "swipe": "audio/Scenes/04_The_Chase_Night_Road/19_Back_On_The_Road/C/19_Back_On_The_Road_swipe.mp3",
+    "mainDur": 20.4,
+    "loopDur": 30,
+    "swipeDur": 1,
+    "beats": 36,
+    "phase": 0.6667,
+    "lines": [],
+    "note": "19_Back_On_The_Road: RE-RENDERED (7 Dec 2026) from Crash_Sequence.aep: 19_Back_On_The_Road_main_liveUpdate / 19_Back_On_The_Road_loop_liveUpdate (the fully live comps), voices off (the author, 7 Dec: the ride with its soundscape only). Swipe: C's. The beat that played before is beatV3."
+   },
+   "beatB": {
+    "main": "audio/Scenes/04_The_Chase_Night_Road/19_Back_On_The_Road/B/19_Back_On_The_Road_main.mp3",
+    "loop": "audio/Scenes/04_The_Chase_Night_Road/19_Back_On_The_Road/B/19_Back_On_The_Road_loop.mp3",
+    "swipe": "audio/Scenes/04_The_Chase_Night_Road/19_Back_On_The_Road/B/19_Back_On_The_Road_swipe.mp3",
+    "mainDur": 20.4,
+    "loopDur": 30,
+    "swipeDur": 1,
+    "beats": 36,
+    "pad": 0,
+    "lines": [
+     {
+      "t": 3.2,
+      "end": 5.0778,
+      "text": "She isn’t trying to stop me."
+     },
+     {
+      "t": 9.8,
+      "end": 11.8606,
+      "text": "That feeling is the entire point."
+     }
+    ],
+    "note": "19_Back_On_The_Road: chase B, Astra's v3 (29 Nov 2026, offline mix from Assorted/Chase_Rebuild_v3). Heard only with ?chase=b."
+   },
+   "beatC": {
+    "main": "audio/Scenes/04_The_Chase_Night_Road/19_Back_On_The_Road/C/19_Back_On_The_Road_main.mp3",
+    "loop": "audio/Scenes/04_The_Chase_Night_Road/19_Back_On_The_Road/C/19_Back_On_The_Road_loop.mp3",
+    "swipe": "audio/Scenes/04_The_Chase_Night_Road/19_Back_On_The_Road/C/19_Back_On_The_Road_swipe.mp3",
+    "mainDur": 20.4,
+    "loopDur": 30,
+    "swipeDur": 1,
+    "beats": 36,
+    "phase": 0.6667,
+    "lines": [
+     {
+      "t": 3.2,
+      "end": 5.0778,
+      "text": "She isn’t trying to stop me."
+     },
+     {
+      "t": 9.8,
+      "end": 11.8606,
+      "text": "That feeling is the entire point."
+     }
+    ],
+    "note": "19_Back_On_The_Road: chase C (29 Nov 2026): Astra's B with the template's pulse under it (chase_c.jsx). Heard with ?chase=c."
+   },
+   "beatD": {
+    "main": "audio/Scenes/04_The_Chase_Night_Road/19_Back_On_The_Road/D/19_Back_On_The_Road_main.mp3",
+    "loop": "audio/Scenes/04_The_Chase_Night_Road/19_Back_On_The_Road/D/19_Back_On_The_Road_loop.mp3",
+    "swipe": "audio/Scenes/04_The_Chase_Night_Road/19_Back_On_The_Road/C/19_Back_On_The_Road_swipe.mp3",
+    "mainDur": 20.4,
+    "loopDur": 30,
+    "swipeDur": 1,
+    "beats": 36,
+    "phase": 0.6667,
+    "lines": [],
+    "note": "19_Back_On_The_Road: chase D (29 Nov 2026): the live C comps with Ethel's voice off (author's test). Heard with ?chase=d."
+   },
+   "beatV3": {
+    "main": "audio/Scenes/04_The_Chase_Night_Road/19_Back_On_The_Road/19_Back_On_The_Road_main.mp3",
+    "loop": "audio/Scenes/04_The_Chase_Night_Road/19_Back_On_The_Road/19_Back_On_The_Road_loop.mp3",
+    "swipe": "audio/Scenes/04_The_Chase_Night_Road/19_Back_On_The_Road/19_Back_On_The_Road_swipe.mp3",
+    "mainDur": 20.16,
+    "loopDur": 26.88,
+    "swipeDur": 0.84,
+    "beats": 32,
+    "lines": [
+     {
+      "t": 2.4,
+      "end": 4.3683,
+      "text": "Breathe. Just breathe. Think."
+     },
+     {
+      "t": 7.5,
+      "end": 9.7833,
+      "text": "The one at the gate wasn't on my side."
+     },
+     {
+      "t": 11.2,
+      "end": 12.1433,
+      "text": "His side.",
+      "echo": true
+     }
+    ],
+    "note": "19_Back_On_The_Road: chase v3 (29 Nov 2026, Claude with Astra): the Suno template's stems re-sequenced on its 0.84 s beat, her lines, the author's recordings (chase_v3.jsx). Beat chain: engine/beat.js."
+   }
+  },
+  {
+   "frame": [
+    11981,
+    0,
+    1819,
+    1024
+   ],
+   "name": "Highway pursuit",
+   "rest": true,
+   "beatAside": {
+    "voice": {
+     "parts": [
+      {
+       "audio": "audio/Scenes/04_The_Chase_Night_Road/20_Highway_Pursuit/20_Highway_Pursuit_main.mp3",
+       "gap": 0,
+       "lines": [],
+       "tone": {
+        "gain": 1
+       }
+      }
+     ],
+     "fadeIn": 0,
+     "fadeOut": 2500,
+     "note": "BAKED (28 Nov 2026): 20_Highway_Pursuit_main, soundscape v1 from After Effects (ElevenLabs library)."
+    },
+    "sound": {
+     "after": "audio/Scenes/04_The_Chase_Night_Road/20_Highway_Pursuit/20_Highway_Pursuit_loop.mp3",
+     "startBeforeEnd": 0,
+     "fadeIn": 0.05,
+     "overlap": 0.1,
+     "volume": 1,
+     "dropOld": 1.5,
+     "lines": [],
+     "note": "BAKED (28 Nov 2026): 20_Highway_Pursuit_loop, soundscape v1 (30 s), carrying straight on from the end of main; loops until the swipe.",
+     "join": {
+      "main": "20_Highway_Pursuit/20_Highway_Pursuit_main.mp3",
+      "at": 21.259146,
+      "from": 0.025812,
+      "to": 30.025813
+     }
+    }
+   },
+   "beat": {
+    "main": "audio/Scenes/04_The_Chase_Night_Road/20_Highway_Pursuit/liveUpdate/20_Highway_Pursuit_main.mp3",
+    "loop": "audio/Scenes/04_The_Chase_Night_Road/20_Highway_Pursuit/liveUpdate/20_Highway_Pursuit_loop.mp3",
+    "swipe": "audio/Scenes/04_The_Chase_Night_Road/20_Highway_Pursuit/C/20_Highway_Pursuit_swipe.mp3",
+    "mainDur": 21.24,
+    "loopDur": 30,
+    "swipeDur": 1,
+    "beats": 36,
+    "phase": 0.6667,
+    "lines": [],
+    "note": "20_Highway_Pursuit: RE-RENDERED (7 Dec 2026) from Crash_Sequence.aep: 20_Highway_Pursuit_main_liveUpdate / 20_Highway_Pursuit_loop_liveUpdate (the fully live comps), voices off (the author, 7 Dec: the ride with its soundscape only). Swipe: C's. The beat that played before is beatV3."
+   },
+   "beatB": {
+    "main": "audio/Scenes/04_The_Chase_Night_Road/20_Highway_Pursuit/B/20_Highway_Pursuit_main.mp3",
+    "loop": "audio/Scenes/04_The_Chase_Night_Road/20_Highway_Pursuit/B/20_Highway_Pursuit_loop.mp3",
+    "swipe": "audio/Scenes/04_The_Chase_Night_Road/20_Highway_Pursuit/B/20_Highway_Pursuit_swipe.mp3",
+    "mainDur": 21.2333,
+    "loopDur": 30,
+    "swipeDur": 1,
+    "beats": 36,
+    "pad": 0,
+    "lines": [
+     {
+      "t": 4.5,
+      "end": 6.5868,
+      "text": "Is my bike tracked? Probably."
+     }
+    ],
+    "note": "20_Highway_Pursuit: chase B, Astra's v3 (29 Nov 2026, offline mix from Assorted/Chase_Rebuild_v3). Heard only with ?chase=b."
+   },
+   "beatC": {
+    "main": "audio/Scenes/04_The_Chase_Night_Road/20_Highway_Pursuit/C/20_Highway_Pursuit_main.mp3",
+    "loop": "audio/Scenes/04_The_Chase_Night_Road/20_Highway_Pursuit/C/20_Highway_Pursuit_loop.mp3",
+    "swipe": "audio/Scenes/04_The_Chase_Night_Road/20_Highway_Pursuit/C/20_Highway_Pursuit_swipe.mp3",
+    "mainDur": 21.2333,
+    "loopDur": 30,
+    "swipeDur": 1,
+    "beats": 36,
+    "phase": 0.6667,
+    "lines": [
+     {
+      "t": 4.5,
+      "end": 6.5868,
+      "text": "Is my bike tracked? Probably."
+     }
+    ],
+    "note": "20_Highway_Pursuit: chase C (29 Nov 2026): Astra's B with the template's pulse under it (chase_c.jsx). Heard with ?chase=c."
+   },
+   "beatD": {
+    "main": "audio/Scenes/04_The_Chase_Night_Road/20_Highway_Pursuit/D/20_Highway_Pursuit_main.mp3",
+    "loop": "audio/Scenes/04_The_Chase_Night_Road/20_Highway_Pursuit/D/20_Highway_Pursuit_loop.mp3",
+    "swipe": "audio/Scenes/04_The_Chase_Night_Road/20_Highway_Pursuit/C/20_Highway_Pursuit_swipe.mp3",
+    "mainDur": 21.2333,
+    "loopDur": 30,
+    "swipeDur": 1,
+    "beats": 36,
+    "phase": 0.6667,
+    "lines": [],
+    "note": "20_Highway_Pursuit: chase D (29 Nov 2026): the live C comps with Ethel's voice off (author's test). Heard with ?chase=d."
+   },
+   "beatV3": {
+    "main": "audio/Scenes/04_The_Chase_Night_Road/20_Highway_Pursuit/20_Highway_Pursuit_main.mp3",
+    "loop": "audio/Scenes/04_The_Chase_Night_Road/20_Highway_Pursuit/20_Highway_Pursuit_loop.mp3",
+    "swipe": "audio/Scenes/04_The_Chase_Night_Road/20_Highway_Pursuit/20_Highway_Pursuit_swipe.mp3",
+    "mainDur": 20.16,
+    "loopDur": 26.88,
+    "swipeDur": 0.84,
+    "beats": 32,
+    "lines": [
+     {
+      "t": 3.2,
+      "end": 4.9067,
+      "text": "Is my bike tracked? Probably."
+     },
+     {
+      "t": 8.2,
+      "end": 9.5433,
+      "text": "And I'm low on petrol."
+     },
+     {
+      "t": 13.1,
+      "end": 15.0333,
+      "text": "I just have to get to Gran's deposit box."
+     }
+    ],
+    "note": "20_Highway_Pursuit: chase v3 (29 Nov 2026, Claude with Astra): the Suno template's stems re-sequenced on its 0.84 s beat, her lines, the author's recordings (chase_v3.jsx). Beat chain: engine/beat.js."
+   }
+  },
+  {
+   "frame": [
+    14281,
+    0,
+    1819,
+    1024
+   ],
+   "name": "Through traffic",
+   "rest": true,
+   "beatAside": {
+    "voice": {
+     "parts": [
+      {
+       "audio": "audio/Scenes/04_The_Chase_Night_Road/21_Through_Traffic/21_Through_Traffic_main.mp3",
+       "gap": 0,
+       "lines": [],
+       "tone": {
+        "gain": 1
+       }
+      }
+     ],
+     "fadeIn": 0,
+     "fadeOut": 2500,
+     "note": "BAKED (28 Nov 2026): 21_Through_Traffic_main, soundscape v1 from After Effects (ElevenLabs library)."
+    },
+    "sound": {
+     "after": "audio/Scenes/04_The_Chase_Night_Road/21_Through_Traffic/21_Through_Traffic_loop.mp3",
+     "startBeforeEnd": 0,
+     "fadeIn": 0.05,
+     "overlap": 0.1,
+     "volume": 1,
+     "dropOld": 1.5,
+     "lines": [],
+     "note": "BAKED (28 Nov 2026): 21_Through_Traffic_loop, soundscape v1 (30 s), carrying straight on from the end of main; loops until the swipe.",
+     "join": {
+      "main": "21_Through_Traffic/21_Through_Traffic_main.mp3",
+      "at": 20.425812,
+      "from": 0.025812,
+      "to": 30.025813
+     }
+    }
+   },
+   "beat": {
+    "main": "audio/Scenes/04_The_Chase_Night_Road/21_Through_Traffic/liveUpdate/21_Through_Traffic_main.mp3",
+    "loop": "audio/Scenes/04_The_Chase_Night_Road/21_Through_Traffic/liveUpdate/21_Through_Traffic_loop.mp3",
+    "swipe": "audio/Scenes/04_The_Chase_Night_Road/21_Through_Traffic/C/21_Through_Traffic_swipe.mp3",
+    "mainDur": 20.4,
+    "loopDur": 30,
+    "swipeDur": 1,
+    "beats": 36,
+    "phase": 0.6667,
+    "lines": [],
+    "note": "21_Through_Traffic: RE-RENDERED (7 Dec 2026) from Crash_Sequence.aep: 21_Through_Traffic_main_liveUpdate / 21_Through_Traffic_loop_liveUpdate (the fully live comps), voices off (the author, 7 Dec: the ride with its soundscape only). Swipe: C's. The beat that played before is beatV3."
+   },
+   "beatB": {
+    "main": "audio/Scenes/04_The_Chase_Night_Road/21_Through_Traffic/B/21_Through_Traffic_main.mp3",
+    "loop": "audio/Scenes/04_The_Chase_Night_Road/21_Through_Traffic/B/21_Through_Traffic_loop.mp3",
+    "swipe": "audio/Scenes/04_The_Chase_Night_Road/21_Through_Traffic/B/21_Through_Traffic_swipe.mp3",
+    "mainDur": 20.4,
+    "loopDur": 30,
+    "swipeDur": 1,
+    "beats": 36,
+    "pad": 0,
+    "lines": [
+     {
+      "t": 9.2,
+      "end": 11.1461,
+      "text": "Just get to that box."
+     }
+    ],
+    "note": "21_Through_Traffic: chase B, Astra's v3 (29 Nov 2026, offline mix from Assorted/Chase_Rebuild_v3). Heard only with ?chase=b."
+   },
+   "beatC": {
+    "main": "audio/Scenes/04_The_Chase_Night_Road/21_Through_Traffic/C/21_Through_Traffic_main.mp3",
+    "loop": "audio/Scenes/04_The_Chase_Night_Road/21_Through_Traffic/C/21_Through_Traffic_loop.mp3",
+    "swipe": "audio/Scenes/04_The_Chase_Night_Road/21_Through_Traffic/C/21_Through_Traffic_swipe.mp3",
+    "mainDur": 20.4,
+    "loopDur": 30,
+    "swipeDur": 1,
+    "beats": 36,
+    "phase": 0.6667,
+    "lines": [
+     {
+      "t": 9.2,
+      "end": 11.1461,
+      "text": "Just get to that box."
+     }
+    ],
+    "note": "21_Through_Traffic: chase C (29 Nov 2026): Astra's B with the template's pulse under it (chase_c.jsx). Heard with ?chase=c."
+   },
+   "beatD": {
+    "main": "audio/Scenes/04_The_Chase_Night_Road/21_Through_Traffic/D/21_Through_Traffic_main.mp3",
+    "loop": "audio/Scenes/04_The_Chase_Night_Road/21_Through_Traffic/D/21_Through_Traffic_loop.mp3",
+    "swipe": "audio/Scenes/04_The_Chase_Night_Road/21_Through_Traffic/C/21_Through_Traffic_swipe.mp3",
+    "mainDur": 20.4,
+    "loopDur": 30,
+    "swipeDur": 1,
+    "beats": 36,
+    "phase": 0.6667,
+    "lines": [],
+    "note": "21_Through_Traffic: chase D (29 Nov 2026): the live C comps with Ethel's voice off (author's test). Heard with ?chase=d."
+   },
+   "beatV3": {
+    "main": "audio/Scenes/04_The_Chase_Night_Road/21_Through_Traffic/21_Through_Traffic_main.mp3",
+    "loop": "audio/Scenes/04_The_Chase_Night_Road/21_Through_Traffic/21_Through_Traffic_loop.mp3",
+    "swipe": "audio/Scenes/04_The_Chase_Night_Road/21_Through_Traffic/21_Through_Traffic_swipe.mp3",
+    "mainDur": 20.16,
+    "loopDur": 26.88,
+    "swipeDur": 0.84,
+    "beats": 32,
+    "lines": [
+     {
+      "t": 3.4,
+      "end": 5.2017,
+      "text": "Industrial area ahead."
+     },
+     {
+      "t": 8.4,
+      "end": 10.49,
+      "text": "I hope I remember correctly.",
+      "echo": true
+     }
+    ],
+    "note": "21_Through_Traffic: chase v3 (29 Nov 2026, Claude with Astra): the Suno template's stems re-sequenced on its 0.84 s beat, her lines, the author's recordings (chase_v3.jsx). Beat chain: engine/beat.js."
+   }
+  }
+ ],
+ "startStop": 0,
+ "depth": {
+  "profile": "deeper",
+  "strength": 1.5,
+  "vertical": 0.8,
+  "framing": "cover"
+ },
+ "look": {},
+ "cut": {
+  "duration": 1500,
+  "travel": 0.07
+ },
+ "exits": {
+  "left": {
+   "to": "2019-03-02_the-chase",
+   "style": "push"
+  },
+  "right": {
+   "to": "2019-03-02_the-chase-into-the-city",
+   "style": "push"
+  }
+ },
+ "together": null,
+ "era": "later",
+ "cues": {
+  "library": "audio/",
+  "list": []
+ },
+ "cuesBeatAside": [
+  {
+   "name": "swipe: Shes Ahead (soundscape v1)",
+   "stops": [
+    0
+   ],
+   "leave": true,
+   "file": "Scenes/04_The_Chase_Night_Road/15_Shes_Ahead/15_Shes_Ahead_swipe.mp3",
+   "gain": 1,
+   "duck": false
+  },
+  {
+   "name": "swipe: Her Face (soundscape v1)",
+   "stops": [
+    1
+   ],
+   "leave": true,
+   "file": "Scenes/04_The_Chase_Night_Road/16_Her_Face/16_Her_Face_swipe.mp3",
+   "gain": 1,
+   "duck": false
+  },
+  {
+   "name": "swipe: The Gun (soundscape v1)",
+   "stops": [
+    2
+   ],
+   "leave": true,
+   "file": "Scenes/04_The_Chase_Night_Road/17_The_Gun/17_The_Gun_swipe.mp3",
+   "gain": 1,
+   "duck": false
+  },
+  {
+   "name": "swipe: Alongside (soundscape v1)",
+   "stops": [
+    3
+   ],
+   "leave": true,
+   "file": "Scenes/04_The_Chase_Night_Road/18_Alongside/18_Alongside_swipe.mp3",
+   "gain": 1,
+   "duck": false
+  },
+  {
+   "name": "swipe: Back On The Road (soundscape v1)",
+   "stops": [
+    4
+   ],
+   "leave": true,
+   "file": "Scenes/04_The_Chase_Night_Road/19_Back_On_The_Road/19_Back_On_The_Road_swipe.mp3",
+   "gain": 1,
+   "duck": false
+  },
+  {
+   "name": "swipe: Highway Pursuit (soundscape v1)",
+   "stops": [
+    5
+   ],
+   "leave": true,
+   "file": "Scenes/04_The_Chase_Night_Road/20_Highway_Pursuit/20_Highway_Pursuit_swipe.mp3",
+   "gain": 1,
+   "duck": false
+  },
+  {
+   "name": "swipe: Through Traffic (soundscape v1)",
+   "stops": [
+    6
+   ],
+   "leave": true,
+   "file": "Scenes/04_The_Chase_Night_Road/21_Through_Traffic/21_Through_Traffic_swipe.mp3",
+   "gain": 1,
+   "duck": false
+  }
+ ]
+}

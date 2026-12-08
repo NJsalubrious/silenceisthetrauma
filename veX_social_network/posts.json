@@ -1,5 +1,19 @@
 [
   {
+    "id": "isla_3fca0cf4",
+    "handle": "@isla_band",
+    "display_name": "Isla",
+    "avatar": "../assets/images/characters/avatars/isla-band-avatar.jpg",
+    "content": "Unto Others are out here playing goth-rock for people who want to feel haunted without having to pay for the property damage.",
+    "timestamp": "2026-12-08T01:10:40.283232Z",
+    "reply_to": null,
+    "link": null,
+    "image": null,
+    "image_alt": null,
+    "type": "engine",
+    "pinned": false
+  },
+  {
     "id": "eth_1b211fa2",
     "handle": "@ethel_ryker",
     "display_name": "Ethel Ryker",

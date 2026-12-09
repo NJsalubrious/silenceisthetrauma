@@ -1,5 +1,19 @@
 [
   {
+    "id": "eth_60dbc112",
+    "handle": "@ethel_ryker",
+    "display_name": "Ethel Ryker",
+    "avatar": "../assets/images/characters/avatars/ethel-ryker-avatar.jpg",
+    "content": "The office cleaner in North Sydney found three shopping bags of shredded tax returns behind the printer because the bin was full.",
+    "timestamp": "2026-12-09T09:16:42.327640Z",
+    "reply_to": "isla_b99288eb",
+    "link": null,
+    "image": null,
+    "image_alt": null,
+    "type": "engine",
+    "pinned": false
+  },
+  {
     "id": "isla_b99288eb",
     "handle": "@isla_band",
     "display_name": "Isla",

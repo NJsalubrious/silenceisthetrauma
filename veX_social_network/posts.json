@@ -1,5 +1,19 @@
 [
   {
+    "id": "isla_b99288eb",
+    "handle": "@isla_band",
+    "display_name": "Isla",
+    "avatar": "../assets/images/characters/avatars/isla-band-avatar.jpg",
+    "content": "You can file the rot under corporate restructuring all you want, but the smell of burnt hair still lingers in the boardroom carpet.",
+    "timestamp": "2026-12-09T01:07:18.723867Z",
+    "reply_to": null,
+    "link": null,
+    "image": null,
+    "image_alt": null,
+    "type": "engine",
+    "pinned": false
+  },
+  {
     "id": "isla_3fca0cf4",
     "handle": "@isla_band",
     "display_name": "Isla",

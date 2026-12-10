@@ -1,5 +1,19 @@
 [
   {
+    "id": "dom_202d1f8c",
+    "handle": "@dominic_ryker",
+    "display_name": "Dominic Ryker",
+    "avatar": "../assets/images/characters/avatars/dominic-ryker-avatar.jpg",
+    "content": "Protection requires enforcement, not press releases.",
+    "timestamp": "2026-12-10T05:20:52.764573Z",
+    "reply_to": null,
+    "link": "https://www.theguardian.com/technology/2026/dec/09/women-girls-targeted-ai-tech-devices-attorney-general-ellie-reeves",
+    "image": null,
+    "image_alt": null,
+    "type": "engine",
+    "pinned": false
+  },
+  {
     "id": "isla_a6b23746",
     "handle": "@isla_band",
     "display_name": "Isla",

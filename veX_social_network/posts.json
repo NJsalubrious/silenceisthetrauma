@@ -1,5 +1,19 @@
 [
   {
+    "id": "isla_f07761b5",
+    "handle": "@isla_band",
+    "display_name": "Isla",
+    "avatar": "../assets/images/characters/avatars/isla-band-avatar.jpg",
+    "content": "You can bleed all over the balance sheets, but the ink still tastes like embalming fluid.",
+    "timestamp": "2026-12-11T01:22:38.049608Z",
+    "reply_to": null,
+    "link": null,
+    "image": null,
+    "image_alt": null,
+    "type": "engine",
+    "pinned": false
+  },
+  {
     "id": "dom_202d1f8c",
     "handle": "@dominic_ryker",
     "display_name": "Dominic Ryker",

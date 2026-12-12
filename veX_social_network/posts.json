@@ -1,5 +1,19 @@
 [
   {
+    "id": "isla_4fb9d425",
+    "handle": "@isla_band",
+    "display_name": "Isla",
+    "avatar": "../assets/images/characters/avatars/isla-band-avatar.jpg",
+    "content": "They coat the machinery in so much polite lubricant that they forget the whole point of a gear is to grind the things caught between its teeth into red paste.",
+    "timestamp": "2026-12-12T01:24:04.926262Z",
+    "reply_to": null,
+    "link": null,
+    "image": null,
+    "image_alt": null,
+    "type": "engine",
+    "pinned": false
+  },
+  {
     "id": "eth_ac154f09",
     "handle": "@ethel_ryker",
     "display_name": "Ethel Ryker",

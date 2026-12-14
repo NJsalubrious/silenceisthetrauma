@@ -1,5 +1,19 @@
 [
   {
+    "id": "isla_303db68f",
+    "handle": "@isla_band",
+    "display_name": "Isla",
+    "avatar": "../assets/images/characters/avatars/isla-band-avatar.jpg",
+    "content": "<post\n@dominic_ryker Keep building fences out of paper clips, old man, because the amps are humming and I've still got plenty of volume left to burn the whole property down.",
+    "timestamp": "2026-12-14T01:22:27.153669Z",
+    "reply_to": null,
+    "link": "https://blabbermouth.net/news/firehouse-to-release-singles-one-at-a-time-until-band-has-10-songs-for-next-album-says-guitarist-bill-leverty",
+    "image": null,
+    "image_alt": null,
+    "type": "engine",
+    "pinned": false
+  },
+  {
     "id": "eth_3ad5b873",
     "handle": "@ethel_ryker",
     "display_name": "Ethel Ryker",

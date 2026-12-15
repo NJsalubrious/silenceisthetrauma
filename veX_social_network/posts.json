@@ -1,5 +1,19 @@
 [
   {
+    "id": "isla_ac33b1fd",
+    "handle": "@isla_band",
+    "display_name": "Isla",
+    "avatar": "../assets/images/characters/avatars/isla-band-avatar.jpg",
+    "content": "Soilwork can keep playing polite technical death metal for people who want to sip warm chardonnay while pretending they know how to bleed, but tonight we are turning forty thousand capacity arenas into pressure cookers until the drywall starts weeping.",
+    "timestamp": "2026-12-15T01:33:38.470486Z",
+    "reply_to": null,
+    "link": null,
+    "image": null,
+    "image_alt": null,
+    "type": "engine",
+    "pinned": false
+  },
+  {
     "id": "isla_303db68f",
     "handle": "@isla_band",
     "display_name": "Isla",

@@ -1,5 +1,19 @@
 [
   {
+    "id": "dom_52a59cae",
+    "handle": "@dominic_ryker",
+    "display_name": "Dominic Ryker",
+    "avatar": "../assets/images/characters/avatars/dominic-ryker-avatar.jpg",
+    "content": "Charity in a will is simply a final attempt to purchase an acquittal from men who never understood the ledger.",
+    "timestamp": "2026-12-16T05:21:55.421462Z",
+    "reply_to": null,
+    "link": "https://www.theguardian.com/us-news/2026/dec/14/warren-buffett-will-employees-details",
+    "image": null,
+    "image_alt": null,
+    "type": "engine",
+    "pinned": false
+  },
+  {
     "id": "isla_4e7f712a",
     "handle": "@isla_band",
     "display_name": "Isla",

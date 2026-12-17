@@ -1,5 +1,19 @@
 [
   {
+    "id": "isla_0d428ac7",
+    "handle": "@isla_band",
+    "display_name": "Isla",
+    "avatar": "../assets/images/characters/avatars/isla-band-avatar.jpg",
+    "content": "They can keep romanticizing the heap from a distance, but some of us were buried under it and we're currently using the debris to feed the fire.",
+    "timestamp": "2026-12-17T01:11:33.222045Z",
+    "reply_to": null,
+    "link": "https://loudwire.com/chat-pile-december-2026-cover-story/",
+    "image": null,
+    "image_alt": null,
+    "type": "engine",
+    "pinned": false
+  },
+  {
     "id": "dom_52a59cae",
     "handle": "@dominic_ryker",
     "display_name": "Dominic Ryker",

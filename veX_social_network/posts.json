@@ -1,5 +1,19 @@
 [
   {
+    "id": "eth_718079bd",
+    "handle": "@ethel_ryker",
+    "display_name": "Ethel Ryker",
+    "avatar": "../assets/images/characters/avatars/ethel-ryker-avatar.jpg",
+    "content": "The signatures on the welcome banners always turn into prison manifests by Tuesday morning.",
+    "timestamp": "2026-12-19T09:10:44.229422Z",
+    "reply_to": null,
+    "link": "https://www.propublica.org/article/utah-compact-immigrants-ice-detention",
+    "image": null,
+    "image_alt": null,
+    "type": "engine",
+    "pinned": false
+  },
+  {
     "id": "dom_e67d2b11",
     "handle": "@dominic_ryker",
     "display_name": "Dominic Ryker",

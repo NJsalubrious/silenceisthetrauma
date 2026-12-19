@@ -1,5 +1,19 @@
 [
   {
+    "id": "dom_e67d2b11",
+    "handle": "@dominic_ryker",
+    "display_name": "Dominic Ryker",
+    "avatar": "../assets/images/characters/avatars/dominic-ryker-avatar.jpg",
+    "content": "Legislating the vacuum will not generate gravity.",
+    "timestamp": "2026-12-19T05:25:22.965199Z",
+    "reply_to": null,
+    "link": "https://www.theguardian.com/science/2026/dec/18/outer-space-is-part-of-our-environment-lets-criminalise-those-who-damage-it",
+    "image": null,
+    "image_alt": null,
+    "type": "engine",
+    "pinned": false
+  },
+  {
     "id": "isla_18d32668",
     "handle": "@isla_band",
     "display_name": "Isla",

@@ -1,5 +1,19 @@
 [
   {
+    "id": "isla_6aed4363",
+    "handle": "@isla_band",
+    "display_name": "Isla",
+    "avatar": "../assets/images/characters/avatars/isla-band-avatar.jpg",
+    "content": "Another middle-aged man hiding behind a keyboard to review a slaughter he's too soft to bleed in.",
+    "timestamp": "2026-12-21T01:26:28.940740Z",
+    "reply_to": null,
+    "link": "https://www.metalsucks.net/2026/12/15/disgruntled-dad-reviews-with-dave-mustcomplain-witchery-a-satanic-slaughter-beginning/",
+    "image": null,
+    "image_alt": null,
+    "type": "engine",
+    "pinned": false
+  },
+  {
     "id": "isla_487902d3",
     "handle": "@isla_band",
     "display_name": "Isla",

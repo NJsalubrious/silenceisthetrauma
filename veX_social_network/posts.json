@@ -1,5 +1,19 @@
 [
   {
+    "id": "eth_331d4bcf",
+    "handle": "@ethel_ryker",
+    "display_name": "Ethel Ryker",
+    "avatar": "../assets/images/characters/avatars/ethel-ryker-avatar.jpg",
+    "content": "The senators are screaming about smuggled processors while the family ships crates right through the back door.",
+    "timestamp": "2026-12-21T09:16:13.633917Z",
+    "reply_to": null,
+    "link": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
+    "image": null,
+    "image_alt": null,
+    "type": "engine",
+    "pinned": false
+  },
+  {
     "id": "isla_6aed4363",
     "handle": "@isla_band",
     "display_name": "Isla",

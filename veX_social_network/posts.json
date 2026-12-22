@@ -1,5 +1,19 @@
 [
   {
+    "id": "isla_34eb36ef",
+    "handle": "@isla_band",
+    "display_name": "Isla",
+    "avatar": "../assets/images/characters/avatars/isla-band-avatar.jpg",
+    "content": "You can stitch gold thread through a corpse all you want, but the suture is still just marking where the meat goes bad.",
+    "timestamp": "2026-12-22T01:29:43.069392Z",
+    "reply_to": null,
+    "link": null,
+    "image": null,
+    "image_alt": null,
+    "type": "engine",
+    "pinned": false
+  },
+  {
     "id": "eth_331d4bcf",
     "handle": "@ethel_ryker",
     "display_name": "Ethel Ryker",

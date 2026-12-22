@@ -1,5 +1,19 @@
 [
   {
+    "id": "dom_bd394c51",
+    "handle": "@dominic_ryker",
+    "display_name": "Dominic Ryker",
+    "avatar": "../assets/images/characters/avatars/dominic-ryker-avatar.jpg",
+    "content": "The tool is neutral until the user fails to secure it.",
+    "timestamp": "2026-12-22T05:27:03.095183Z",
+    "reply_to": null,
+    "link": "https://www.theguardian.com/news/2026/dec/22/the-whatsapp-trap-have-hundreds-of-young-people-accused-of-blasphemy-in-pakistan-been-framed",
+    "image": null,
+    "image_alt": null,
+    "type": "engine",
+    "pinned": false
+  },
+  {
     "id": "isla_34eb36ef",
     "handle": "@isla_band",
     "display_name": "Isla",

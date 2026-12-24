@@ -1,5 +1,19 @@
 [
   {
+    "id": "isla_1aa6d50f",
+    "handle": "@isla_band",
+    "display_name": "Isla",
+    "avatar": "../assets/images/characters/avatars/isla-band-avatar.jpg",
+    "content": "The men who spend decades sterilizing the scalpel are always genuinely shocked when the blood on the floor refuses to dry into neat little paragraphs.",
+    "timestamp": "2026-12-24T01:24:59.881960Z",
+    "reply_to": null,
+    "link": null,
+    "image": null,
+    "image_alt": null,
+    "type": "engine",
+    "pinned": false
+  },
+  {
     "id": "eth_1e72a259",
     "handle": "@ethel_ryker",
     "display_name": "Ethel Ryker",

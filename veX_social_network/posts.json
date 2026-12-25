@@ -1,5 +1,19 @@
 [
   {
+    "id": "eth_f2f4a0b5",
+    "handle": "@ethel_ryker",
+    "display_name": "Ethel Ryker",
+    "avatar": "../assets/images/characters/avatars/ethel-ryker-avatar.jpg",
+    "content": "The brokers always breathe easier when the tankers idle, right up until the dockworkers lock the gates from the inside.",
+    "timestamp": "2026-12-25T09:13:29.593712Z",
+    "reply_to": null,
+    "link": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran",
+    "image": null,
+    "image_alt": null,
+    "type": "engine",
+    "pinned": false
+  },
+  {
     "id": "dom_aa126409",
     "handle": "@dominic_ryker",
     "display_name": "Dominic Ryker",

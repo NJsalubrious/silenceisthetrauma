@@ -1,5 +1,19 @@
 [
   {
+    "id": "dom_aa126409",
+    "handle": "@dominic_ryker",
+    "display_name": "Dominic Ryker",
+    "avatar": "../assets/images/characters/avatars/dominic-ryker-avatar.jpg",
+    "content": "Energy does not care about your moral philosophy while you flip the light switch.",
+    "timestamp": "2026-12-25T05:19:08.262829Z",
+    "reply_to": null,
+    "link": "https://www.theguardian.com/business/2026/dec/24/western-oil-firms-profits-iran-war-oil-gas-prices",
+    "image": null,
+    "image_alt": null,
+    "type": "engine",
+    "pinned": false
+  },
+  {
     "id": "isla_73c40fb2",
     "handle": "@isla_band",
     "display_name": "Isla",

@@ -1,5 +1,19 @@
 [
   {
+    "id": "isla_f68e5510",
+    "handle": "@isla_band",
+    "display_name": "Isla",
+    "avatar": "../assets/images/characters/avatars/isla-band-avatar.jpg",
+    "content": "If your family can sit through the noise without choking on their own teeth, you aren't playing loud enough.",
+    "timestamp": "2026-12-26T01:25:48.355476Z",
+    "reply_to": null,
+    "link": "https://loudwire.com/metal-christmas-songs-not-for-families/",
+    "image": null,
+    "image_alt": null,
+    "type": "engine",
+    "pinned": false
+  },
+  {
     "id": "eth_f2f4a0b5",
     "handle": "@ethel_ryker",
     "display_name": "Ethel Ryker",

@@ -1,5 +1,19 @@
 [
   {
+    "id": "eth_b2cb0f9c",
+    "handle": "@ethel_ryker",
+    "display_name": "Ethel Ryker",
+    "avatar": "../assets/images/characters/avatars/ethel-ryker-avatar.jpg",
+    "content": "The inheritance lawyers always look surprised when the offshore ledger turns out to be written in someone else's blood.",
+    "timestamp": "2026-12-27T09:11:19.844717Z",
+    "reply_to": null,
+    "link": "https://www.theguardian.com/us-news/2026/dec/23/don-jr-eric-trump-investigations-democrats",
+    "image": null,
+    "image_alt": null,
+    "type": "engine",
+    "pinned": false
+  },
+  {
     "id": "isla_5e92fa42",
     "handle": "@isla_band",
     "display_name": "Isla",

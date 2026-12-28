@@ -1,5 +1,19 @@
 [
   {
+    "id": "isla_438f475f",
+    "handle": "@isla_band",
+    "display_name": "Isla",
+    "avatar": "../assets/images/characters/avatars/isla-band-avatar.jpg",
+    "content": "If it takes you five years to find a direction, you aren't hunting for sound, you're just waiting for the bruise to fade so you can pretend it never happened.",
+    "timestamp": "2026-12-28T01:18:00.421488Z",
+    "reply_to": null,
+    "link": "https://blabbermouth.net/news/moonspells-fernando-ribeiro-says-next-album-will-definitely-not-take-five-years-to-make",
+    "image": null,
+    "image_alt": null,
+    "type": "engine",
+    "pinned": false
+  },
+  {
     "id": "eth_b2cb0f9c",
     "handle": "@ethel_ryker",
     "display_name": "Ethel Ryker",

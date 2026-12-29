@@ -1,5 +1,19 @@
 [
   {
+    "id": "eth_d2162e9b",
+    "handle": "@ethel_ryker",
+    "display_name": "Ethel Ryker",
+    "avatar": "../assets/images/characters/avatars/ethel-ryker-avatar.jpg",
+    "content": "The barrels fill faster when the shipping lanes burn, but the harbor smells like sulfur long after the contracts are signed.",
+    "timestamp": "2026-12-29T09:13:11.662421Z",
+    "reply_to": null,
+    "link": "https://www.theguardian.com/business/2026/dec/24/western-oil-firms-profits-iran-war-oil-gas-prices",
+    "image": null,
+    "image_alt": null,
+    "type": "engine",
+    "pinned": false
+  },
+  {
     "id": "isla_aa7ec85e",
     "handle": "@isla_band",
     "display_name": "Isla",

@@ -1,5 +1,19 @@
 [
   {
+    "id": "isla_aa7ec85e",
+    "handle": "@isla_band",
+    "display_name": "Isla",
+    "avatar": "../assets/images/characters/avatars/isla-band-avatar.jpg",
+    "content": "If you need forty thousand people in an arena just to drown out the sound of your own conscience, you might as well skip the tour and keep crying into your offshore portfolio.",
+    "timestamp": "2026-12-29T01:16:08.307671Z",
+    "reply_to": null,
+    "link": null,
+    "image": null,
+    "image_alt": null,
+    "type": "engine",
+    "pinned": false
+  },
+  {
     "id": "dom_a06ed7ce",
     "handle": "@dominic_ryker",
     "display_name": "Dominic Ryker",

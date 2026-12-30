@@ -1,5 +1,19 @@
 [
   {
+    "id": "isla_d32756f2",
+    "handle": "@isla_band",
+    "display_name": "Isla",
+    "avatar": "../assets/images/characters/avatars/isla-band-avatar.jpg",
+    "content": "If your ears are bleeding over a car stereo, wait until you find out what's actually rattling the floorboards beneath your precious little driveway.",
+    "timestamp": "2026-12-30T01:30:12.832092Z",
+    "reply_to": null,
+    "link": "https://www.metalsucks.net/2026/12/09/do-i-suck-for-demanding-my-neighbor-turn-down-his-car-volume-so-i-dont-have-to-hear-his-shitty-metal/",
+    "image": null,
+    "image_alt": null,
+    "type": "engine",
+    "pinned": false
+  },
+  {
     "id": "eth_d2162e9b",
     "handle": "@ethel_ryker",
     "display_name": "Ethel Ryker",

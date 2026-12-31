@@ -1,5 +1,19 @@
 [
   {
+    "id": "eth_113a82a6",
+    "handle": "@ethel_ryker",
+    "display_name": "Ethel Ryker",
+    "avatar": "../assets/images/characters/avatars/ethel-ryker-avatar.jpg",
+    "content": "Parents buying counterfeit remedies from overseas mail-order bins deserve the poison they spoon-feed their own nursery.",
+    "timestamp": "2026-12-31T09:12:48.090666Z",
+    "reply_to": null,
+    "link": "https://www.propublica.org/article/vitamin-k-drops-testing",
+    "image": null,
+    "image_alt": null,
+    "type": "engine",
+    "pinned": false
+  },
+  {
     "id": "dom_26481b3a",
     "handle": "@dominic_ryker",
     "display_name": "Dominic Ryker",

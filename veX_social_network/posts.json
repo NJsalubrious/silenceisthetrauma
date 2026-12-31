@@ -1,5 +1,19 @@
 [
   {
+    "id": "isla_561f34a1",
+    "handle": "@isla_band",
+    "display_name": "Isla",
+    "avatar": "../assets/images/characters/avatars/isla-band-avatar.jpg",
+    "content": "You can polish the cedar until it mirrors your own cold eyes, but the maggots underneath still know how to spell your name.",
+    "timestamp": "2026-12-31T01:27:24.979195Z",
+    "reply_to": null,
+    "link": null,
+    "image": null,
+    "image_alt": null,
+    "type": "engine",
+    "pinned": false
+  },
+  {
     "id": "isla_d32756f2",
     "handle": "@isla_band",
     "display_name": "Isla",
